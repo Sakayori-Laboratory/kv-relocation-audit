@@ -1,0 +1,61 @@
+{
+  "append_only_new_result_directory": true,
+  "bootstrap_resamples": 10000,
+  "bootstrap_seed": 20260723,
+  "case_ids": [
+    "s11-within-frontier-N8192-L320",
+    "s11-within-frontier-N8192-L384",
+    "s11-within-frontier-N8192-L448",
+    "s23-within-frontier-N8192-L320",
+    "s23-within-frontier-N8192-L384",
+    "s23-within-frontier-N8192-L448",
+    "s47-within-frontier-N8192-L320",
+    "s47-within-frontier-N8192-L384",
+    "s47-within-frontier-N8192-L448"
+  ],
+  "config_sha256": "afea0381eaec7bf6ada5b5773f0aaceec62ecbc189e0399b820f43a2916804f3",
+  "created_at": "2026-07-19T19:22:31.151375Z",
+  "cuda_visible_devices": "0",
+  "e0_sha256": "74e2dc10bd081b82fd9169e192cea4ff331f9d29b2a93db4dc1b9cc9fd8a599a",
+  "e1_path": "results/raw/remote/e1/oracle_break_even_n8192_seed20260720_with_peak.json",
+  "e1_sha256": "a7fdda914c2a4b803bb419483e8c0ebebe405ae118dbbcfb1c5db25bed036176",
+  "frozen_v1_results_not_modified": true,
+  "full_driver_sha256": "4508e40cbf172e85c456abbc733b137c8f6d5190cffe8f0e611fa2cb5cdf409e",
+  "horizons": [
+    1,
+    4,
+    16,
+    64
+  ],
+  "host": "<HOST>",
+  "lengths": [
+    320,
+    384,
+    448
+  ],
+  "matched_stress_helper_sha256": "e09a6c9842c43c202a886fa1d8d3bd95eb929214b76ba9595d5b0c263d1fee4e",
+  "max_cases": null,
+  "model_revision": "8faed761d45a263340a0528343f099c05c9a4323",
+  "no_repair_selector_gate_or_training": true,
+  "oracle_address": true,
+  "planned_cases": 9,
+  "primary_gold": "target-prefix PF at exact N=8192",
+  "protocol_version": "matched-within-request-frontier-v1",
+  "quality_gate": {
+    "greedy_exact_match_64_mean_min": 0.95,
+    "immediate_top1_agreement_mean_min": 0.99
+  },
+  "run_fingerprint": "f59fcc0058bdd73772b8a58fd6b0e939e215a6f5e69a9e90962039485758626d",
+  "schema_version": "e2-frontier-refinement-v1",
+  "script_sha256": "4f61a9d47d17b95a858a3a18cd866012702864aef2606b186b07181c1f27f5fb",
+  "seeds": [
+    11,
+    23,
+    47
+  ],
+  "target_prefix_length_N": 8192,
+  "teacher_diagnostic_sha256": "72d75540f9ea5d6a37bfad58f566a3274ca30598d817a33f0f9257a8f7b691ad",
+  "teacher_forced_steps": 64,
+  "tokenizer_revision": "8faed761d45a263340a0528343f099c05c9a4323",
+  "visible_gpu": "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition"
+}

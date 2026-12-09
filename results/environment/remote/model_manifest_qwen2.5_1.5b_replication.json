@@ -1,0 +1,183 @@
+{
+  "builder": {
+    "path": "scripts/build_qwen_checkpoint_manifests.py",
+    "python": "3.12.3 (main, Jan 22 2026, 20:57:42) [GCC 13.3.0]",
+    "sha256": "f20a455ee3f5177f8935917d0da711d4fddc9509a9f11a844474c5db5019fbcb"
+  },
+  "canonical_payload_sha256_without_this_field": "5cf9da3670c0ce0164d50c9fd33e57307b1d0811f62e0a83e83113237e04b8a3",
+  "checkpoint_path_binding": {
+    "required_suffix": "qwen2.5-1.5b-base/8faed761d45a263340a0528343f099c05c9a4323"
+  },
+  "checkpoint_path_disclosed": false,
+  "config": {
+    "derived_head_dim": 128,
+    "rope_scaling_present": false,
+    "validated_fields": {
+      "architectures": [
+        "Qwen2ForCausalLM"
+      ],
+      "hidden_size": 1536,
+      "intermediate_size": 8960,
+      "max_position_embeddings": 131072,
+      "num_attention_heads": 12,
+      "num_hidden_layers": 28,
+      "num_key_value_heads": 2,
+      "rope_theta": 1000000.0,
+      "sliding_window": 131072,
+      "tie_word_embeddings": true,
+      "torch_dtype": "bfloat16",
+      "use_sliding_window": false,
+      "vocab_size": 151936
+    }
+  },
+  "files": [
+    {
+      "bytes": 1519,
+      "path": ".gitattributes",
+      "sha256": "11ad7efa24975ee4b0c3c3a38ed18737f0658a5f75a0a96787b576a78a023361"
+    },
+    {
+      "bytes": 11343,
+      "path": "LICENSE",
+      "sha256": "832dd9e00a68dd83b3c3fb9f5588dad7dcf337a0db50f7d9483f310cd292e92e"
+    },
+    {
+      "bytes": 3850,
+      "path": "README.md",
+      "sha256": "84cc3bdbfd781149913126b70981cf1e341176fe4bc9d878601a83f18b035ddf"
+    },
+    {
+      "bytes": 684,
+      "path": "config.json",
+      "sha256": "0e8c8aa86468aba09c9d32157ff4bc2301c7e6c50e4398960425b2ea71e66f77"
+    },
+    {
+      "bytes": 138,
+      "path": "generation_config.json",
+      "sha256": "8c970692323e3ea0e9b8b0a4dca79388d31226e41f83c9fd6014804280ebf6e8"
+    },
+    {
+      "bytes": 1671839,
+      "path": "merges.txt",
+      "sha256": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3"
+    },
+    {
+      "bytes": 3087467144,
+      "official_lfs_metadata_source": "huggingface_hub.HfApi.model_info(files_metadata=True)",
+      "official_lfs_oid_sha256": "a961db72e75d52b18e6b0c9d379e51a26973b233385e0e127fdda7d648aec796",
+      "path": "model.safetensors",
+      "sha256": "a961db72e75d52b18e6b0c9d379e51a26973b233385e0e127fdda7d648aec796"
+    },
+    {
+      "bytes": 7031645,
+      "path": "tokenizer.json",
+      "sha256": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539"
+    },
+    {
+      "bytes": 7228,
+      "path": "tokenizer_config.json",
+      "sha256": "c91efca15ceff6e9ee9424db58a6f59cd41294e550a86cbd07e3c1fb500b34f9"
+    },
+    {
+      "bytes": 2776833,
+      "path": "vocab.json",
+      "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+    }
+  ],
+  "model": {
+    "id": "Qwen/Qwen2.5-1.5B",
+    "license": "Apache-2.0",
+    "local_slug": "qwen2.5-1.5b-base",
+    "revision": "8faed761d45a263340a0528343f099c05c9a4323",
+    "role": "e5b_1p5b"
+  },
+  "model_forward_executed": false,
+  "model_instantiated": false,
+  "official_revision_evidence": {
+    "api": "huggingface_hub.HfApi.model_info",
+    "files": [
+      {
+        "bytes": 1519,
+        "path": ".gitattributes"
+      },
+      {
+        "bytes": 11343,
+        "path": "LICENSE"
+      },
+      {
+        "bytes": 3850,
+        "path": "README.md"
+      },
+      {
+        "bytes": 684,
+        "path": "config.json"
+      },
+      {
+        "bytes": 138,
+        "path": "generation_config.json"
+      },
+      {
+        "bytes": 1671839,
+        "path": "merges.txt"
+      },
+      {
+        "bytes": 3087467144,
+        "lfs_oid_sha256": "a961db72e75d52b18e6b0c9d379e51a26973b233385e0e127fdda7d648aec796",
+        "path": "model.safetensors"
+      },
+      {
+        "bytes": 7031645,
+        "path": "tokenizer.json"
+      },
+      {
+        "bytes": 7228,
+        "path": "tokenizer_config.json"
+      },
+      {
+        "bytes": 2776833,
+        "path": "vocab.json"
+      }
+    ],
+    "files_metadata": true,
+    "repo_id": "Qwen/Qwen2.5-1.5B",
+    "requested_revision": "8faed761d45a263340a0528343f099c05c9a4323",
+    "resolved_revision": "8faed761d45a263340a0528343f099c05c9a4323",
+    "weight_lfs_objects": [
+      {
+        "bytes": 3087467144,
+        "lfs_oid_sha256": "a961db72e75d52b18e6b0c9d379e51a26973b233385e0e127fdda7d648aec796",
+        "path": "model.safetensors"
+      }
+    ]
+  },
+  "protocol": {
+    "path": "experiments/E5B_E4C_E5C_PROTOCOL.md",
+    "sha256": "62cce47ac8e1f23d97f3033771bc4de5bc930818a3ab7883964cd584e11eb7f7",
+    "version": "qwen-kv-relocation-replication-v1.0"
+  },
+  "safetensors": {
+    "all_stored_tensors_bf16": true,
+    "index_validated": false,
+    "inspection_method": "JSON header only; no tensor payload mapped or loaded",
+    "parameter_count": 1543714304,
+    "parameters_by_dtype": {
+      "BF16": 1543714304
+    },
+    "shard_count": 1,
+    "shards": [
+      {
+        "data_region_bytes": 3087428608,
+        "header_bytes": 38528,
+        "path": "model.safetensors",
+        "tensor_count": 338
+      }
+    ],
+    "tensor_bytes_by_dtype": {
+      "BF16": 3087428608
+    },
+    "tensor_count": 338
+  },
+  "schema_version": "qwen-replication-checkpoint-evidence-v1",
+  "status": "verified",
+  "tensor_payload_loaded": false
+}

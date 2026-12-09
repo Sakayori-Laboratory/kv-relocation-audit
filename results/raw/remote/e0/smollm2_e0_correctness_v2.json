@@ -1,0 +1,5278 @@
+{
+  "checks": [
+    {
+      "evidence": {
+        "actual_finite": true,
+        "dtype": "torch.bfloat16",
+        "expected_finite": true,
+        "max_abs": 0.46875,
+        "mean_abs": 0.05021416395902634,
+        "relative_l2": 0.01050103281126584,
+        "shape": [
+          1,
+          15,
+          49152
+        ]
+      },
+      "name": "chunk_vs_serial_logits_finite",
+      "passed": true
+    },
+    {
+      "evidence": {
+        "actual_finite": true,
+        "dtype": "torch.bfloat16",
+        "expected_finite": true,
+        "max_abs": 0.765625,
+        "mean_abs": 0.04921426251530647,
+        "relative_l2": 0.010708923017273093,
+        "shape": [
+          1,
+          29,
+          49152
+        ]
+      },
+      "name": "coordinate_shift_logits_finite",
+      "passed": true
+    },
+    {
+      "evidence": {
+        "actual_finite": true,
+        "dtype": "torch.bfloat16",
+        "expected_finite": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "relative_l2": 0.0,
+        "shape": [
+          1,
+          1,
+          49152
+        ]
+      },
+      "name": "roundtrip_logits_finite",
+      "passed": true
+    },
+    {
+      "evidence": {
+        "actual": [
+          1743,
+          1789,
+          314,
+          11788,
+          29,
+          281,
+          260,
+          260,
+          1142,
+          1920,
+          1920,
+          347,
+          260,
+          30,
+          378
+        ],
+        "agreement_rate": 1.0,
+        "agreements": 15,
+        "expected": [
+          1743,
+          1789,
+          314,
+          11788,
+          29,
+          281,
+          260,
+          260,
+          1142,
+          1920,
+          1920,
+          347,
+          260,
+          30,
+          378
+        ],
+        "positions": 15
+      },
+      "name": "chunk_vs_serial_all_span_top1",
+      "passed": true
+    },
+    {
+      "evidence": {
+        "actual": [
+          378
+        ],
+        "agreement_rate": 1.0,
+        "agreements": 1,
+        "expected": [
+          378
+        ],
+        "positions": 1
+      },
+      "name": "chunk_vs_serial_final_top1",
+      "passed": true
+    },
+    {
+      "evidence": {
+        "max_key_max_abs": 0.25,
+        "max_key_relative_l2": 0.006924636502423104,
+        "max_value_max_abs": 0.09765625,
+        "max_value_relative_l2": 0.014377547748785018
+      },
+      "name": "chunk_vs_serial_cache_not_gross",
+      "passed": true
+    },
+    {
+      "evidence": {
+        "actual_finite": true,
+        "dtype": "torch.bfloat16",
+        "expected_finite": true,
+        "max_abs": 0.46875,
+        "mean_abs": 0.05021416395902634,
+        "relative_l2": 0.01050103281126584,
+        "shape": [
+          1,
+          15,
+          49152
+        ]
+      },
+      "name": "chunk_vs_serial_logits_not_gross",
+      "passed": true
+    },
+    {
+      "evidence": {
+        "observed": 0.008578188143254057,
+        "tolerance": 0.027698546009692415
+      },
+      "name": "coordinate_shift_remapped_keys_within_calibrated_tolerance",
+      "passed": true
+    },
+    {
+      "evidence": {
+        "observed": 0.017308626845961943,
+        "tolerance": 0.05
+      },
+      "name": "coordinate_shift_values_within_calibrated_tolerance",
+      "passed": true
+    },
+    {
+      "evidence": {
+        "observed": 0.010708923017273093,
+        "tolerance": 0.04200413124506336
+      },
+      "name": "coordinate_shift_logits_within_calibrated_tolerance",
+      "passed": true
+    },
+    {
+      "evidence": {
+        "mismatches": [
+          {
+            "actual_gap_to_expected_winner": 0.0,
+            "actual_token": ".",
+            "actual_token_id": 30,
+            "actual_winner_logit_perturbation": 0.0,
+            "batch_index": 0,
+            "expected_gap_to_actual_winner": 0.125,
+            "expected_gap_within_two_max_abs_bound": true,
+            "expected_token": " as",
+            "expected_token_id": 347,
+            "expected_winner_logit_perturbation": -0.125,
+            "flip_explained_by_observed_pairwise_perturbation": true,
+            "pairwise_absolute_perturbation": 0.125,
+            "position_max_abs": 0.765625,
+            "position_relative_l2": 0.01888518459924241,
+            "sequence_index": 27
+          },
+          {
+            "actual_gap_to_expected_winner": 0.0625,
+            "actual_token": " The",
+            "actual_token_id": 378,
+            "actual_winner_logit_perturbation": 0.0625,
+            "batch_index": 0,
+            "expected_gap_to_actual_winner": 0.0,
+            "expected_gap_within_two_max_abs_bound": true,
+            "expected_token": "\n",
+            "expected_token_id": 198,
+            "expected_winner_logit_perturbation": 0.0,
+            "flip_explained_by_observed_pairwise_perturbation": true,
+            "pairwise_absolute_perturbation": 0.0625,
+            "position_max_abs": 0.25,
+            "position_relative_l2": 0.020173198668098725,
+            "sequence_index": 28
+          }
+        ],
+        "relative_l2_tolerance": 0.04200413124506336,
+        "top1": {
+          "actual": [
+            30,
+            1108,
+            523,
+            260,
+            746,
+            6644,
+            282,
+            327,
+            357,
+            808,
+            4308,
+            314,
+            30,
+            198,
+            1743,
+            1789,
+            314,
+            11788,
+            29,
+            281,
+            260,
+            260,
+            1142,
+            1920,
+            1920,
+            347,
+            260,
+            30,
+            378
+          ],
+          "agreement_rate": 0.931034505367279,
+          "agreements": 27,
+          "expected": [
+            30,
+            1108,
+            523,
+            260,
+            746,
+            6644,
+            282,
+            327,
+            357,
+            808,
+            4308,
+            314,
+            30,
+            198,
+            1743,
+            1789,
+            314,
+            11788,
+            29,
+            281,
+            260,
+            260,
+            1142,
+            1920,
+            1920,
+            347,
+            260,
+            347,
+            198
+          ],
+          "positions": 29
+        }
+      },
+      "name": "coordinate_shift_top1_agrees_or_numeric_near_ties_explained",
+      "passed": true
+    },
+    {
+      "evidence": {
+        "decision_formula": "gold_margin>=0 AND candidate_margin>=0 AND gold_margin<=abs(delta_gold)+abs(delta_candidate) AND gold_margin<=2*position_max_abs AND position_relative_l2<=frozen_tolerance",
+        "explained_near_tie": true,
+        "mismatches": [
+          {
+            "actual_gap_to_expected_winner": 0.0625,
+            "actual_token": " The",
+            "actual_token_id": 378,
+            "actual_winner_logit_perturbation": 0.0625,
+            "batch_index": 0,
+            "expected_gap_to_actual_winner": 0.0,
+            "expected_gap_within_two_max_abs_bound": true,
+            "expected_token": "\n",
+            "expected_token_id": 198,
+            "expected_winner_logit_perturbation": 0.0,
+            "flip_explained_by_observed_pairwise_perturbation": true,
+            "pairwise_absolute_perturbation": 0.0625,
+            "position_max_abs": 0.25,
+            "position_relative_l2": 0.020173198668098725,
+            "sequence_index": 28
+          }
+        ],
+        "policy": "exact argmax agreement, or an argmax flip whose gold gap is no larger than the observed pairwise BF16 perturbation and whose full-vector error remains inside the calibrated E0 tolerance",
+        "relative_l2_tolerance": 0.04200413124506336,
+        "top1": {
+          "actual": [
+            378
+          ],
+          "agreement_rate": 0.0,
+          "agreements": 0,
+          "expected": [
+            198
+          ],
+          "positions": 1
+        }
+      },
+      "name": "coordinate_shift_final_logits_top1_or_numeric_near_tie_explained",
+      "passed": true
+    },
+    {
+      "evidence": {
+        "independent_storage": true
+      },
+      "name": "roundtrip_independent_storage",
+      "passed": true
+    },
+    {
+      "evidence": {
+        "max_key_max_abs": 0.0,
+        "max_key_relative_l2": 0.0,
+        "max_value_max_abs": 0.0,
+        "max_value_relative_l2": 0.0
+      },
+      "name": "roundtrip_prefix_cache_exact",
+      "passed": true
+    },
+    {
+      "evidence": {
+        "cache": {
+          "max_key_max_abs": 0.0,
+          "max_key_relative_l2": 0.0,
+          "max_value_max_abs": 0.0,
+          "max_value_relative_l2": 0.0
+        },
+        "logits": {
+          "actual_finite": true,
+          "dtype": "torch.bfloat16",
+          "expected_finite": true,
+          "max_abs": 0.0,
+          "mean_abs": 0.0,
+          "relative_l2": 0.0,
+          "shape": [
+            1,
+            1,
+            49152
+          ]
+        },
+        "top1": {
+          "actual": [
+            1743
+          ],
+          "agreement_rate": 1.0,
+          "agreements": 1,
+          "expected": [
+            1743
+          ],
+          "positions": 1
+        }
+      },
+      "name": "roundtrip_next_computation_exact",
+      "passed": true
+    },
+    {
+      "evidence": {
+        "chunk_cache": {
+          "max_key_max_abs": 0.0,
+          "max_key_relative_l2": 0.0,
+          "max_value_max_abs": 0.0,
+          "max_value_relative_l2": 0.0
+        },
+        "chunk_logits": {
+          "actual_finite": true,
+          "dtype": "torch.bfloat16",
+          "expected_finite": true,
+          "max_abs": 0.0,
+          "mean_abs": 0.0,
+          "relative_l2": 0.0,
+          "shape": [
+            1,
+            15,
+            49152
+          ]
+        },
+        "serial_cache": {
+          "max_key_max_abs": 0.0,
+          "max_key_relative_l2": 0.0,
+          "max_value_max_abs": 0.0,
+          "max_value_relative_l2": 0.0
+        },
+        "serial_logits": {
+          "actual_finite": true,
+          "dtype": "torch.bfloat16",
+          "expected_finite": true,
+          "max_abs": 0.0,
+          "mean_abs": 0.0,
+          "relative_l2": 0.0,
+          "shape": [
+            1,
+            15,
+            49152
+          ]
+        }
+      },
+      "name": "same_schedule_repeats_exact",
+      "passed": true
+    }
+  ],
+  "chunk_vs_serial": {
+    "all_span_logits": {
+      "actual_finite": true,
+      "dtype": "torch.bfloat16",
+      "expected_finite": true,
+      "max_abs": 0.46875,
+      "mean_abs": 0.05021416395902634,
+      "relative_l2": 0.01050103281126584,
+      "shape": [
+        1,
+        15,
+        49152
+      ]
+    },
+    "all_span_logits_top1": {
+      "actual": [
+        1743,
+        1789,
+        314,
+        11788,
+        29,
+        281,
+        260,
+        260,
+        1142,
+        1920,
+        1920,
+        347,
+        260,
+        30,
+        378
+      ],
+      "agreement_rate": 1.0,
+      "agreements": 15,
+      "expected": [
+        1743,
+        1789,
+        314,
+        11788,
+        29,
+        281,
+        260,
+        260,
+        1142,
+        1920,
+        1920,
+        347,
+        260,
+        30,
+        378
+      ],
+      "positions": 15
+    },
+    "final_logits": {
+      "actual_finite": true,
+      "dtype": "torch.bfloat16",
+      "expected_finite": true,
+      "max_abs": 0.25,
+      "mean_abs": 0.03142617642879486,
+      "relative_l2": 0.011701602263158419,
+      "shape": [
+        1,
+        49152
+      ]
+    },
+    "final_logits_top1": {
+      "actual": [
+        378
+      ],
+      "agreement_rate": 1.0,
+      "agreements": 1,
+      "expected": [
+        378
+      ],
+      "positions": 1
+    },
+    "new_cache": {
+      "layers": [
+        {
+          "key": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.015625,
+            "mean_abs": 2.819051587721333e-06,
+            "relative_l2": 0.00013817600595409288,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          },
+          "layer": 0,
+          "value": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.00048828125,
+            "mean_abs": 6.179713807341614e-08,
+            "relative_l2": 8.70319619107591e-05,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          }
+        },
+        {
+          "key": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0625,
+            "mean_abs": 0.0014841555384919047,
+            "relative_l2": 0.0020558884717526583,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          },
+          "layer": 1,
+          "value": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.015625,
+            "mean_abs": 0.0006451996741816401,
+            "relative_l2": 0.003637829917399636,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          }
+        },
+        {
+          "key": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0625,
+            "mean_abs": 0.003602283773943782,
+            "relative_l2": 0.002997921455968577,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          },
+          "layer": 2,
+          "value": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.015625,
+            "mean_abs": 0.001972092082723975,
+            "relative_l2": 0.006329322021976982,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          }
+        },
+        {
+          "key": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.125,
+            "mean_abs": 0.005523792468011379,
+            "relative_l2": 0.004326057227683967,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          },
+          "layer": 3,
+          "value": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.03125,
+            "mean_abs": 0.0029605752788484097,
+            "relative_l2": 0.008202867944675627,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          }
+        },
+        {
+          "key": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.125,
+            "mean_abs": 0.005941854324191809,
+            "relative_l2": 0.004521445668547191,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          },
+          "layer": 4,
+          "value": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.03125,
+            "mean_abs": 0.0034375053364783525,
+            "relative_l2": 0.008448830146008602,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          }
+        },
+        {
+          "key": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.125,
+            "mean_abs": 0.006732597481459379,
+            "relative_l2": 0.004615063145637396,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          },
+          "layer": 5,
+          "value": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.046875,
+            "mean_abs": 0.003925656899809837,
+            "relative_l2": 0.010085928099320074,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          }
+        },
+        {
+          "key": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.125,
+            "mean_abs": 0.007477062288671732,
+            "relative_l2": 0.005399653007976965,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          },
+          "layer": 6,
+          "value": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.032958984375,
+            "mean_abs": 0.0043050991371273994,
+            "relative_l2": 0.010276879381019573,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          }
+        },
+        {
+          "key": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.125,
+            "mean_abs": 0.007390647195279598,
+            "relative_l2": 0.005193660941397058,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          },
+          "layer": 7,
+          "value": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0322265625,
+            "mean_abs": 0.004579628352075815,
+            "relative_l2": 0.010703335500018953,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          }
+        },
+        {
+          "key": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.125,
+            "mean_abs": 0.007571518421173096,
+            "relative_l2": 0.005636391381704253,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          },
+          "layer": 8,
+          "value": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.047119140625,
+            "mean_abs": 0.005807224661111832,
+            "relative_l2": 0.012932033072932836,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          }
+        },
+        {
+          "key": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0625,
+            "mean_abs": 0.007520788349211216,
+            "relative_l2": 0.005601225431280257,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          },
+          "layer": 9,
+          "value": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0625,
+            "mean_abs": 0.005595868919044733,
+            "relative_l2": 0.012219461643827848,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          }
+        },
+        {
+          "key": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.125,
+            "mean_abs": 0.008452346548438072,
+            "relative_l2": 0.006459563327091052,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          },
+          "layer": 10,
+          "value": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0625,
+            "mean_abs": 0.006178608164191246,
+            "relative_l2": 0.011609721949150551,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          }
+        },
+        {
+          "key": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.125,
+            "mean_abs": 0.008454273454844952,
+            "relative_l2": 0.006234180014778048,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          },
+          "layer": 11,
+          "value": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0537109375,
+            "mean_abs": 0.006613531149923801,
+            "relative_l2": 0.013963047101645006,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          }
+        },
+        {
+          "key": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.125,
+            "mean_abs": 0.009071426466107368,
+            "relative_l2": 0.006924636502423104,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          },
+          "layer": 12,
+          "value": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0546875,
+            "mean_abs": 0.007789174094796181,
+            "relative_l2": 0.014377547748785018,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          }
+        },
+        {
+          "key": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.125,
+            "mean_abs": 0.008537603542208672,
+            "relative_l2": 0.006408936727839408,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          },
+          "layer": 13,
+          "value": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.048828125,
+            "mean_abs": 0.006968686357140541,
+            "relative_l2": 0.014358812926874872,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          }
+        },
+        {
+          "key": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.125,
+            "mean_abs": 0.008266028016805649,
+            "relative_l2": 0.005962487215100505,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          },
+          "layer": 14,
+          "value": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.05078125,
+            "mean_abs": 0.006718472111970186,
+            "relative_l2": 0.014238096619903202,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          }
+        },
+        {
+          "key": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.09375,
+            "mean_abs": 0.008233156055212021,
+            "relative_l2": 0.006500090607219085,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          },
+          "layer": 15,
+          "value": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.060546875,
+            "mean_abs": 0.008144596591591835,
+            "relative_l2": 0.013516469442698726,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          }
+        },
+        {
+          "key": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.125,
+            "mean_abs": 0.00802730955183506,
+            "relative_l2": 0.005981732876299341,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          },
+          "layer": 16,
+          "value": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.046875,
+            "mean_abs": 0.007402058225125074,
+            "relative_l2": 0.012612862896906184,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          }
+        },
+        {
+          "key": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0625,
+            "mean_abs": 0.0074222455732524395,
+            "relative_l2": 0.005206887901048244,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          },
+          "layer": 17,
+          "value": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.078125,
+            "mean_abs": 0.008166644722223282,
+            "relative_l2": 0.011134989625163592,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          }
+        },
+        {
+          "key": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.125,
+            "mean_abs": 0.007733479607850313,
+            "relative_l2": 0.00561295771319166,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          },
+          "layer": 18,
+          "value": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0703125,
+            "mean_abs": 0.008827060461044312,
+            "relative_l2": 0.011698449501462545,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          }
+        },
+        {
+          "key": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.125,
+            "mean_abs": 0.007304526399821043,
+            "relative_l2": 0.005388007357571097,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          },
+          "layer": 19,
+          "value": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0703125,
+            "mean_abs": 0.01028458122164011,
+            "relative_l2": 0.011614465280050583,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          }
+        },
+        {
+          "key": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.125,
+            "mean_abs": 0.007102887611836195,
+            "relative_l2": 0.005482184395210746,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          },
+          "layer": 20,
+          "value": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.09375,
+            "mean_abs": 0.011068901047110558,
+            "relative_l2": 0.011284269847421563,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          }
+        },
+        {
+          "key": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0625,
+            "mean_abs": 0.007420260459184647,
+            "relative_l2": 0.005764522371481134,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          },
+          "layer": 21,
+          "value": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.09375,
+            "mean_abs": 0.012596632353961468,
+            "relative_l2": 0.012361723979599273,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          }
+        },
+        {
+          "key": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.125,
+            "mean_abs": 0.007741369307041168,
+            "relative_l2": 0.0057963336745723475,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          },
+          "layer": 22,
+          "value": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.09375,
+            "mean_abs": 0.012509787455201149,
+            "relative_l2": 0.012705253062404944,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          }
+        },
+        {
+          "key": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.25,
+            "mean_abs": 0.008001676760613918,
+            "relative_l2": 0.004805835428725773,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          },
+          "layer": 23,
+          "value": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.09765625,
+            "mean_abs": 0.01446241419762373,
+            "relative_l2": 0.01301232147222068,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          }
+        }
+      ],
+      "maxima": {
+        "max_key_max_abs": 0.25,
+        "max_key_relative_l2": 0.006924636502423104,
+        "max_value_max_abs": 0.09765625,
+        "max_value_relative_l2": 0.014377547748785018
+      }
+    },
+    "semantics": "both paths teacher-force the same span under independently cloned copies of the exact same prefix cache"
+  },
+  "constant_coordinate_shift": {
+    "all_logits": {
+      "actual_finite": true,
+      "dtype": "torch.bfloat16",
+      "expected_finite": true,
+      "max_abs": 0.765625,
+      "mean_abs": 0.04921426251530647,
+      "relative_l2": 0.010708923017273093,
+      "shape": [
+        1,
+        29,
+        49152
+      ]
+    },
+    "all_logits_top1": {
+      "actual": [
+        30,
+        1108,
+        523,
+        260,
+        746,
+        6644,
+        282,
+        327,
+        357,
+        808,
+        4308,
+        314,
+        30,
+        198,
+        1743,
+        1789,
+        314,
+        11788,
+        29,
+        281,
+        260,
+        260,
+        1142,
+        1920,
+        1920,
+        347,
+        260,
+        30,
+        378
+      ],
+      "agreement_rate": 0.931034505367279,
+      "agreements": 27,
+      "expected": [
+        30,
+        1108,
+        523,
+        260,
+        746,
+        6644,
+        282,
+        327,
+        357,
+        808,
+        4308,
+        314,
+        30,
+        198,
+        1743,
+        1789,
+        314,
+        11788,
+        29,
+        281,
+        260,
+        260,
+        1142,
+        1920,
+        1920,
+        347,
+        260,
+        347,
+        198
+      ],
+      "positions": 29
+    },
+    "attention_mask_identical": true,
+    "cache_positions_identical": true,
+    "delta": 37,
+    "final_logits": {
+      "actual_finite": true,
+      "dtype": "torch.bfloat16",
+      "expected_finite": true,
+      "max_abs": 0.25,
+      "mean_abs": 0.0611785352230072,
+      "relative_l2": 0.020173198668098725,
+      "shape": [
+        1,
+        49152
+      ]
+    },
+    "final_logits_top1": {
+      "actual": [
+        378
+      ],
+      "agreement_rate": 0.0,
+      "agreements": 0,
+      "expected": [
+        198
+      ],
+      "positions": 1
+    },
+    "layers": [
+      {
+        "layer": 0,
+        "remapped_key": {
+          "actual_finite": true,
+          "dtype": "torch.bfloat16",
+          "expected_finite": true,
+          "max_abs": 0.0625,
+          "mean_abs": 0.001253009308129549,
+          "relative_l2": 0.002597616742729866,
+          "shape": [
+            1,
+            32,
+            29,
+            64
+          ]
+        },
+        "value": {
+          "actual_finite": true,
+          "dtype": "torch.bfloat16",
+          "expected_finite": true,
+          "max_abs": 0.0,
+          "mean_abs": 0.0,
+          "relative_l2": 0.0,
+          "shape": [
+            1,
+            32,
+            29,
+            64
+          ]
+        }
+      },
+      {
+        "layer": 1,
+        "remapped_key": {
+          "actual_finite": true,
+          "dtype": "torch.bfloat16",
+          "expected_finite": true,
+          "max_abs": 0.0625,
+          "mean_abs": 0.004165918566286564,
+          "relative_l2": 0.004356168349171377,
+          "shape": [
+            1,
+            32,
+            29,
+            64
+          ]
+        },
+        "value": {
+          "actual_finite": true,
+          "dtype": "torch.bfloat16",
+          "expected_finite": true,
+          "max_abs": 0.01953125,
+          "mean_abs": 0.0012739590601995587,
+          "relative_l2": 0.0067306794734515105,
+          "shape": [
+            1,
+            32,
+            29,
+            64
+          ]
+        }
+      },
+      {
+        "layer": 2,
+        "remapped_key": {
+          "actual_finite": true,
+          "dtype": "torch.bfloat16",
+          "expected_finite": true,
+          "max_abs": 0.125,
+          "mean_abs": 0.006009774282574654,
+          "relative_l2": 0.0047469515193700644,
+          "shape": [
+            1,
+            32,
+            29,
+            64
+          ]
+        },
+        "value": {
+          "actual_finite": true,
+          "dtype": "torch.bfloat16",
+          "expected_finite": true,
+          "max_abs": 0.03125,
+          "mean_abs": 0.002691043308004737,
+          "relative_l2": 0.008841806724999235,
+          "shape": [
+            1,
+            32,
+            29,
+            64
+          ]
+        }
+      },
+      {
+        "layer": 3,
+        "remapped_key": {
+          "actual_finite": true,
+          "dtype": "torch.bfloat16",
+          "expected_finite": true,
+          "max_abs": 0.125,
+          "mean_abs": 0.0069591691717505455,
+          "relative_l2": 0.0053322375527958925,
+          "shape": [
+            1,
+            32,
+            29,
+            64
+          ]
+        },
+        "value": {
+          "actual_finite": true,
+          "dtype": "torch.bfloat16",
+          "expected_finite": true,
+          "max_abs": 0.046875,
+          "mean_abs": 0.003642807714641094,
+          "relative_l2": 0.010634829326884886,
+          "shape": [
+            1,
+            32,
+            29,
+            64
+          ]
+        }
+      },
+      {
+        "layer": 4,
+        "remapped_key": {
+          "actual_finite": true,
+          "dtype": "torch.bfloat16",
+          "expected_finite": true,
+          "max_abs": 0.125,
+          "mean_abs": 0.007127567660063505,
+          "relative_l2": 0.0055265735540273205,
+          "shape": [
+            1,
+            32,
+            29,
+            64
+          ]
+        },
+        "value": {
+          "actual_finite": true,
+          "dtype": "torch.bfloat16",
+          "expected_finite": true,
+          "max_abs": 0.0390625,
+          "mean_abs": 0.003907342441380024,
+          "relative_l2": 0.010080659719712892,
+          "shape": [
+            1,
+            32,
+            29,
+            64
+          ]
+        }
+      },
+      {
+        "layer": 5,
+        "remapped_key": {
+          "actual_finite": true,
+          "dtype": "torch.bfloat16",
+          "expected_finite": true,
+          "max_abs": 0.125,
+          "mean_abs": 0.007906666025519371,
+          "relative_l2": 0.005379015574792948,
+          "shape": [
+            1,
+            32,
+            29,
+            64
+          ]
+        },
+        "value": {
+          "actual_finite": true,
+          "dtype": "torch.bfloat16",
+          "expected_finite": true,
+          "max_abs": 0.05859375,
+          "mean_abs": 0.004486636258661747,
+          "relative_l2": 0.012077988242806358,
+          "shape": [
+            1,
+            32,
+            29,
+            64
+          ]
+        }
+      },
+      {
+        "layer": 6,
+        "remapped_key": {
+          "actual_finite": true,
+          "dtype": "torch.bfloat16",
+          "expected_finite": true,
+          "max_abs": 0.125,
+          "mean_abs": 0.00810103490948677,
+          "relative_l2": 0.0058359400716331625,
+          "shape": [
+            1,
+            32,
+            29,
+            64
+          ]
+        },
+        "value": {
+          "actual_finite": true,
+          "dtype": "torch.bfloat16",
+          "expected_finite": true,
+          "max_abs": 0.078125,
+          "mean_abs": 0.004941585939377546,
+          "relative_l2": 0.012523068837181009,
+          "shape": [
+            1,
+            32,
+            29,
+            64
+          ]
+        }
+      },
+      {
+        "layer": 7,
+        "remapped_key": {
+          "actual_finite": true,
+          "dtype": "torch.bfloat16",
+          "expected_finite": true,
+          "max_abs": 0.125,
+          "mean_abs": 0.008522245101630688,
+          "relative_l2": 0.0060725515180749725,
+          "shape": [
+            1,
+            32,
+            29,
+            64
+          ]
+        },
+        "value": {
+          "actual_finite": true,
+          "dtype": "torch.bfloat16",
+          "expected_finite": true,
+          "max_abs": 0.046875,
+          "mean_abs": 0.005391080863773823,
+          "relative_l2": 0.013119423005605589,
+          "shape": [
+            1,
+            32,
+            29,
+            64
+          ]
+        }
+      },
+      {
+        "layer": 8,
+        "remapped_key": {
+          "actual_finite": true,
+          "dtype": "torch.bfloat16",
+          "expected_finite": true,
+          "max_abs": 0.125,
+          "mean_abs": 0.00958689209073782,
+          "relative_l2": 0.007258731485212173,
+          "shape": [
+            1,
+            32,
+            29,
+            64
+          ]
+        },
+        "value": {
+          "actual_finite": true,
+          "dtype": "torch.bfloat16",
+          "expected_finite": true,
+          "max_abs": 0.056396484375,
+          "mean_abs": 0.006835591979324818,
+          "relative_l2": 0.015267612079862708,
+          "shape": [
+            1,
+            32,
+            29,
+            64
+          ]
+        }
+      },
+      {
+        "layer": 9,
+        "remapped_key": {
+          "actual_finite": true,
+          "dtype": "torch.bfloat16",
+          "expected_finite": true,
+          "max_abs": 0.125,
+          "mean_abs": 0.009366880171000957,
+          "relative_l2": 0.007001070650107945,
+          "shape": [
+            1,
+            32,
+            29,
+            64
+          ]
+        },
+        "value": {
+          "actual_finite": true,
+          "dtype": "torch.bfloat16",
+          "expected_finite": true,
+          "max_abs": 0.05859375,
+          "mean_abs": 0.006764753255993128,
+          "relative_l2": 0.01513059717586049,
+          "shape": [
+            1,
+            32,
+            29,
+            64
+          ]
+        }
+      },
+      {
+        "layer": 10,
+        "remapped_key": {
+          "actual_finite": true,
+          "dtype": "torch.bfloat16",
+          "expected_finite": true,
+          "max_abs": 0.3125,
+          "mean_abs": 0.010648773051798344,
+          "relative_l2": 0.008578188143254057,
+          "shape": [
+            1,
+            32,
+            29,
+            64
+          ]
+        },
+        "value": {
+          "actual_finite": true,
+          "dtype": "torch.bfloat16",
+          "expected_finite": true,
+          "max_abs": 0.0859375,
+          "mean_abs": 0.007376898545771837,
+          "relative_l2": 0.01419694630964704,
+          "shape": [
+            1,
+            32,
+            29,
+            64
+          ]
+        }
+      },
+      {
+        "layer": 11,
+        "remapped_key": {
+          "actual_finite": true,
+          "dtype": "torch.bfloat16",
+          "expected_finite": true,
+          "max_abs": 0.125,
+          "mean_abs": 0.010157961398363113,
+          "relative_l2": 0.0074545347323694364,
+          "shape": [
+            1,
+            32,
+            29,
+            64
+          ]
+        },
+        "value": {
+          "actual_finite": true,
+          "dtype": "torch.bfloat16",
+          "expected_finite": true,
+          "max_abs": 0.0625,
+          "mean_abs": 0.00757468631491065,
+          "relative_l2": 0.016390461634739194,
+          "shape": [
+            1,
+            32,
+            29,
+            64
+          ]
+        }
+      },
+      {
+        "layer": 12,
+        "remapped_key": {
+          "actual_finite": true,
+          "dtype": "torch.bfloat16",
+          "expected_finite": true,
+          "max_abs": 0.1875,
+          "mean_abs": 0.010418388992547989,
+          "relative_l2": 0.008169842010421754,
+          "shape": [
+            1,
+            32,
+            29,
+            64
+          ]
+        },
+        "value": {
+          "actual_finite": true,
+          "dtype": "torch.bfloat16",
+          "expected_finite": true,
+          "max_abs": 0.083984375,
+          "mean_abs": 0.008450913242995739,
+          "relative_l2": 0.016284060053541567,
+          "shape": [
+            1,
+            32,
+            29,
+            64
+          ]
+        }
+      },
+      {
+        "layer": 13,
+        "remapped_key": {
+          "actual_finite": true,
+          "dtype": "torch.bfloat16",
+          "expected_finite": true,
+          "max_abs": 0.125,
+          "mean_abs": 0.010072030127048492,
+          "relative_l2": 0.0075267159190190586,
+          "shape": [
+            1,
+            32,
+            29,
+            64
+          ]
+        },
+        "value": {
+          "actual_finite": true,
+          "dtype": "torch.bfloat16",
+          "expected_finite": true,
+          "max_abs": 0.0625,
+          "mean_abs": 0.008061875589191914,
+          "relative_l2": 0.01714014001652355,
+          "shape": [
+            1,
+            32,
+            29,
+            64
+          ]
+        }
+      },
+      {
+        "layer": 14,
+        "remapped_key": {
+          "actual_finite": true,
+          "dtype": "torch.bfloat16",
+          "expected_finite": true,
+          "max_abs": 0.125,
+          "mean_abs": 0.009952410124242306,
+          "relative_l2": 0.007056177926902358,
+          "shape": [
+            1,
+            32,
+            29,
+            64
+          ]
+        },
+        "value": {
+          "actual_finite": true,
+          "dtype": "torch.bfloat16",
+          "expected_finite": true,
+          "max_abs": 0.15234375,
+          "mean_abs": 0.007891466841101646,
+          "relative_l2": 0.017308626845961943,
+          "shape": [
+            1,
+            32,
+            29,
+            64
+          ]
+        }
+      },
+      {
+        "layer": 15,
+        "remapped_key": {
+          "actual_finite": true,
+          "dtype": "torch.bfloat16",
+          "expected_finite": true,
+          "max_abs": 0.125,
+          "mean_abs": 0.00947951152920723,
+          "relative_l2": 0.007635014843570599,
+          "shape": [
+            1,
+            32,
+            29,
+            64
+          ]
+        },
+        "value": {
+          "actual_finite": true,
+          "dtype": "torch.bfloat16",
+          "expected_finite": true,
+          "max_abs": 0.06640625,
+          "mean_abs": 0.009134747087955475,
+          "relative_l2": 0.01559937933627413,
+          "shape": [
+            1,
+            32,
+            29,
+            64
+          ]
+        }
+      },
+      {
+        "layer": 16,
+        "remapped_key": {
+          "actual_finite": true,
+          "dtype": "torch.bfloat16",
+          "expected_finite": true,
+          "max_abs": 0.125,
+          "mean_abs": 0.00940405111759901,
+          "relative_l2": 0.00698972947004923,
+          "shape": [
+            1,
+            32,
+            29,
+            64
+          ]
+        },
+        "value": {
+          "actual_finite": true,
+          "dtype": "torch.bfloat16",
+          "expected_finite": true,
+          "max_abs": 0.06640625,
+          "mean_abs": 0.008377066813409328,
+          "relative_l2": 0.014563004360673301,
+          "shape": [
+            1,
+            32,
+            29,
+            64
+          ]
+        }
+      },
+      {
+        "layer": 17,
+        "remapped_key": {
+          "actual_finite": true,
+          "dtype": "torch.bfloat16",
+          "expected_finite": true,
+          "max_abs": 0.125,
+          "mean_abs": 0.008956697769463062,
+          "relative_l2": 0.006285427699167484,
+          "shape": [
+            1,
+            32,
+            29,
+            64
+          ]
+        },
+        "value": {
+          "actual_finite": true,
+          "dtype": "torch.bfloat16",
+          "expected_finite": true,
+          "max_abs": 0.078125,
+          "mean_abs": 0.009216279722750187,
+          "relative_l2": 0.01292386576287536,
+          "shape": [
+            1,
+            32,
+            29,
+            64
+          ]
+        }
+      },
+      {
+        "layer": 18,
+        "remapped_key": {
+          "actual_finite": true,
+          "dtype": "torch.bfloat16",
+          "expected_finite": true,
+          "max_abs": 0.125,
+          "mean_abs": 0.009146017953753471,
+          "relative_l2": 0.0067271962835279905,
+          "shape": [
+            1,
+            32,
+            29,
+            64
+          ]
+        },
+        "value": {
+          "actual_finite": true,
+          "dtype": "torch.bfloat16",
+          "expected_finite": true,
+          "max_abs": 0.109375,
+          "mean_abs": 0.009969971142709255,
+          "relative_l2": 0.013568272041931444,
+          "shape": [
+            1,
+            32,
+            29,
+            64
+          ]
+        }
+      },
+      {
+        "layer": 19,
+        "remapped_key": {
+          "actual_finite": true,
+          "dtype": "torch.bfloat16",
+          "expected_finite": true,
+          "max_abs": 0.125,
+          "mean_abs": 0.00870399922132492,
+          "relative_l2": 0.006506689798563482,
+          "shape": [
+            1,
+            32,
+            29,
+            64
+          ]
+        },
+        "value": {
+          "actual_finite": true,
+          "dtype": "torch.bfloat16",
+          "expected_finite": true,
+          "max_abs": 0.09375,
+          "mean_abs": 0.011747068725526333,
+          "relative_l2": 0.01357298527709035,
+          "shape": [
+            1,
+            32,
+            29,
+            64
+          ]
+        }
+      },
+      {
+        "layer": 20,
+        "remapped_key": {
+          "actual_finite": true,
+          "dtype": "torch.bfloat16",
+          "expected_finite": true,
+          "max_abs": 0.1875,
+          "mean_abs": 0.008609313517808914,
+          "relative_l2": 0.0066742338845394746,
+          "shape": [
+            1,
+            32,
+            29,
+            64
+          ]
+        },
+        "value": {
+          "actual_finite": true,
+          "dtype": "torch.bfloat16",
+          "expected_finite": true,
+          "max_abs": 0.140625,
+          "mean_abs": 0.013060045428574085,
+          "relative_l2": 0.013416120328307525,
+          "shape": [
+            1,
+            32,
+            29,
+            64
+          ]
+        }
+      },
+      {
+        "layer": 21,
+        "remapped_key": {
+          "actual_finite": true,
+          "dtype": "torch.bfloat16",
+          "expected_finite": true,
+          "max_abs": 0.125,
+          "mean_abs": 0.008749328553676605,
+          "relative_l2": 0.006868049374262936,
+          "shape": [
+            1,
+            32,
+            29,
+            64
+          ]
+        },
+        "value": {
+          "actual_finite": true,
+          "dtype": "torch.bfloat16",
+          "expected_finite": true,
+          "max_abs": 0.109375,
+          "mean_abs": 0.014321226626634598,
+          "relative_l2": 0.014336687354362661,
+          "shape": [
+            1,
+            32,
+            29,
+            64
+          ]
+        }
+      },
+      {
+        "layer": 22,
+        "remapped_key": {
+          "actual_finite": true,
+          "dtype": "torch.bfloat16",
+          "expected_finite": true,
+          "max_abs": 0.125,
+          "mean_abs": 0.00920246820896864,
+          "relative_l2": 0.007039908080287456,
+          "shape": [
+            1,
+            32,
+            29,
+            64
+          ]
+        },
+        "value": {
+          "actual_finite": true,
+          "dtype": "torch.bfloat16",
+          "expected_finite": true,
+          "max_abs": 0.125,
+          "mean_abs": 0.014467760920524597,
+          "relative_l2": 0.015373667214252148,
+          "shape": [
+            1,
+            32,
+            29,
+            64
+          ]
+        }
+      },
+      {
+        "layer": 23,
+        "remapped_key": {
+          "actual_finite": true,
+          "dtype": "torch.bfloat16",
+          "expected_finite": true,
+          "max_abs": 0.25,
+          "mean_abs": 0.010145861655473709,
+          "relative_l2": 0.006189307862895885,
+          "shape": [
+            1,
+            32,
+            29,
+            64
+          ]
+        },
+        "value": {
+          "actual_finite": true,
+          "dtype": "torch.bfloat16",
+          "expected_finite": true,
+          "max_abs": 0.1875,
+          "mean_abs": 0.01690247282385826,
+          "relative_l2": 0.013868462866942006,
+          "shape": [
+            1,
+            32,
+            29,
+            64
+          ]
+        }
+      }
+    ],
+    "maxima": {
+      "max_remapped_key_max_abs": 0.3125,
+      "max_remapped_key_relative_l2": 0.008578188143254057,
+      "max_value_max_abs": 0.1875,
+      "max_value_relative_l2": 0.017308626845961943
+    },
+    "tokens_identical": true,
+    "top1_mismatch_diagnostics": [
+      {
+        "actual_gap_to_expected_winner": 0.0,
+        "actual_token": ".",
+        "actual_token_id": 30,
+        "actual_winner_logit_perturbation": 0.0,
+        "batch_index": 0,
+        "expected_gap_to_actual_winner": 0.125,
+        "expected_gap_within_two_max_abs_bound": true,
+        "expected_token": " as",
+        "expected_token_id": 347,
+        "expected_winner_logit_perturbation": -0.125,
+        "flip_explained_by_observed_pairwise_perturbation": true,
+        "pairwise_absolute_perturbation": 0.125,
+        "position_max_abs": 0.765625,
+        "position_relative_l2": 0.01888518459924241,
+        "sequence_index": 27
+      },
+      {
+        "actual_gap_to_expected_winner": 0.0625,
+        "actual_token": " The",
+        "actual_token_id": 378,
+        "actual_winner_logit_perturbation": 0.0625,
+        "batch_index": 0,
+        "expected_gap_to_actual_winner": 0.0,
+        "expected_gap_within_two_max_abs_bound": true,
+        "expected_token": "\n",
+        "expected_token_id": 198,
+        "expected_winner_logit_perturbation": 0.0,
+        "flip_explained_by_observed_pairwise_perturbation": true,
+        "pairwise_absolute_perturbation": 0.0625,
+        "position_max_abs": 0.25,
+        "position_relative_l2": 0.020173198668098725,
+        "sequence_index": 28
+      }
+    ]
+  },
+  "dynamic_cache_roundtrip": {
+    "independent_storage": true,
+    "new_cache": {
+      "layers": [
+        {
+          "key": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              1,
+              64
+            ]
+          },
+          "layer": 0,
+          "value": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              1,
+              64
+            ]
+          }
+        },
+        {
+          "key": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              1,
+              64
+            ]
+          },
+          "layer": 1,
+          "value": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              1,
+              64
+            ]
+          }
+        },
+        {
+          "key": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              1,
+              64
+            ]
+          },
+          "layer": 2,
+          "value": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              1,
+              64
+            ]
+          }
+        },
+        {
+          "key": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              1,
+              64
+            ]
+          },
+          "layer": 3,
+          "value": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              1,
+              64
+            ]
+          }
+        },
+        {
+          "key": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              1,
+              64
+            ]
+          },
+          "layer": 4,
+          "value": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              1,
+              64
+            ]
+          }
+        },
+        {
+          "key": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              1,
+              64
+            ]
+          },
+          "layer": 5,
+          "value": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              1,
+              64
+            ]
+          }
+        },
+        {
+          "key": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              1,
+              64
+            ]
+          },
+          "layer": 6,
+          "value": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              1,
+              64
+            ]
+          }
+        },
+        {
+          "key": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              1,
+              64
+            ]
+          },
+          "layer": 7,
+          "value": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              1,
+              64
+            ]
+          }
+        },
+        {
+          "key": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              1,
+              64
+            ]
+          },
+          "layer": 8,
+          "value": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              1,
+              64
+            ]
+          }
+        },
+        {
+          "key": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              1,
+              64
+            ]
+          },
+          "layer": 9,
+          "value": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              1,
+              64
+            ]
+          }
+        },
+        {
+          "key": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              1,
+              64
+            ]
+          },
+          "layer": 10,
+          "value": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              1,
+              64
+            ]
+          }
+        },
+        {
+          "key": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              1,
+              64
+            ]
+          },
+          "layer": 11,
+          "value": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              1,
+              64
+            ]
+          }
+        },
+        {
+          "key": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              1,
+              64
+            ]
+          },
+          "layer": 12,
+          "value": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              1,
+              64
+            ]
+          }
+        },
+        {
+          "key": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              1,
+              64
+            ]
+          },
+          "layer": 13,
+          "value": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              1,
+              64
+            ]
+          }
+        },
+        {
+          "key": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              1,
+              64
+            ]
+          },
+          "layer": 14,
+          "value": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              1,
+              64
+            ]
+          }
+        },
+        {
+          "key": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              1,
+              64
+            ]
+          },
+          "layer": 15,
+          "value": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              1,
+              64
+            ]
+          }
+        },
+        {
+          "key": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              1,
+              64
+            ]
+          },
+          "layer": 16,
+          "value": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              1,
+              64
+            ]
+          }
+        },
+        {
+          "key": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              1,
+              64
+            ]
+          },
+          "layer": 17,
+          "value": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              1,
+              64
+            ]
+          }
+        },
+        {
+          "key": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              1,
+              64
+            ]
+          },
+          "layer": 18,
+          "value": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              1,
+              64
+            ]
+          }
+        },
+        {
+          "key": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              1,
+              64
+            ]
+          },
+          "layer": 19,
+          "value": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              1,
+              64
+            ]
+          }
+        },
+        {
+          "key": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              1,
+              64
+            ]
+          },
+          "layer": 20,
+          "value": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              1,
+              64
+            ]
+          }
+        },
+        {
+          "key": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              1,
+              64
+            ]
+          },
+          "layer": 21,
+          "value": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              1,
+              64
+            ]
+          }
+        },
+        {
+          "key": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              1,
+              64
+            ]
+          },
+          "layer": 22,
+          "value": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              1,
+              64
+            ]
+          }
+        },
+        {
+          "key": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              1,
+              64
+            ]
+          },
+          "layer": 23,
+          "value": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              1,
+              64
+            ]
+          }
+        }
+      ],
+      "maxima": {
+        "max_key_max_abs": 0.0,
+        "max_key_relative_l2": 0.0,
+        "max_value_max_abs": 0.0,
+        "max_value_relative_l2": 0.0
+      }
+    },
+    "next_logits": {
+      "actual_finite": true,
+      "dtype": "torch.bfloat16",
+      "expected_finite": true,
+      "max_abs": 0.0,
+      "mean_abs": 0.0,
+      "relative_l2": 0.0,
+      "shape": [
+        1,
+        1,
+        49152
+      ]
+    },
+    "next_logits_top1": {
+      "actual": [
+        1743
+      ],
+      "agreement_rate": 1.0,
+      "agreements": 1,
+      "expected": [
+        1743
+      ],
+      "positions": 1
+    },
+    "prefix_cache": {
+      "layers": [
+        {
+          "key": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              14,
+              64
+            ]
+          },
+          "layer": 0,
+          "value": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              14,
+              64
+            ]
+          }
+        },
+        {
+          "key": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              14,
+              64
+            ]
+          },
+          "layer": 1,
+          "value": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              14,
+              64
+            ]
+          }
+        },
+        {
+          "key": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              14,
+              64
+            ]
+          },
+          "layer": 2,
+          "value": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              14,
+              64
+            ]
+          }
+        },
+        {
+          "key": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              14,
+              64
+            ]
+          },
+          "layer": 3,
+          "value": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              14,
+              64
+            ]
+          }
+        },
+        {
+          "key": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              14,
+              64
+            ]
+          },
+          "layer": 4,
+          "value": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              14,
+              64
+            ]
+          }
+        },
+        {
+          "key": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              14,
+              64
+            ]
+          },
+          "layer": 5,
+          "value": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              14,
+              64
+            ]
+          }
+        },
+        {
+          "key": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              14,
+              64
+            ]
+          },
+          "layer": 6,
+          "value": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              14,
+              64
+            ]
+          }
+        },
+        {
+          "key": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              14,
+              64
+            ]
+          },
+          "layer": 7,
+          "value": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              14,
+              64
+            ]
+          }
+        },
+        {
+          "key": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              14,
+              64
+            ]
+          },
+          "layer": 8,
+          "value": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              14,
+              64
+            ]
+          }
+        },
+        {
+          "key": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              14,
+              64
+            ]
+          },
+          "layer": 9,
+          "value": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              14,
+              64
+            ]
+          }
+        },
+        {
+          "key": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              14,
+              64
+            ]
+          },
+          "layer": 10,
+          "value": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              14,
+              64
+            ]
+          }
+        },
+        {
+          "key": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              14,
+              64
+            ]
+          },
+          "layer": 11,
+          "value": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              14,
+              64
+            ]
+          }
+        },
+        {
+          "key": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              14,
+              64
+            ]
+          },
+          "layer": 12,
+          "value": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              14,
+              64
+            ]
+          }
+        },
+        {
+          "key": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              14,
+              64
+            ]
+          },
+          "layer": 13,
+          "value": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              14,
+              64
+            ]
+          }
+        },
+        {
+          "key": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              14,
+              64
+            ]
+          },
+          "layer": 14,
+          "value": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              14,
+              64
+            ]
+          }
+        },
+        {
+          "key": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              14,
+              64
+            ]
+          },
+          "layer": 15,
+          "value": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              14,
+              64
+            ]
+          }
+        },
+        {
+          "key": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              14,
+              64
+            ]
+          },
+          "layer": 16,
+          "value": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              14,
+              64
+            ]
+          }
+        },
+        {
+          "key": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              14,
+              64
+            ]
+          },
+          "layer": 17,
+          "value": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              14,
+              64
+            ]
+          }
+        },
+        {
+          "key": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              14,
+              64
+            ]
+          },
+          "layer": 18,
+          "value": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              14,
+              64
+            ]
+          }
+        },
+        {
+          "key": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              14,
+              64
+            ]
+          },
+          "layer": 19,
+          "value": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              14,
+              64
+            ]
+          }
+        },
+        {
+          "key": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              14,
+              64
+            ]
+          },
+          "layer": 20,
+          "value": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              14,
+              64
+            ]
+          }
+        },
+        {
+          "key": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              14,
+              64
+            ]
+          },
+          "layer": 21,
+          "value": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              14,
+              64
+            ]
+          }
+        },
+        {
+          "key": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              14,
+              64
+            ]
+          },
+          "layer": 22,
+          "value": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              14,
+              64
+            ]
+          }
+        },
+        {
+          "key": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              14,
+              64
+            ]
+          },
+          "layer": 23,
+          "value": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              14,
+              64
+            ]
+          }
+        }
+      ],
+      "maxima": {
+        "max_key_max_abs": 0.0,
+        "max_key_relative_l2": 0.0,
+        "max_value_max_abs": 0.0,
+        "max_value_relative_l2": 0.0
+      }
+    }
+  },
+  "experiment": "E0_correctness",
+  "inputs": {
+    "prefix_length": 14,
+    "prefix_text": "A careful engineer checks the locked language model before the controlled cache experiment.",
+    "prefix_token_ids": [
+      49,
+      5649,
+      10776,
+      11139,
+      260,
+      17442,
+      1789,
+      1743,
+      1092,
+      260,
+      5918,
+      13842,
+      4308,
+      30
+    ],
+    "span_length": 15,
+    "span_text": " The copied span is replayed under exactly the same causal prefix and mask.",
+    "span_token_ids": [
+      378,
+      19309,
+      9108,
+      314,
+      298,
+      40806,
+      656,
+      3869,
+      260,
+      1142,
+      21105,
+      14496,
+      284,
+      8052,
+      30
+    ]
+  },
+  "model": {
+    "attention_implementation": "eager",
+    "class": "LlamaForCausalLM",
+    "dtype": "torch.bfloat16",
+    "head_dim": 64,
+    "id": "HuggingFaceTB/SmolLM2-1.7B",
+    "local_path": "<REMOTE_HOME>/addressed-span-research/artifacts/models/smollm2-1.7b-base/effd688a12921b4cc83e3312b6feb579f70f9c71",
+    "num_hidden_layers": 24,
+    "num_key_value_heads": 32,
+    "revision": "effd688a12921b4cc83e3312b6feb579f70f9c71"
+  },
+  "runtime": {
+    "device": "cuda:0",
+    "seed": 20260720,
+    "torch": "2.12.1+cu130",
+    "transformers": "5.14.1",
+    "visible_gpu_name": "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition"
+  },
+  "same_schedule_repeatability": {
+    "chunk_logits": {
+      "actual_finite": true,
+      "dtype": "torch.bfloat16",
+      "expected_finite": true,
+      "max_abs": 0.0,
+      "mean_abs": 0.0,
+      "relative_l2": 0.0,
+      "shape": [
+        1,
+        15,
+        49152
+      ]
+    },
+    "chunk_new_cache": {
+      "layers": [
+        {
+          "key": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          },
+          "layer": 0,
+          "value": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          }
+        },
+        {
+          "key": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          },
+          "layer": 1,
+          "value": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          }
+        },
+        {
+          "key": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          },
+          "layer": 2,
+          "value": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          }
+        },
+        {
+          "key": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          },
+          "layer": 3,
+          "value": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          }
+        },
+        {
+          "key": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          },
+          "layer": 4,
+          "value": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          }
+        },
+        {
+          "key": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          },
+          "layer": 5,
+          "value": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          }
+        },
+        {
+          "key": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          },
+          "layer": 6,
+          "value": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          }
+        },
+        {
+          "key": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          },
+          "layer": 7,
+          "value": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          }
+        },
+        {
+          "key": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          },
+          "layer": 8,
+          "value": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          }
+        },
+        {
+          "key": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          },
+          "layer": 9,
+          "value": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          }
+        },
+        {
+          "key": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          },
+          "layer": 10,
+          "value": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          }
+        },
+        {
+          "key": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          },
+          "layer": 11,
+          "value": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          }
+        },
+        {
+          "key": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          },
+          "layer": 12,
+          "value": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          }
+        },
+        {
+          "key": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          },
+          "layer": 13,
+          "value": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          }
+        },
+        {
+          "key": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          },
+          "layer": 14,
+          "value": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          }
+        },
+        {
+          "key": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          },
+          "layer": 15,
+          "value": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          }
+        },
+        {
+          "key": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          },
+          "layer": 16,
+          "value": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          }
+        },
+        {
+          "key": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          },
+          "layer": 17,
+          "value": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          }
+        },
+        {
+          "key": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          },
+          "layer": 18,
+          "value": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          }
+        },
+        {
+          "key": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          },
+          "layer": 19,
+          "value": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          }
+        },
+        {
+          "key": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          },
+          "layer": 20,
+          "value": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          }
+        },
+        {
+          "key": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          },
+          "layer": 21,
+          "value": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          }
+        },
+        {
+          "key": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          },
+          "layer": 22,
+          "value": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          }
+        },
+        {
+          "key": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          },
+          "layer": 23,
+          "value": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          }
+        }
+      ],
+      "maxima": {
+        "max_key_max_abs": 0.0,
+        "max_key_relative_l2": 0.0,
+        "max_value_max_abs": 0.0,
+        "max_value_relative_l2": 0.0
+      }
+    },
+    "serial_logits": {
+      "actual_finite": true,
+      "dtype": "torch.bfloat16",
+      "expected_finite": true,
+      "max_abs": 0.0,
+      "mean_abs": 0.0,
+      "relative_l2": 0.0,
+      "shape": [
+        1,
+        15,
+        49152
+      ]
+    },
+    "serial_new_cache": {
+      "layers": [
+        {
+          "key": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          },
+          "layer": 0,
+          "value": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          }
+        },
+        {
+          "key": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          },
+          "layer": 1,
+          "value": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          }
+        },
+        {
+          "key": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          },
+          "layer": 2,
+          "value": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          }
+        },
+        {
+          "key": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          },
+          "layer": 3,
+          "value": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          }
+        },
+        {
+          "key": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          },
+          "layer": 4,
+          "value": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          }
+        },
+        {
+          "key": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          },
+          "layer": 5,
+          "value": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          }
+        },
+        {
+          "key": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          },
+          "layer": 6,
+          "value": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          }
+        },
+        {
+          "key": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          },
+          "layer": 7,
+          "value": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          }
+        },
+        {
+          "key": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          },
+          "layer": 8,
+          "value": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          }
+        },
+        {
+          "key": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          },
+          "layer": 9,
+          "value": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          }
+        },
+        {
+          "key": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          },
+          "layer": 10,
+          "value": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          }
+        },
+        {
+          "key": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          },
+          "layer": 11,
+          "value": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          }
+        },
+        {
+          "key": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          },
+          "layer": 12,
+          "value": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          }
+        },
+        {
+          "key": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          },
+          "layer": 13,
+          "value": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          }
+        },
+        {
+          "key": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          },
+          "layer": 14,
+          "value": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          }
+        },
+        {
+          "key": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          },
+          "layer": 15,
+          "value": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          }
+        },
+        {
+          "key": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          },
+          "layer": 16,
+          "value": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          }
+        },
+        {
+          "key": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          },
+          "layer": 17,
+          "value": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          }
+        },
+        {
+          "key": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          },
+          "layer": 18,
+          "value": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          }
+        },
+        {
+          "key": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          },
+          "layer": 19,
+          "value": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          }
+        },
+        {
+          "key": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          },
+          "layer": 20,
+          "value": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          }
+        },
+        {
+          "key": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          },
+          "layer": 21,
+          "value": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          }
+        },
+        {
+          "key": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          },
+          "layer": 22,
+          "value": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          }
+        },
+        {
+          "key": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          },
+          "layer": 23,
+          "value": {
+            "actual_finite": true,
+            "dtype": "torch.bfloat16",
+            "expected_finite": true,
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "relative_l2": 0.0,
+            "shape": [
+              1,
+              32,
+              15,
+              64
+            ]
+          }
+        }
+      ],
+      "maxima": {
+        "max_key_max_abs": 0.0,
+        "max_key_relative_l2": 0.0,
+        "max_value_max_abs": 0.0,
+        "max_value_relative_l2": 0.0
+      }
+    }
+  },
+  "status": "pass",
+  "tolerances": {
+    "bf16_relative_floor": 0.015625,
+    "calibration": "four times the observed chunk-vs-serial BF16 gold discrepancy, with a two-epsilon BF16 floor and a 0.05 gross-error cap",
+    "gross_relative_error_limit": 0.05,
+    "key_relative_l2": 0.027698546009692415,
+    "logits_relative_l2": 0.04200413124506336,
+    "value_relative_l2": 0.05
+  }
+}

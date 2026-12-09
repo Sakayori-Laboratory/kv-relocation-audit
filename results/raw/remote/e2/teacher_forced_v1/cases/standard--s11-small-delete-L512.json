@@ -1,0 +1,858 @@
+{
+  "case_id": "s11-small-delete-L512",
+  "closed_loop_generation": false,
+  "completed_at": "2026-07-19T19:10:08.667857Z",
+  "dataset": "standard",
+  "gold_path_token_ids_sha256": "7c0e72897967f033b9381843ab1566f6067994898f31118b97e36d619e4f17d1",
+  "job_id": "standard--s11-small-delete-L512",
+  "metrics": {
+    "horizon_aggregates": {
+      "1": {
+        "js_nats": {
+          "endpoint": 7.858656317694113e-06,
+          "max": 7.858656317694113e-06,
+          "mean": 7.858656317694113e-06
+        },
+        "kl_nats": {
+          "endpoint": 3.2756484870333225e-05,
+          "max": 3.2756484870333225e-05,
+          "mean": 3.2756484870333225e-05
+        },
+        "logits_relative_l2": {
+          "endpoint": 0.03373454883694649,
+          "max": 0.03373454883694649,
+          "mean": 0.03373454883694649
+        },
+        "top1_agreement": {
+          "endpoint": 1.0,
+          "max": 1.0,
+          "mean": 1.0
+        },
+        "top5_set_agreement": {
+          "endpoint": 0.800000011920929,
+          "max": 0.800000011920929,
+          "mean": 0.800000011920929
+        },
+        "total_variation": {
+          "endpoint": 0.00022753741359338164,
+          "max": 0.00022753741359338164,
+          "mean": 0.00022753741359338164
+        }
+      },
+      "16": {
+        "js_nats": {
+          "endpoint": 7.869944056437816e-07,
+          "max": 7.858656317694113e-06,
+          "mean": 1.842848373456718e-06
+        },
+        "kl_nats": {
+          "endpoint": 3.3881369745358825e-06,
+          "max": 3.2756484870333225e-05,
+          "mean": 7.619895463051307e-06
+        },
+        "logits_relative_l2": {
+          "endpoint": 0.04226689413189888,
+          "max": 0.050406794995069504,
+          "mean": 0.03419901372399181
+        },
+        "top1_agreement": {
+          "endpoint": 1.0,
+          "max": 1.0,
+          "mean": 1.0
+        },
+        "top5_set_agreement": {
+          "endpoint": 1.0,
+          "max": 1.0,
+          "mean": 0.9750000014901161
+        },
+        "total_variation": {
+          "endpoint": 3.0576764402212575e-05,
+          "max": 0.00022753741359338164,
+          "mean": 5.377219639512987e-05
+        }
+      },
+      "4": {
+        "js_nats": {
+          "endpoint": 2.902393134718295e-07,
+          "max": 7.858656317694113e-06,
+          "mean": 2.9645869972227956e-06
+        },
+        "kl_nats": {
+          "endpoint": 1.0776680028357077e-06,
+          "max": 3.2756484870333225e-05,
+          "mean": 1.2174803146081103e-05
+        },
+        "logits_relative_l2": {
+          "endpoint": 0.02849273942410946,
+          "max": 0.03373454883694649,
+          "mean": 0.0293179196305573
+        },
+        "top1_agreement": {
+          "endpoint": 1.0,
+          "max": 1.0,
+          "mean": 1.0
+        },
+        "top5_set_agreement": {
+          "endpoint": 1.0,
+          "max": 1.0,
+          "mean": 0.9500000029802322
+        },
+        "total_variation": {
+          "endpoint": 1.0818334885698278e-05,
+          "max": 0.00022753741359338164,
+          "mean": 7.558283891739848e-05
+        }
+      },
+      "64": {
+        "js_nats": {
+          "endpoint": 4.0149780033971183e-07,
+          "max": 0.008862581104040146,
+          "mean": 0.00025522864740767925
+        },
+        "kl_nats": {
+          "endpoint": 1.4721690604346804e-06,
+          "max": 0.04353007674217224,
+          "mean": 0.0011457348240757614
+        },
+        "logits_relative_l2": {
+          "endpoint": 0.04155273362994194,
+          "max": 0.109204962849617,
+          "mean": 0.030637419302365743
+        },
+        "top1_agreement": {
+          "endpoint": 1.0,
+          "max": 1.0,
+          "mean": 1.0
+        },
+        "top5_set_agreement": {
+          "endpoint": 1.0,
+          "max": 1.0,
+          "mean": 0.9625000022351742
+        },
+        "total_variation": {
+          "endpoint": 1.609122773515992e-05,
+          "max": 0.08215601742267609,
+          "mean": 0.003981835122311317
+        }
+      }
+    },
+    "per_step": [
+      {
+        "candidate_top1_token_id": 14175,
+        "gold_tokens_consumed": 1,
+        "gold_top1_token_id": 14175,
+        "js_nats": 7.858656317694113e-06,
+        "kl_nats": 3.2756484870333225e-05,
+        "logits_relative_l2": 0.03373454883694649,
+        "top1_agreement": 1.0,
+        "top5_set_agreement": 0.800000011920929,
+        "total_variation": 0.00022753741359338164
+      },
+      {
+        "candidate_top1_token_id": 11,
+        "gold_tokens_consumed": 2,
+        "gold_top1_token_id": 11,
+        "js_nats": 1.3224794201960322e-06,
+        "kl_nats": 5.4195743359741755e-06,
+        "logits_relative_l2": 0.023812171071767807,
+        "top1_agreement": 1.0,
+        "top5_set_agreement": 1.0,
+        "total_variation": 2.596887861727737e-05
+      },
+      {
+        "candidate_top1_token_id": 68125,
+        "gold_tokens_consumed": 3,
+        "gold_top1_token_id": 68125,
+        "js_nats": 2.386972937529208e-06,
+        "kl_nats": 9.445485375181306e-06,
+        "logits_relative_l2": 0.03123221918940544,
+        "top1_agreement": 1.0,
+        "top5_set_agreement": 1.0,
+        "total_variation": 3.8006728573236614e-05
+      },
+      {
+        "candidate_top1_token_id": 61072,
+        "gold_tokens_consumed": 4,
+        "gold_top1_token_id": 61072,
+        "js_nats": 2.902393134718295e-07,
+        "kl_nats": 1.0776680028357077e-06,
+        "logits_relative_l2": 0.02849273942410946,
+        "top1_agreement": 1.0,
+        "top5_set_agreement": 1.0,
+        "total_variation": 1.0818334885698278e-05
+      },
+      {
+        "candidate_top1_token_id": 11,
+        "gold_tokens_consumed": 5,
+        "gold_top1_token_id": 11,
+        "js_nats": 1.139922005677363e-06,
+        "kl_nats": 4.586178874887992e-06,
+        "logits_relative_l2": 0.050406794995069504,
+        "top1_agreement": 1.0,
+        "top5_set_agreement": 1.0,
+        "total_variation": 3.915301931556314e-05
+      },
+      {
+        "candidate_top1_token_id": 323,
+        "gold_tokens_consumed": 6,
+        "gold_top1_token_id": 323,
+        "js_nats": 1.3286866078487947e-06,
+        "kl_nats": 5.492257514561061e-06,
+        "logits_relative_l2": 0.03068268857896328,
+        "top1_agreement": 1.0,
+        "top5_set_agreement": 1.0,
+        "total_variation": 2.1402909624157473e-05
+      },
+      {
+        "candidate_top1_token_id": 1293,
+        "gold_tokens_consumed": 7,
+        "gold_top1_token_id": 1293,
+        "js_nats": 4.960401383868884e-06,
+        "kl_nats": 2.0216277334839106e-05,
+        "logits_relative_l2": 0.043693799525499344,
+        "top1_agreement": 1.0,
+        "top5_set_agreement": 0.800000011920929,
+        "total_variation": 9.26437642192468e-05
+      },
+      {
+        "candidate_top1_token_id": 3322,
+        "gold_tokens_consumed": 8,
+        "gold_top1_token_id": 3322,
+        "js_nats": 8.352324130100897e-07,
+        "kl_nats": 3.6079327401239425e-06,
+        "logits_relative_l2": 0.037557970732450485,
+        "top1_agreement": 1.0,
+        "top5_set_agreement": 1.0,
+        "total_variation": 2.750736712187063e-05
+      },
+      {
+        "candidate_top1_token_id": 311,
+        "gold_tokens_consumed": 9,
+        "gold_top1_token_id": 311,
+        "js_nats": 2.317643748028786e-07,
+        "kl_nats": 1.093451032829762e-06,
+        "logits_relative_l2": 0.04872165247797966,
+        "top1_agreement": 1.0,
+        "top5_set_agreement": 1.0,
+        "total_variation": 1.0768046195153147e-05
+      },
+      {
+        "candidate_top1_token_id": 1824,
+        "gold_tokens_consumed": 10,
+        "gold_top1_token_id": 1824,
+        "js_nats": 5.793382342744735e-07,
+        "kl_nats": 2.1663313418684993e-06,
+        "logits_relative_l2": 0.02882147952914238,
+        "top1_agreement": 1.0,
+        "top5_set_agreement": 1.0,
+        "total_variation": 1.9411487301113084e-05
+      },
+      {
+        "candidate_top1_token_id": 4734,
+        "gold_tokens_consumed": 11,
+        "gold_top1_token_id": 4734,
+        "js_nats": 4.300909495214e-06,
+        "kl_nats": 1.8230395653517917e-05,
+        "logits_relative_l2": 0.03120920993387699,
+        "top1_agreement": 1.0,
+        "top5_set_agreement": 1.0,
+        "total_variation": 0.00014340304187498987
+      },
+      {
+        "candidate_top1_token_id": 45958,
+        "gold_tokens_consumed": 12,
+        "gold_top1_token_id": 45958,
+        "js_nats": 1.1257379810558632e-06,
+        "kl_nats": 4.956960765412077e-06,
+        "logits_relative_l2": 0.02446175366640091,
+        "top1_agreement": 1.0,
+        "top5_set_agreement": 1.0,
+        "total_variation": 5.836785931023769e-05
+      },
+      {
+        "candidate_top1_token_id": 38717,
+        "gold_tokens_consumed": 13,
+        "gold_top1_token_id": 38717,
+        "js_nats": 9.714603947941214e-07,
+        "kl_nats": 3.5600969567894936e-06,
+        "logits_relative_l2": 0.02333160862326622,
+        "top1_agreement": 1.0,
+        "top5_set_agreement": 1.0,
+        "total_variation": 5.1992275984957814e-05
+      },
+      {
+        "candidate_top1_token_id": 83390,
+        "gold_tokens_consumed": 14,
+        "gold_top1_token_id": 83390,
+        "js_nats": 9.796478934731567e-07,
+        "kl_nats": 4.33324839832494e-06,
+        "logits_relative_l2": 0.03272900730371475,
+        "top1_agreement": 1.0,
+        "top5_set_agreement": 1.0,
+        "total_variation": 4.216974775772542e-05
+      },
+      {
+        "candidate_top1_token_id": 2041,
+        "gold_tokens_consumed": 15,
+        "gold_top1_token_id": 2041,
+        "js_nats": 3.871307967528992e-07,
+        "kl_nats": 1.5878472368058283e-06,
+        "logits_relative_l2": 0.03602968156337738,
+        "top1_agreement": 1.0,
+        "top5_set_agreement": 1.0,
+        "total_variation": 2.062750354525633e-05
+      },
+      {
+        "candidate_top1_token_id": 27268,
+        "gold_tokens_consumed": 16,
+        "gold_top1_token_id": 27268,
+        "js_nats": 7.869944056437816e-07,
+        "kl_nats": 3.3881369745358825e-06,
+        "logits_relative_l2": 0.04226689413189888,
+        "top1_agreement": 1.0,
+        "top5_set_agreement": 1.0,
+        "total_variation": 3.0576764402212575e-05
+      },
+      {
+        "candidate_top1_token_id": 3950,
+        "gold_tokens_consumed": 17,
+        "gold_top1_token_id": 3950,
+        "js_nats": 1.2146001608925872e-06,
+        "kl_nats": 4.6170644054654986e-06,
+        "logits_relative_l2": 0.026717670261859894,
+        "top1_agreement": 1.0,
+        "top5_set_agreement": 1.0,
+        "total_variation": 5.3071889851707965e-05
+      },
+      {
+        "candidate_top1_token_id": 28360,
+        "gold_tokens_consumed": 18,
+        "gold_top1_token_id": 28360,
+        "js_nats": 3.249458131904248e-06,
+        "kl_nats": 1.4058634405955672e-05,
+        "logits_relative_l2": 0.044871434569358826,
+        "top1_agreement": 1.0,
+        "top5_set_agreement": 1.0,
+        "total_variation": 6.14933087490499e-05
+      },
+      {
+        "candidate_top1_token_id": 13,
+        "gold_tokens_consumed": 19,
+        "gold_top1_token_id": 13,
+        "js_nats": 0.00017235358245670795,
+        "kl_nats": 0.0006783921853639185,
+        "logits_relative_l2": 0.03163815662264824,
+        "top1_agreement": 1.0,
+        "top5_set_agreement": 1.0,
+        "total_variation": 0.01097563561052084
+      },
+      {
+        "candidate_top1_token_id": 151643,
+        "gold_tokens_consumed": 20,
+        "gold_top1_token_id": 151643,
+        "js_nats": 5.0032627768814564e-05,
+        "kl_nats": 0.00020326489175204188,
+        "logits_relative_l2": 0.036929044872522354,
+        "top1_agreement": 1.0,
+        "top5_set_agreement": 1.0,
+        "total_variation": 0.0017696013674139977
+      },
+      {
+        "candidate_top1_token_id": 33975,
+        "gold_tokens_consumed": 21,
+        "gold_top1_token_id": 33975,
+        "js_nats": 0.0002211753890151158,
+        "kl_nats": 0.0008827229030430317,
+        "logits_relative_l2": 0.030069515109062195,
+        "top1_agreement": 1.0,
+        "top5_set_agreement": 1.0,
+        "total_variation": 0.013229859992861748
+      },
+      {
+        "candidate_top1_token_id": 25,
+        "gold_tokens_consumed": 22,
+        "gold_top1_token_id": 25,
+        "js_nats": 0.008862581104040146,
+        "kl_nats": 0.04353007674217224,
+        "logits_relative_l2": 0.109204962849617,
+        "top1_agreement": 1.0,
+        "top5_set_agreement": 1.0,
+        "total_variation": 0.07176777720451355
+      },
+      {
+        "candidate_top1_token_id": 11538,
+        "gold_tokens_consumed": 23,
+        "gold_top1_token_id": 11538,
+        "js_nats": 0.005344638135284185,
+        "kl_nats": 0.0213497132062912,
+        "logits_relative_l2": 0.06690505892038345,
+        "top1_agreement": 1.0,
+        "top5_set_agreement": 0.6000000238418579,
+        "total_variation": 0.08215601742267609
+      },
+      {
+        "candidate_top1_token_id": 220,
+        "gold_tokens_consumed": 24,
+        "gold_top1_token_id": 220,
+        "js_nats": 8.095783414319158e-05,
+        "kl_nats": 0.00033895781962201,
+        "logits_relative_l2": 0.03577302023768425,
+        "top1_agreement": 1.0,
+        "top5_set_agreement": 1.0,
+        "total_variation": 0.002225185977295041
+      },
+      {
+        "candidate_top1_token_id": 16,
+        "gold_tokens_consumed": 25,
+        "gold_top1_token_id": 16,
+        "js_nats": 0.00014741465565748513,
+        "kl_nats": 0.0006002715090289712,
+        "logits_relative_l2": 0.034697193652391434,
+        "top1_agreement": 1.0,
+        "top5_set_agreement": 1.0,
+        "total_variation": 0.00943668931722641
+      },
+      {
+        "candidate_top1_token_id": 16,
+        "gold_tokens_consumed": 26,
+        "gold_top1_token_id": 16,
+        "js_nats": 0.0003013010136783123,
+        "kl_nats": 0.0011928664753213525,
+        "logits_relative_l2": 0.02392106130719185,
+        "top1_agreement": 1.0,
+        "top5_set_agreement": 1.0,
+        "total_variation": 0.01785709336400032
+      },
+      {
+        "candidate_top1_token_id": 7424,
+        "gold_tokens_consumed": 27,
+        "gold_top1_token_id": 7424,
+        "js_nats": 0.0009156409651041031,
+        "kl_nats": 0.0035820920020341873,
+        "logits_relative_l2": 0.02684852108359337,
+        "top1_agreement": 1.0,
+        "top5_set_agreement": 0.800000011920929,
+        "total_variation": 0.03459121659398079
+      },
+      {
+        "candidate_top1_token_id": 264,
+        "gold_tokens_consumed": 28,
+        "gold_top1_token_id": 264,
+        "js_nats": 4.800087026524125e-06,
+        "kl_nats": 1.8936032574856654e-05,
+        "logits_relative_l2": 0.011909985914826393,
+        "top1_agreement": 1.0,
+        "top5_set_agreement": 1.0,
+        "total_variation": 0.00021837763779331
+      },
+      {
+        "candidate_top1_token_id": 14021,
+        "gold_tokens_consumed": 29,
+        "gold_top1_token_id": 14021,
+        "js_nats": 1.8747232388705015e-05,
+        "kl_nats": 7.350777741521597e-05,
+        "logits_relative_l2": 0.017674630507826805,
+        "top1_agreement": 1.0,
+        "top5_set_agreement": 1.0,
+        "total_variation": 0.0014259981689974666
+      },
+      {
+        "candidate_top1_token_id": 1424,
+        "gold_tokens_consumed": 30,
+        "gold_top1_token_id": 1424,
+        "js_nats": 1.4656819985248148e-05,
+        "kl_nats": 5.781359504908323e-05,
+        "logits_relative_l2": 0.014746731147170067,
+        "top1_agreement": 1.0,
+        "top5_set_agreement": 0.800000011920929,
+        "total_variation": 0.0010793550172820687
+      },
+      {
+        "candidate_top1_token_id": 1847,
+        "gold_tokens_consumed": 31,
+        "gold_top1_token_id": 1847,
+        "js_nats": 5.275737890997334e-08,
+        "kl_nats": 2.0910617593017378e-07,
+        "logits_relative_l2": 0.025650378316640854,
+        "top1_agreement": 1.0,
+        "top5_set_agreement": 1.0,
+        "total_variation": 1.3699659575650003e-06
+      },
+      {
+        "candidate_top1_token_id": 518,
+        "gold_tokens_consumed": 32,
+        "gold_top1_token_id": 518,
+        "js_nats": 3.533113385856268e-06,
+        "kl_nats": 1.3788059732178226e-05,
+        "logits_relative_l2": 0.014184864237904549,
+        "top1_agreement": 1.0,
+        "top5_set_agreement": 1.0,
+        "total_variation": 0.00022904212528374046
+      },
+      {
+        "candidate_top1_token_id": 279,
+        "gold_tokens_consumed": 33,
+        "gold_top1_token_id": 279,
+        "js_nats": 1.716114638838917e-06,
+        "kl_nats": 7.103659299900755e-06,
+        "logits_relative_l2": 0.01714096963405609,
+        "top1_agreement": 1.0,
+        "top5_set_agreement": 1.0,
+        "total_variation": 0.00010636346996761858
+      },
+      {
+        "candidate_top1_token_id": 14796,
+        "gold_tokens_consumed": 34,
+        "gold_top1_token_id": 14796,
+        "js_nats": 3.0016424716450274e-05,
+        "kl_nats": 0.00012092830729670823,
+        "logits_relative_l2": 0.02175946533679962,
+        "top1_agreement": 1.0,
+        "top5_set_agreement": 1.0,
+        "total_variation": 0.001305149169638753
+      },
+      {
+        "candidate_top1_token_id": 26594,
+        "gold_tokens_consumed": 35,
+        "gold_top1_token_id": 26594,
+        "js_nats": 2.5969384296331555e-06,
+        "kl_nats": 1.0241739801131189e-05,
+        "logits_relative_l2": 0.020322434604167938,
+        "top1_agreement": 1.0,
+        "top5_set_agreement": 1.0,
+        "total_variation": 0.0001519015058875084
+      },
+      {
+        "candidate_top1_token_id": 13,
+        "gold_tokens_consumed": 36,
+        "gold_top1_token_id": 13,
+        "js_nats": 8.550752681912854e-06,
+        "kl_nats": 3.536991425789893e-05,
+        "logits_relative_l2": 0.015200505964457989,
+        "top1_agreement": 1.0,
+        "top5_set_agreement": 1.0,
+        "total_variation": 0.000373083574231714
+      },
+      {
+        "candidate_top1_token_id": 576,
+        "gold_tokens_consumed": 37,
+        "gold_top1_token_id": 576,
+        "js_nats": 1.422603236278519e-05,
+        "kl_nats": 5.8450263168197125e-05,
+        "logits_relative_l2": 0.02852576971054077,
+        "top1_agreement": 1.0,
+        "top5_set_agreement": 0.800000011920929,
+        "total_variation": 0.0007745177717879415
+      },
+      {
+        "candidate_top1_token_id": 2070,
+        "gold_tokens_consumed": 38,
+        "gold_top1_token_id": 2070,
+        "js_nats": 3.7727804738096893e-06,
+        "kl_nats": 1.4469980669673532e-05,
+        "logits_relative_l2": 0.017462974414229393,
+        "top1_agreement": 1.0,
+        "top5_set_agreement": 1.0,
+        "total_variation": 0.00024299697543028742
+      },
+      {
+        "candidate_top1_token_id": 42968,
+        "gold_tokens_consumed": 39,
+        "gold_top1_token_id": 42968,
+        "js_nats": 2.068701405733009e-06,
+        "kl_nats": 8.1389989645686e-06,
+        "logits_relative_l2": 0.019521648064255714,
+        "top1_agreement": 1.0,
+        "top5_set_agreement": 1.0,
+        "total_variation": 9.124162897933275e-05
+      },
+      {
+        "candidate_top1_token_id": 7707,
+        "gold_tokens_consumed": 40,
+        "gold_top1_token_id": 7707,
+        "js_nats": 3.466017369646579e-05,
+        "kl_nats": 0.0001373436243738979,
+        "logits_relative_l2": 0.025082392618060112,
+        "top1_agreement": 1.0,
+        "top5_set_agreement": 1.0,
+        "total_variation": 0.0015657239127904177
+      },
+      {
+        "candidate_top1_token_id": 279,
+        "gold_tokens_consumed": 41,
+        "gold_top1_token_id": 279,
+        "js_nats": 1.1108199942100327e-06,
+        "kl_nats": 4.59249804407591e-06,
+        "logits_relative_l2": 0.016773030161857605,
+        "top1_agreement": 1.0,
+        "top5_set_agreement": 1.0,
+        "total_variation": 6.307533476501703e-05
+      },
+      {
+        "candidate_top1_token_id": 8499,
+        "gold_tokens_consumed": 42,
+        "gold_top1_token_id": 8499,
+        "js_nats": 1.5978912415448576e-06,
+        "kl_nats": 6.570786354131997e-06,
+        "logits_relative_l2": 0.030747216194868088,
+        "top1_agreement": 1.0,
+        "top5_set_agreement": 1.0,
+        "total_variation": 6.949114322196692e-05
+      },
+      {
+        "candidate_top1_token_id": 15444,
+        "gold_tokens_consumed": 43,
+        "gold_top1_token_id": 15444,
+        "js_nats": 2.0030565792694688e-06,
+        "kl_nats": 8.458173397229984e-06,
+        "logits_relative_l2": 0.026476405560970306,
+        "top1_agreement": 1.0,
+        "top5_set_agreement": 1.0,
+        "total_variation": 7.357719732681289e-05
+      },
+      {
+        "candidate_top1_token_id": 448,
+        "gold_tokens_consumed": 44,
+        "gold_top1_token_id": 448,
+        "js_nats": 2.35612787946593e-06,
+        "kl_nats": 9.893957212625537e-06,
+        "logits_relative_l2": 0.033319853246212006,
+        "top1_agreement": 1.0,
+        "top5_set_agreement": 1.0,
+        "total_variation": 9.066760685527697e-05
+      },
+      {
+        "candidate_top1_token_id": 279,
+        "gold_tokens_consumed": 45,
+        "gold_top1_token_id": 279,
+        "js_nats": 2.434726638966822e-06,
+        "kl_nats": 1.0035510058514774e-05,
+        "logits_relative_l2": 0.02164618857204914,
+        "top1_agreement": 1.0,
+        "top5_set_agreement": 0.800000011920929,
+        "total_variation": 6.198009941726923e-05
+      },
+      {
+        "candidate_top1_token_id": 6556,
+        "gold_tokens_consumed": 46,
+        "gold_top1_token_id": 6556,
+        "js_nats": 2.029923052759841e-06,
+        "kl_nats": 8.30829594633542e-06,
+        "logits_relative_l2": 0.02761393040418625,
+        "top1_agreement": 1.0,
+        "top5_set_agreement": 0.800000011920929,
+        "total_variation": 7.476203609257936e-05
+      },
+      {
+        "candidate_top1_token_id": 46933,
+        "gold_tokens_consumed": 47,
+        "gold_top1_token_id": 46933,
+        "js_nats": 1.6216044969041832e-06,
+        "kl_nats": 6.643858796451241e-06,
+        "logits_relative_l2": 0.02568075805902481,
+        "top1_agreement": 1.0,
+        "top5_set_agreement": 1.0,
+        "total_variation": 8.319731568917632e-05
+      },
+      {
+        "candidate_top1_token_id": 11,
+        "gold_tokens_consumed": 48,
+        "gold_top1_token_id": 11,
+        "js_nats": 1.647161525397678e-06,
+        "kl_nats": 6.631070391449612e-06,
+        "logits_relative_l2": 0.019798878580331802,
+        "top1_agreement": 1.0,
+        "top5_set_agreement": 1.0,
+        "total_variation": 8.428226283285767e-05
+      },
+      {
+        "candidate_top1_token_id": 10067,
+        "gold_tokens_consumed": 49,
+        "gold_top1_token_id": 10067,
+        "js_nats": 3.5260927688796073e-06,
+        "kl_nats": 1.4662804460385814e-05,
+        "logits_relative_l2": 0.03033243492245674,
+        "top1_agreement": 1.0,
+        "top5_set_agreement": 1.0,
+        "total_variation": 0.00017018236394505948
+      },
+      {
+        "candidate_top1_token_id": 1449,
+        "gold_tokens_consumed": 50,
+        "gold_top1_token_id": 1449,
+        "js_nats": 5.306870320964663e-07,
+        "kl_nats": 2.338019157832605e-06,
+        "logits_relative_l2": 0.02886204607784748,
+        "top1_agreement": 1.0,
+        "top5_set_agreement": 1.0,
+        "total_variation": 1.854689253377728e-05
+      },
+      {
+        "candidate_top1_token_id": 48826,
+        "gold_tokens_consumed": 51,
+        "gold_top1_token_id": 48826,
+        "js_nats": 7.587306782852465e-08,
+        "kl_nats": 1.7160292031803692e-07,
+        "logits_relative_l2": 0.03702428936958313,
+        "top1_agreement": 1.0,
+        "top5_set_agreement": 1.0,
+        "total_variation": 6.849709848211205e-07
+      },
+      {
+        "candidate_top1_token_id": 5476,
+        "gold_tokens_consumed": 52,
+        "gold_top1_token_id": 5476,
+        "js_nats": 1.7763250070856884e-06,
+        "kl_nats": 7.472839570255019e-06,
+        "logits_relative_l2": 0.019891545176506042,
+        "top1_agreement": 1.0,
+        "top5_set_agreement": 0.800000011920929,
+        "total_variation": 4.908348637400195e-05
+      },
+      {
+        "candidate_top1_token_id": 11,
+        "gold_tokens_consumed": 53,
+        "gold_top1_token_id": 11,
+        "js_nats": 3.6673964132205583e-07,
+        "kl_nats": 1.395689196215244e-06,
+        "logits_relative_l2": 0.02374746836721897,
+        "top1_agreement": 1.0,
+        "top5_set_agreement": 0.800000011920929,
+        "total_variation": 1.68980495800497e-05
+      },
+      {
+        "candidate_top1_token_id": 323,
+        "gold_tokens_consumed": 54,
+        "gold_top1_token_id": 323,
+        "js_nats": 1.0195567483606283e-06,
+        "kl_nats": 4.342337888374459e-06,
+        "logits_relative_l2": 0.02415427565574646,
+        "top1_agreement": 1.0,
+        "top5_set_agreement": 1.0,
+        "total_variation": 4.0933875425253063e-05
+      },
+      {
+        "candidate_top1_token_id": 6139,
+        "gold_tokens_consumed": 55,
+        "gold_top1_token_id": 6139,
+        "js_nats": 1.726373375277035e-05,
+        "kl_nats": 7.301822915906087e-05,
+        "logits_relative_l2": 0.03738245740532875,
+        "top1_agreement": 1.0,
+        "top5_set_agreement": 1.0,
+        "total_variation": 0.0004595608916133642
+      },
+      {
+        "candidate_top1_token_id": 264,
+        "gold_tokens_consumed": 56,
+        "gold_top1_token_id": 264,
+        "js_nats": 1.4265905292631942e-06,
+        "kl_nats": 5.695862455468159e-06,
+        "logits_relative_l2": 0.017574241384863853,
+        "top1_agreement": 1.0,
+        "top5_set_agreement": 1.0,
+        "total_variation": 4.613040073309094e-05
+      },
+      {
+        "candidate_top1_token_id": 63594,
+        "gold_tokens_consumed": 57,
+        "gold_top1_token_id": 63594,
+        "js_nats": 2.2353306121658534e-06,
+        "kl_nats": 9.348299499833956e-06,
+        "logits_relative_l2": 0.03650141507387161,
+        "top1_agreement": 1.0,
+        "top5_set_agreement": 1.0,
+        "total_variation": 0.00011369764251867309
+      },
+      {
+        "candidate_top1_token_id": 2639,
+        "gold_tokens_consumed": 58,
+        "gold_top1_token_id": 2639,
+        "js_nats": 2.0586344362527598e-06,
+        "kl_nats": 8.637007340439595e-06,
+        "logits_relative_l2": 0.03045281581580639,
+        "top1_agreement": 1.0,
+        "top5_set_agreement": 1.0,
+        "total_variation": 7.873016875237226e-05
+      },
+      {
+        "candidate_top1_token_id": 5185,
+        "gold_tokens_consumed": 59,
+        "gold_top1_token_id": 5185,
+        "js_nats": 1.656133235883317e-06,
+        "kl_nats": 6.79939694236964e-06,
+        "logits_relative_l2": 0.029980367049574852,
+        "top1_agreement": 1.0,
+        "top5_set_agreement": 1.0,
+        "total_variation": 4.459231422515586e-05
+      },
+      {
+        "candidate_top1_token_id": 13,
+        "gold_tokens_consumed": 60,
+        "gold_top1_token_id": 13,
+        "js_nats": 2.9165234991523903e-06,
+        "kl_nats": 1.1866725799336564e-05,
+        "logits_relative_l2": 0.017542239278554916,
+        "top1_agreement": 1.0,
+        "top5_set_agreement": 1.0,
+        "total_variation": 0.00014496246876660734
+      },
+      {
+        "candidate_top1_token_id": 9043,
+        "gold_tokens_consumed": 61,
+        "gold_top1_token_id": 9043,
+        "js_nats": 1.1776015526265837e-05,
+        "kl_nats": 4.940787039231509e-05,
+        "logits_relative_l2": 0.055238399654626846,
+        "top1_agreement": 1.0,
+        "top5_set_agreement": 1.0,
+        "total_variation": 0.00040141548379324377
+      },
+      {
+        "candidate_top1_token_id": 17639,
+        "gold_tokens_consumed": 62,
+        "gold_top1_token_id": 17639,
+        "js_nats": 3.2699329040042358e-06,
+        "kl_nats": 1.3491751815308817e-05,
+        "logits_relative_l2": 0.02307959273457527,
+        "top1_agreement": 1.0,
+        "top5_set_agreement": 0.800000011920929,
+        "total_variation": 8.029657328734174e-05
+      },
+      {
+        "candidate_top1_token_id": 28135,
+        "gold_tokens_consumed": 63,
+        "gold_top1_token_id": 28135,
+        "js_nats": 8.958813424442269e-08,
+        "kl_nats": 5.211653615333489e-07,
+        "logits_relative_l2": 0.04147964343428612,
+        "top1_agreement": 1.0,
+        "top5_set_agreement": 1.0,
+        "total_variation": 5.489906016009627e-06
+      },
+      {
+        "candidate_top1_token_id": 23933,
+        "gold_tokens_consumed": 64,
+        "gold_top1_token_id": 23933,
+        "js_nats": 4.0149780033971183e-07,
+        "kl_nats": 1.4721690604346804e-06,
+        "logits_relative_l2": 0.04155273362994194,
+        "top1_agreement": 1.0,
+        "top5_set_agreement": 1.0,
+        "total_variation": 1.609122773515992e-05
+      }
+    ],
+    "steps": 64
+  },
+  "protocol": "Reconstruct PF-gold and TX-B1 post-span caches, then feed both the same 64 token IDs selected by the completed PF greedy path in one parallel teacher-forced chunk. Output at step h is the next-token distribution after consuming h fixed gold tokens.",
+  "relation": "small_prefix_delete",
+  "run_fingerprint": "2aed26bb25f027736c4b51e2e3f29324f3500e08e2272ac88bd2e6190a261a13",
+  "schema_version": "e2-teacher-forced-gold-path-v1",
+  "seed": 11,
+  "source_artifact": "results/raw/remote/e2/full_v1/shard_000_of_001/cases/s11-small-delete-L512.json",
+  "source_artifact_sha256": "3d09be9456a4d8671e07bee40fad02565d94915865c5527a2edb6386eef797d7",
+  "source_target_distance": -13,
+  "span_length": 512,
+  "status": "complete",
+  "target_prefix_length_N": 75
+}

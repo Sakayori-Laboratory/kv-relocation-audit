@@ -1,0 +1,84 @@
+{
+  "artifacts": {
+    "README.md": {
+      "bytes": 2440,
+      "sha256": "fc3b409953033b8ebef1dd69116ae6c55258cc3e0ae089b8f50add23436e1b80"
+    },
+    "analysis.json": {
+      "bytes": 41957,
+      "sha256": "283d8c545600e1a7326833e807531a8647dff59a7c4289d2ed17b768398916b8"
+    },
+    "figure.pdf": {
+      "bytes": 28841,
+      "sha256": "a4d0ecc1df594887d87c5c6c67890f7bb03a66e996e8f7538aba7609d2baa05d"
+    },
+    "figure.png": {
+      "bytes": 262580,
+      "sha256": "651f8785258087bbd62f040dd1d5753ab63f26fbc3bf44ceae76e7be42525668"
+    },
+    "per_step.csv": {
+      "bytes": 80398,
+      "sha256": "f950b5d30ba922073098eada69f3498c009a96d9202a8609c91672c375a7b089"
+    }
+  },
+  "generator": {
+    "matplotlib_version": "3.8.4",
+    "numpy_version": "1.26.0",
+    "path": "scripts/analyze_e5_horizon_secondary.py",
+    "sha256": "1f301074759a6345bed0a70e1a658ce3df5912697e4ef285ba271d8faf69167c"
+  },
+  "manifest_self_hash": "intentionally omitted to avoid a circular digest",
+  "schema_version": "e5-horizon-secondary-manifest-v1",
+  "scope": "post-hoc exploratory CPU-only secondary analysis; zero new model forwards",
+  "source_bindings": {
+    "e4e_context_only": {
+      "aggregate_analysis_sha256": "f4fedd99669a0b6e340b3d22a3deb012b04050b34aa2066a5969d2378dfead82",
+      "case_count": 30,
+      "case_set_sha256": "c19a39d179e24e720cef7f2526078aa245c370a419a1efaa3109e89854c84404",
+      "completion_sha256": "4e9a81b64c45dbf675828be1700fc5e7bedd6662456cd2a12441f0093d3faeaa",
+      "manifest_sha256": "022d5d134c001a7a490f29df7bcf83da6dab8b3b48f9366bd4d5e808f9001d7a",
+      "protocol_sha256": "097d871b728d1c47148284f68976377452d57ae93604423da4227ca4d167f8f7",
+      "root": "results/raw/remote/e4e/code_diff_replay_v1",
+      "run_fingerprint": "6d226a25cfc6d0ef6ac5140f7d8638bf5c595ddebbad2995f72df0698c034113"
+    },
+    "e5": {
+      "aggregate_analysis_sha256": "5dd9e5111cd17dbd305021f49e4b7d199f40ffa4b93ce96d1a1b3a3a8eac0583",
+      "case_count": 90,
+      "case_set_sha256": "5b2f2335f653e34795988d3adde8265e30450f3832b5e5b092396fcfa62b4fd0",
+      "completion_sha256": "613efdea76c311e485ac27235131893e4529593ed81c907da26b7ce927fc1ff9",
+      "manifest_sha256": "09c7c5fca56d6d4f0c85acb0880e646f4a27bee9ede3e6c338db96b22aa61206",
+      "paths": [
+        "pf_split_gold",
+        "tx_raw",
+        "token_tail_q05",
+        "token_tail_q15",
+        "token_tail_q30"
+      ],
+      "protocol_sha256": "7132dc95374e4f7d61d5038058b6ecc501f3f4e5afdacd8c7ef3c65d2ef335a4",
+      "root": "results/raw/remote/e5/causal_patching_v1",
+      "run_fingerprint": "60a1c48d849e9404dafd29296a4c6966bf46989d9b3e8b8788a268b7fe8f249b"
+    }
+  },
+  "statistics_contract": {
+    "bootstrap_resamples": 10000,
+    "bootstrap_seed_e4e_context": 20260721,
+    "bootstrap_seed_e5": 20260720,
+    "e4e_context_strata": {
+      "flask": 10,
+      "httpx": 10,
+      "requests": 10
+    },
+    "e5_strata": {
+      "11": 30,
+      "23": 30,
+      "47": 30
+    },
+    "independent_unit": "complete case",
+    "interval": "paired stratified case-bootstrap percentile 95% CI",
+    "multiple_testing": "none performed; per-step curves are descriptive, and block CIs are not simultaneous inferential claims",
+    "normalized_recovery": "(A_path - A_raw) / (A_gold - A_raw), unclipped",
+    "normalized_recovery_denominator_floor": 1e-12,
+    "pairing": "all paths and all continuation steps remain in one case cluster"
+  },
+  "status": "complete"
+}

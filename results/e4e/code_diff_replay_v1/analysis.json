@@ -1,0 +1,716 @@
+{
+  "correctness_gates": {
+    "all_case_hashes_bound": true,
+    "all_case_privacy_and_numeric_checks_passed": true,
+    "global_completion_sha256": "4e9a81b64c45dbf675828be1700fc5e7bedd6662456cd2a12441f0093d3faeaa",
+    "protocol_hash_exact": true,
+    "run_prepared_before_execution": true,
+    "sample_manifest_canonical_and_hash_bound": true,
+    "shards_complete": 2
+  },
+  "counts": {
+    "bootstrap_resamples": 10000,
+    "cases": 30,
+    "cases_per_repository": 10,
+    "paired_token_predictions": 1920,
+    "repositories": 3,
+    "tokens_per_case": 64
+  },
+  "leave_one_repository_out": {
+    "flask": {
+      "count": 20,
+      "included_repositories": [
+        "requests",
+        "httpx"
+      ],
+      "point_estimates": {
+        "immediate_top1_agreement": 0.65,
+        "new_hunk_overlap_fraction_of_b": 0.39375,
+        "new_hunk_overlap_tokens_in_first_b": 25.2,
+        "pf_accuracy": 0.896875,
+        "pf_greedy_vs_b_em64": 0.0,
+        "pf_nll_nats": 0.5627944112095423,
+        "pf_to_tx_kl_nats": 0.2626788843996731,
+        "pf_tx_greedy_em64": 0.0,
+        "pf_tx_js_nats": 0.056518198404407506,
+        "pf_tx_total_variation": 0.1487395646482898,
+        "teacher_top1_agreement": 0.89140625,
+        "teacher_top1_disagreement": 0.10859375,
+        "tx_accuracy": 0.8328125,
+        "tx_greedy_vs_b_em64": 0.0,
+        "tx_minus_pf_accuracy": -0.0640625,
+        "tx_nll_nats": 0.7092726590010383
+      }
+    },
+    "httpx": {
+      "count": 20,
+      "included_repositories": [
+        "flask",
+        "requests"
+      ],
+      "point_estimates": {
+        "immediate_top1_agreement": 0.6,
+        "new_hunk_overlap_fraction_of_b": 0.37421875,
+        "new_hunk_overlap_tokens_in_first_b": 23.95,
+        "pf_accuracy": 0.9078125,
+        "pf_greedy_vs_b_em64": 0.0,
+        "pf_nll_nats": 0.5277470626914728,
+        "pf_to_tx_kl_nats": 0.33679597442487347,
+        "pf_tx_greedy_em64": 0.0,
+        "pf_tx_js_nats": 0.06610593577689812,
+        "pf_tx_total_variation": 0.15825727800282124,
+        "teacher_top1_agreement": 0.8796875,
+        "teacher_top1_disagreement": 0.1203125,
+        "tx_accuracy": 0.8265625,
+        "tx_greedy_vs_b_em64": 0.0,
+        "tx_minus_pf_accuracy": -0.08125,
+        "tx_nll_nats": 0.7450569450816726
+      }
+    },
+    "requests": {
+      "count": 20,
+      "included_repositories": [
+        "flask",
+        "httpx"
+      ],
+      "point_estimates": {
+        "immediate_top1_agreement": 0.55,
+        "new_hunk_overlap_fraction_of_b": 0.37890625,
+        "new_hunk_overlap_tokens_in_first_b": 24.25,
+        "pf_accuracy": 0.9140625,
+        "pf_greedy_vs_b_em64": 0.0,
+        "pf_nll_nats": 0.4505455130233088,
+        "pf_to_tx_kl_nats": 0.31323810970949345,
+        "pf_tx_greedy_em64": 0.0,
+        "pf_tx_js_nats": 0.06476029390618132,
+        "pf_tx_total_variation": 0.15640132969056028,
+        "teacher_top1_agreement": 0.88359375,
+        "teacher_top1_disagreement": 0.11640625,
+        "tx_accuracy": 0.8359375,
+        "tx_greedy_vs_b_em64": 0.0,
+        "tx_minus_pf_accuracy": -0.078125,
+        "tx_nll_nats": 0.6427262733608543
+      }
+    }
+  },
+  "limitations": [
+    "quality pass without matched timing is not a deployable GO result",
+    "older public commits may have appeared in pretraining",
+    "thirty cases from three Python repositories do not establish unseen-code generalization",
+    "E4e does not test whether E5 tail localization is workload-independent"
+  ],
+  "metric_summaries": {
+    "immediate_top1_agreement": {
+      "ci95_high": 0.7666666666666667,
+      "ci95_low": 0.43333333333333335,
+      "point": 0.6
+    },
+    "new_hunk_overlap_fraction_of_b": {
+      "ci95_high": 0.48541666666666666,
+      "ci95_low": 0.2864583333333333,
+      "point": 0.38229166666666664
+    },
+    "new_hunk_overlap_tokens_in_first_b": {
+      "ci95_high": 31.066666666666666,
+      "ci95_low": 18.333333333333332,
+      "point": 24.466666666666665
+    },
+    "pf_accuracy": {
+      "ci95_high": 0.9338541666666667,
+      "ci95_low": 0.8765625,
+      "point": 0.90625
+    },
+    "pf_greedy_vs_b_em64": {
+      "ci95_high": 0.0,
+      "ci95_low": 0.0,
+      "point": 0.0
+    },
+    "pf_nll_nats": {
+      "ci95_high": 0.6599066566462907,
+      "ci95_low": 0.37618023926511024,
+      "point": 0.5136956623081079
+    },
+    "pf_to_tx_kl_nats": {
+      "ci95_high": 0.4008881191534729,
+      "ci95_low": 0.22593078741560557,
+      "point": 0.3042376561780133
+    },
+    "pf_tx_greedy_em64": {
+      "ci95_high": 0.0,
+      "ci95_low": 0.0,
+      "point": 0.0
+    },
+    "pf_tx_js_nats": {
+      "ci95_high": 0.07942072235112914,
+      "ci95_low": 0.04811017745197091,
+      "point": 0.06246147602916231
+    },
+    "pf_tx_total_variation": {
+      "ci95_high": 0.18544733596954513,
+      "ci95_low": 0.1284864630144295,
+      "point": 0.15446605744722378
+    },
+    "teacher_top1_agreement": {
+      "ci95_high": 0.9083333333333333,
+      "ci95_low": 0.8583333333333333,
+      "point": 0.8848958333333333
+    },
+    "teacher_top1_disagreement": {
+      "ci95_high": 0.14166666666666666,
+      "ci95_low": 0.09166666666666666,
+      "point": 0.11510416666666666
+    },
+    "tx_accuracy": {
+      "ci95_high": 0.865625,
+      "ci95_low": 0.7953125,
+      "point": 0.8317708333333333
+    },
+    "tx_greedy_vs_b_em64": {
+      "ci95_high": 0.0,
+      "ci95_low": 0.0,
+      "point": 0.0
+    },
+    "tx_minus_pf_accuracy": {
+      "ci95_high": -0.052083333333333336,
+      "ci95_low": -0.10052083333333334,
+      "point": -0.07447916666666667
+    },
+    "tx_nll_nats": {
+      "ci95_high": 0.8594823490824102,
+      "ci95_low": 0.5489975543470236,
+      "point": 0.6990186258145219
+    }
+  },
+  "per_repository": {
+    "flask": {
+      "count": 10,
+      "pf_tx_greedy_em64": {
+        "ci95_high": 0.0,
+        "ci95_low": 0.0,
+        "point": 0.0
+      },
+      "point_estimates": {
+        "immediate_top1_agreement": 0.5,
+        "new_hunk_overlap_fraction_of_b": 0.359375,
+        "new_hunk_overlap_tokens_in_first_b": 23.0,
+        "pf_accuracy": 0.925,
+        "pf_greedy_vs_b_em64": 0.0,
+        "pf_nll_nats": 0.4154981645052393,
+        "pf_to_tx_kl_nats": 0.3873551997346939,
+        "pf_tx_greedy_em64": 0.0,
+        "pf_tx_js_nats": 0.07434803127867193,
+        "pf_tx_total_variation": 0.16591904304509172,
+        "teacher_top1_agreement": 0.871875,
+        "teacher_top1_disagreement": 0.128125,
+        "tx_accuracy": 0.8296875,
+        "tx_greedy_vs_b_em64": 0.0,
+        "tx_minus_pf_accuracy": -0.0953125,
+        "tx_nll_nats": 0.6785105594414886
+      },
+      "teacher_top1_disagreement": {
+        "ci95_high": 0.19375,
+        "ci95_low": 0.078125,
+        "point": 0.128125
+      },
+      "tx_minus_pf_accuracy": {
+        "ci95_high": -0.04375,
+        "ci95_low": -0.1609375,
+        "point": -0.0953125
+      }
+    },
+    "httpx": {
+      "count": 10,
+      "pf_tx_greedy_em64": {
+        "ci95_high": 0.0,
+        "ci95_low": 0.0,
+        "point": 0.0
+      },
+      "point_estimates": {
+        "immediate_top1_agreement": 0.6,
+        "new_hunk_overlap_fraction_of_b": 0.3984375,
+        "new_hunk_overlap_tokens_in_first_b": 25.5,
+        "pf_accuracy": 0.903125,
+        "pf_greedy_vs_b_em64": 0.0,
+        "pf_nll_nats": 0.4855928615413784,
+        "pf_to_tx_kl_nats": 0.23912101968429306,
+        "pf_tx_greedy_em64": 0.0,
+        "pf_tx_js_nats": 0.05517255653369071,
+        "pf_tx_total_variation": 0.14688361633602884,
+        "teacher_top1_agreement": 0.8953125,
+        "teacher_top1_disagreement": 0.1046875,
+        "tx_accuracy": 0.8421875,
+        "tx_greedy_vs_b_em64": 0.0,
+        "tx_minus_pf_accuracy": -0.0609375,
+        "tx_nll_nats": 0.60694198728022
+      },
+      "teacher_top1_disagreement": {
+        "ci95_high": 0.1375,
+        "ci95_low": 0.0765625,
+        "point": 0.1046875
+      },
+      "tx_minus_pf_accuracy": {
+        "ci95_high": -0.0328125,
+        "ci95_low": -0.090625,
+        "point": -0.0609375
+      }
+    },
+    "requests": {
+      "count": 10,
+      "pf_tx_greedy_em64": {
+        "ci95_high": 0.0,
+        "ci95_low": 0.0,
+        "point": 0.0
+      },
+      "point_estimates": {
+        "immediate_top1_agreement": 0.7,
+        "new_hunk_overlap_fraction_of_b": 0.3890625,
+        "new_hunk_overlap_tokens_in_first_b": 24.9,
+        "pf_accuracy": 0.890625,
+        "pf_greedy_vs_b_em64": 0.0,
+        "pf_nll_nats": 0.6399959608777063,
+        "pf_to_tx_kl_nats": 0.2862367491150531,
+        "pf_tx_greedy_em64": 0.0,
+        "pf_tx_js_nats": 0.05786384027512431,
+        "pf_tx_total_variation": 0.1505955129605508,
+        "teacher_top1_agreement": 0.8875,
+        "teacher_top1_disagreement": 0.1125,
+        "tx_accuracy": 0.8234375,
+        "tx_greedy_vs_b_em64": 0.0,
+        "tx_minus_pf_accuracy": -0.0671875,
+        "tx_nll_nats": 0.8116033307218566
+      },
+      "teacher_top1_disagreement": {
+        "ci95_high": 0.15,
+        "ci95_low": 0.0765625,
+        "point": 0.1125
+      },
+      "tx_minus_pf_accuracy": {
+        "ci95_high": -0.0375,
+        "ci95_low": -0.096875,
+        "point": -0.0671875
+      }
+    }
+  },
+  "per_step_teacher_forced_curves": [
+    {
+      "pf_accuracy": 0.03333333333333333,
+      "pf_tx_top1_agreement": 0.6,
+      "step": 0,
+      "tx_accuracy": 0.2
+    },
+    {
+      "pf_accuracy": 0.5666666666666667,
+      "pf_tx_top1_agreement": 0.7,
+      "step": 1,
+      "tx_accuracy": 0.5333333333333333
+    },
+    {
+      "pf_accuracy": 0.6333333333333333,
+      "pf_tx_top1_agreement": 0.7,
+      "step": 2,
+      "tx_accuracy": 0.6333333333333333
+    },
+    {
+      "pf_accuracy": 0.8,
+      "pf_tx_top1_agreement": 0.9666666666666667,
+      "step": 3,
+      "tx_accuracy": 0.7666666666666667
+    },
+    {
+      "pf_accuracy": 0.8333333333333334,
+      "pf_tx_top1_agreement": 0.8,
+      "step": 4,
+      "tx_accuracy": 0.6333333333333333
+    },
+    {
+      "pf_accuracy": 0.8333333333333334,
+      "pf_tx_top1_agreement": 0.9333333333333333,
+      "step": 5,
+      "tx_accuracy": 0.7666666666666667
+    },
+    {
+      "pf_accuracy": 0.7333333333333333,
+      "pf_tx_top1_agreement": 0.8,
+      "step": 6,
+      "tx_accuracy": 0.7
+    },
+    {
+      "pf_accuracy": 0.8333333333333334,
+      "pf_tx_top1_agreement": 0.8333333333333334,
+      "step": 7,
+      "tx_accuracy": 0.7666666666666667
+    },
+    {
+      "pf_accuracy": 0.8333333333333334,
+      "pf_tx_top1_agreement": 0.8,
+      "step": 8,
+      "tx_accuracy": 0.6666666666666666
+    },
+    {
+      "pf_accuracy": 0.8333333333333334,
+      "pf_tx_top1_agreement": 0.8,
+      "step": 9,
+      "tx_accuracy": 0.7
+    },
+    {
+      "pf_accuracy": 0.8666666666666667,
+      "pf_tx_top1_agreement": 0.8666666666666667,
+      "step": 10,
+      "tx_accuracy": 0.8333333333333334
+    },
+    {
+      "pf_accuracy": 0.8333333333333334,
+      "pf_tx_top1_agreement": 0.7,
+      "step": 11,
+      "tx_accuracy": 0.6333333333333333
+    },
+    {
+      "pf_accuracy": 0.8,
+      "pf_tx_top1_agreement": 0.7333333333333333,
+      "step": 12,
+      "tx_accuracy": 0.6
+    },
+    {
+      "pf_accuracy": 0.8666666666666667,
+      "pf_tx_top1_agreement": 0.9,
+      "step": 13,
+      "tx_accuracy": 0.8333333333333334
+    },
+    {
+      "pf_accuracy": 0.9333333333333333,
+      "pf_tx_top1_agreement": 0.7666666666666667,
+      "step": 14,
+      "tx_accuracy": 0.7
+    },
+    {
+      "pf_accuracy": 0.8666666666666667,
+      "pf_tx_top1_agreement": 0.9333333333333333,
+      "step": 15,
+      "tx_accuracy": 0.8333333333333334
+    },
+    {
+      "pf_accuracy": 0.8333333333333334,
+      "pf_tx_top1_agreement": 0.8666666666666667,
+      "step": 16,
+      "tx_accuracy": 0.7333333333333333
+    },
+    {
+      "pf_accuracy": 0.9666666666666667,
+      "pf_tx_top1_agreement": 0.8666666666666667,
+      "step": 17,
+      "tx_accuracy": 0.8333333333333334
+    },
+    {
+      "pf_accuracy": 0.9333333333333333,
+      "pf_tx_top1_agreement": 0.9333333333333333,
+      "step": 18,
+      "tx_accuracy": 0.9
+    },
+    {
+      "pf_accuracy": 0.9333333333333333,
+      "pf_tx_top1_agreement": 0.8333333333333334,
+      "step": 19,
+      "tx_accuracy": 0.8
+    },
+    {
+      "pf_accuracy": 0.8666666666666667,
+      "pf_tx_top1_agreement": 0.9333333333333333,
+      "step": 20,
+      "tx_accuracy": 0.8333333333333334
+    },
+    {
+      "pf_accuracy": 0.8333333333333334,
+      "pf_tx_top1_agreement": 0.8,
+      "step": 21,
+      "tx_accuracy": 0.7
+    },
+    {
+      "pf_accuracy": 0.8666666666666667,
+      "pf_tx_top1_agreement": 0.8666666666666667,
+      "step": 22,
+      "tx_accuracy": 0.8333333333333334
+    },
+    {
+      "pf_accuracy": 0.9666666666666667,
+      "pf_tx_top1_agreement": 0.9333333333333333,
+      "step": 23,
+      "tx_accuracy": 0.9
+    },
+    {
+      "pf_accuracy": 0.9,
+      "pf_tx_top1_agreement": 0.9333333333333333,
+      "step": 24,
+      "tx_accuracy": 0.9
+    },
+    {
+      "pf_accuracy": 0.9,
+      "pf_tx_top1_agreement": 1.0,
+      "step": 25,
+      "tx_accuracy": 0.9
+    },
+    {
+      "pf_accuracy": 0.9666666666666667,
+      "pf_tx_top1_agreement": 0.9333333333333333,
+      "step": 26,
+      "tx_accuracy": 0.9
+    },
+    {
+      "pf_accuracy": 0.9333333333333333,
+      "pf_tx_top1_agreement": 0.7666666666666667,
+      "step": 27,
+      "tx_accuracy": 0.7333333333333333
+    },
+    {
+      "pf_accuracy": 0.9333333333333333,
+      "pf_tx_top1_agreement": 0.8333333333333334,
+      "step": 28,
+      "tx_accuracy": 0.7666666666666667
+    },
+    {
+      "pf_accuracy": 0.9666666666666667,
+      "pf_tx_top1_agreement": 0.9666666666666667,
+      "step": 29,
+      "tx_accuracy": 0.9333333333333333
+    },
+    {
+      "pf_accuracy": 0.8666666666666667,
+      "pf_tx_top1_agreement": 0.9666666666666667,
+      "step": 30,
+      "tx_accuracy": 0.8333333333333334
+    },
+    {
+      "pf_accuracy": 0.9333333333333333,
+      "pf_tx_top1_agreement": 0.8666666666666667,
+      "step": 31,
+      "tx_accuracy": 0.8
+    },
+    {
+      "pf_accuracy": 0.9333333333333333,
+      "pf_tx_top1_agreement": 0.8666666666666667,
+      "step": 32,
+      "tx_accuracy": 0.8
+    },
+    {
+      "pf_accuracy": 0.9666666666666667,
+      "pf_tx_top1_agreement": 0.9333333333333333,
+      "step": 33,
+      "tx_accuracy": 0.9666666666666667
+    },
+    {
+      "pf_accuracy": 1.0,
+      "pf_tx_top1_agreement": 0.9333333333333333,
+      "step": 34,
+      "tx_accuracy": 0.9333333333333333
+    },
+    {
+      "pf_accuracy": 0.9666666666666667,
+      "pf_tx_top1_agreement": 0.9333333333333333,
+      "step": 35,
+      "tx_accuracy": 0.9333333333333333
+    },
+    {
+      "pf_accuracy": 0.9333333333333333,
+      "pf_tx_top1_agreement": 0.8666666666666667,
+      "step": 36,
+      "tx_accuracy": 0.8
+    },
+    {
+      "pf_accuracy": 0.8666666666666667,
+      "pf_tx_top1_agreement": 0.8,
+      "step": 37,
+      "tx_accuracy": 0.7666666666666667
+    },
+    {
+      "pf_accuracy": 0.9666666666666667,
+      "pf_tx_top1_agreement": 0.9,
+      "step": 38,
+      "tx_accuracy": 0.8666666666666667
+    },
+    {
+      "pf_accuracy": 1.0,
+      "pf_tx_top1_agreement": 0.9,
+      "step": 39,
+      "tx_accuracy": 0.9
+    },
+    {
+      "pf_accuracy": 0.9333333333333333,
+      "pf_tx_top1_agreement": 0.7666666666666667,
+      "step": 40,
+      "tx_accuracy": 0.7333333333333333
+    },
+    {
+      "pf_accuracy": 0.9666666666666667,
+      "pf_tx_top1_agreement": 0.9,
+      "step": 41,
+      "tx_accuracy": 0.8666666666666667
+    },
+    {
+      "pf_accuracy": 0.9666666666666667,
+      "pf_tx_top1_agreement": 0.9666666666666667,
+      "step": 42,
+      "tx_accuracy": 0.9333333333333333
+    },
+    {
+      "pf_accuracy": 0.9666666666666667,
+      "pf_tx_top1_agreement": 0.8333333333333334,
+      "step": 43,
+      "tx_accuracy": 0.8333333333333334
+    },
+    {
+      "pf_accuracy": 1.0,
+      "pf_tx_top1_agreement": 0.9666666666666667,
+      "step": 44,
+      "tx_accuracy": 0.9666666666666667
+    },
+    {
+      "pf_accuracy": 1.0,
+      "pf_tx_top1_agreement": 0.9333333333333333,
+      "step": 45,
+      "tx_accuracy": 0.9333333333333333
+    },
+    {
+      "pf_accuracy": 0.9666666666666667,
+      "pf_tx_top1_agreement": 1.0,
+      "step": 46,
+      "tx_accuracy": 0.9666666666666667
+    },
+    {
+      "pf_accuracy": 0.9666666666666667,
+      "pf_tx_top1_agreement": 0.9333333333333333,
+      "step": 47,
+      "tx_accuracy": 0.9
+    },
+    {
+      "pf_accuracy": 0.9666666666666667,
+      "pf_tx_top1_agreement": 0.9333333333333333,
+      "step": 48,
+      "tx_accuracy": 0.9
+    },
+    {
+      "pf_accuracy": 1.0,
+      "pf_tx_top1_agreement": 0.9,
+      "step": 49,
+      "tx_accuracy": 0.9
+    },
+    {
+      "pf_accuracy": 1.0,
+      "pf_tx_top1_agreement": 0.9333333333333333,
+      "step": 50,
+      "tx_accuracy": 0.9333333333333333
+    },
+    {
+      "pf_accuracy": 1.0,
+      "pf_tx_top1_agreement": 0.9666666666666667,
+      "step": 51,
+      "tx_accuracy": 0.9666666666666667
+    },
+    {
+      "pf_accuracy": 1.0,
+      "pf_tx_top1_agreement": 0.9666666666666667,
+      "step": 52,
+      "tx_accuracy": 0.9666666666666667
+    },
+    {
+      "pf_accuracy": 1.0,
+      "pf_tx_top1_agreement": 0.9333333333333333,
+      "step": 53,
+      "tx_accuracy": 0.9333333333333333
+    },
+    {
+      "pf_accuracy": 1.0,
+      "pf_tx_top1_agreement": 0.9,
+      "step": 54,
+      "tx_accuracy": 0.9
+    },
+    {
+      "pf_accuracy": 0.9666666666666667,
+      "pf_tx_top1_agreement": 0.8666666666666667,
+      "step": 55,
+      "tx_accuracy": 0.9
+    },
+    {
+      "pf_accuracy": 1.0,
+      "pf_tx_top1_agreement": 0.9666666666666667,
+      "step": 56,
+      "tx_accuracy": 0.9666666666666667
+    },
+    {
+      "pf_accuracy": 1.0,
+      "pf_tx_top1_agreement": 0.9333333333333333,
+      "step": 57,
+      "tx_accuracy": 0.9333333333333333
+    },
+    {
+      "pf_accuracy": 1.0,
+      "pf_tx_top1_agreement": 0.9666666666666667,
+      "step": 58,
+      "tx_accuracy": 0.9666666666666667
+    },
+    {
+      "pf_accuracy": 1.0,
+      "pf_tx_top1_agreement": 0.9333333333333333,
+      "step": 59,
+      "tx_accuracy": 0.9333333333333333
+    },
+    {
+      "pf_accuracy": 1.0,
+      "pf_tx_top1_agreement": 0.9333333333333333,
+      "step": 60,
+      "tx_accuracy": 0.9333333333333333
+    },
+    {
+      "pf_accuracy": 1.0,
+      "pf_tx_top1_agreement": 1.0,
+      "step": 61,
+      "tx_accuracy": 1.0
+    },
+    {
+      "pf_accuracy": 1.0,
+      "pf_tx_top1_agreement": 0.9666666666666667,
+      "step": 62,
+      "tx_accuracy": 0.9666666666666667
+    },
+    {
+      "pf_accuracy": 0.9666666666666667,
+      "pf_tx_top1_agreement": 0.9666666666666667,
+      "step": 63,
+      "tx_accuracy": 0.9333333333333333
+    }
+  ],
+  "provenance": {
+    "protocol_path": "experiments/E4E_PROTOCOL.md",
+    "protocol_sha256": "097d871b728d1c47148284f68976377452d57ae93604423da4227ca4d167f8f7",
+    "run_fingerprint": "6d226a25cfc6d0ef6ac5140f7d8638bf5c595ddebbad2995f72df0698c034113",
+    "run_manifest_path": "results/raw/remote/e4e/code_diff_replay_v1/manifest.json",
+    "run_manifest_sha256": "022d5d134c001a7a490f29df7bcf83da6dab8b3b48f9366bd4d5e808f9001d7a",
+    "sample_manifest_path": "results/e4e/code_diff_replay_v1/sample_manifest.json",
+    "sample_manifest_sha256": "e5f5e4d99839737ffeac09871cde886bb1ccd69d241465e252926b5b05ffa690"
+  },
+  "quality_gate": {
+    "delta_accuracy_lower_ci_at_least_minus_one_percentage_point": false,
+    "greedy_em64_at_least_29_of_30": false,
+    "greedy_em64_denominator": 30,
+    "greedy_em64_numerator": 0,
+    "immediate_top1_agreement_at_least_0_99": false,
+    "outcome": "NO_GO_CODE_DIFF_QUALITY",
+    "passed": false,
+    "passing_does_not_establish_timing_or_system_utility": true,
+    "pf_minus_tx_point_accuracy": 0.07447916666666665,
+    "point_loss_at_most_one_percentage_point": false,
+    "teacher_disagreement_point_at_most_one_percentage_point": false,
+    "teacher_disagreement_upper_ci_at_most_one_percentage_point": false
+  },
+  "schema_version": "e4e-code-diff-replay-analysis-v1",
+  "scope": "quality-only oracle-address E4e code-diff replay; no timing claim",
+  "statistics_contract": {
+    "confidence": 0.95,
+    "independent_unit": "complete case",
+    "interval": "two-sided percentile",
+    "paired_cluster": "all 64 tokens and PF/TX methods",
+    "resamples": 10000,
+    "seed": 20260722,
+    "stratification": "resample ten cases within each repository"
+  },
+  "status": "complete",
+  "verdict": "NO_GO_CODE_DIFF_QUALITY"
+}

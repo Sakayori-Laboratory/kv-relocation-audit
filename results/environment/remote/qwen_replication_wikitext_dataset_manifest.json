@@ -1,0 +1,52 @@
+{
+  "builder": {
+    "e4_sampling_dependency_path": "scripts/prepare_e4_wikitext.py",
+    "e4_sampling_dependency_sha256": "e352a2e0fca87c4c83b0c8d50a9810642aea5e292700ae0b532058ccf81de40d",
+    "path": "scripts/prepare_qwen_replication_wikitext.py",
+    "sha256": "fbab7464e39e794a12e60b933b6f84e61bd462aa1cd6de9fcfc637f9220fa747"
+  },
+  "canonical_payload_sha256_without_this_field": "92124e2eed46f2b48c8f9b2f9ab0734db2b017fea90aabb1eac192e5e3c663d0",
+  "contains_decoded_text": false,
+  "contains_token_id_arrays": false,
+  "dataset": {
+    "bytes": 732610,
+    "card_license_tags": [
+      "cc-by-sa-3.0",
+      "gfdl"
+    ],
+    "configuration": "wikitext-2-raw-v1",
+    "file": "wikitext-2-raw-v1/test-00000-of-00001.parquet",
+    "hf_last_modified": "2024-01-04 16:49:18+00:00",
+    "joined_utf8_sha256": "aca2f46735043bcfd0a44eca981d04627b9cdf74c4c9a04bf0856d04066f58fc",
+    "pyarrow_version": "25.0.0",
+    "raw_parquet_committed_to_repository": false,
+    "readme_file": "README.md",
+    "readme_license_prose": "CC BY-SA 4.0",
+    "readme_sha256": "d5aabf145d341366745ac703b5844c442c143943b6c77929481395c822b1c28c",
+    "repo_id": "Salesforce/wikitext",
+    "revision": "b08601e04326c79dfdd32d625aee71d232d685c3",
+    "row_join": "newline between stored parquet rows",
+    "rows": 4358,
+    "sha256": "5f1bea067869d04849c0f975a2b29c4ff47d867f484f5010ea5e861eab246d91",
+    "split": "test"
+  },
+  "model_forward_executed": false,
+  "protocol": {
+    "path": "experiments/E5B_E4C_E5C_PROTOCOL.md",
+    "sha256": "62cce47ac8e1f23d97f3033771bc4de5bc930818a3ab7883964cd584e11eb7f7",
+    "version": "qwen-kv-relocation-replication-v1.0"
+  },
+  "sample_manifest": {
+    "canonical_payload_sha256": "118f16ab1278294a0d34e18498da6c3ce29979826e6f2042f178726f49a60510",
+    "file_sha256": "ad2b9caa7f6db0e597766c0c78910429e27cad35336bbe044532a7ee7566360b",
+    "path": "results/e5b/qwen_replication_v1/qwen_wikitext2_replay_sample_manifest.json"
+  },
+  "schema_version": "qwen-replication-wikitext2-dataset-log-v1",
+  "status": "verified",
+  "tokenizer_identity": {
+    "canonical_payload_sha256": "e204058e3e9058e03492695de6f55fffe069e6a9f7a174bfbd13879076926fe6",
+    "file_sha256": "f26d690870b047044ec3ce9c7550d87241cf953c5eca93477344739f21093b38",
+    "path": "results/environment/remote/qwen_replication_tokenizer_identity.json"
+  },
+  "tokenizer_only_execution": true
+}

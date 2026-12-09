@@ -1,0 +1,1091 @@
+{
+  "created_at_utc": "2026-07-19T19:32:44.966197+00:00",
+  "equivalence": {
+    "corrupt_reference_exercised_rejection": true,
+    "hf_prompt_lookup_equals_standard_greedy": true,
+    "our_initial_prompt_proposal_equals_hf": true,
+    "strict_corrupt_reference_equals_standard_greedy": true,
+    "strict_gold_reference_equals_standard_greedy": true,
+    "strict_no_draft_equals_standard_greedy": true,
+    "strict_prompt_lookup_equals_standard_greedy": true
+  },
+  "experiment": "E0_verified_replay_correctness",
+  "hf_official_prompt_lookup": {
+    "acceptance_telemetry_available_from_public_generate_output": false,
+    "initial_candidate_token_ids": [
+      9477,
+      8287,
+      13440,
+      21619
+    ],
+    "output_token_ids": [
+      23526,
+      279,
+      4734,
+      3950,
+      5383,
+      2041,
+      16148,
+      510,
+      7141,
+      13440,
+      21619,
+      9477,
+      8287,
+      13440,
+      21619,
+      9477,
+      8287,
+      13440,
+      21619,
+      9477,
+      8287,
+      13440,
+      21619,
+      9477,
+      8287,
+      13440,
+      21619,
+      9477,
+      8287,
+      13440,
+      21619,
+      9477,
+      8287,
+      13440,
+      21619
+    ]
+  },
+  "initial_proposal_comparison": {
+    "hf_candidate_token_ids": [
+      9477,
+      8287,
+      13440,
+      21619
+    ],
+    "ours": {
+      "matched_ngram_size": 4,
+      "source_kind": "prompt_lookup",
+      "source_start": 11,
+      "token_ids": [
+        9477,
+        8287,
+        13440,
+        21619
+      ]
+    }
+  },
+  "model": {
+    "attention_implementation": "eager",
+    "dtype": "torch.bfloat16",
+    "gpu": "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition",
+    "model_id": "Qwen/Qwen2.5-1.5B",
+    "model_revision": "8faed761d45a263340a0528343f099c05c9a4323",
+    "torch_version": "2.12.1+cu130",
+    "transformers_version": "5.14.1"
+  },
+  "notes": [
+    "The reference built from gold tokens is an oracle correctness control, not a deployable retrieval claim.",
+    "The corrupted reference proves that a wrong draft is rejected and corrected by the target.",
+    "Copied/reference tokens are not accepted unconditionally.",
+    "This experiment does not benchmark assisted-decoding speed."
+  ],
+  "parameters": {
+    "max_candidate_tokens": 6,
+    "max_matching_ngram_size": 4,
+    "max_new_tokens": 16,
+    "seed": 20260720
+  },
+  "prompt": {
+    "text": "Continue the exact token pattern without explanation:\nalpha beta gamma delta alpha beta gamma delta alpha beta gamma",
+    "token_count": 19,
+    "token_ids": [
+      23526,
+      279,
+      4734,
+      3950,
+      5383,
+      2041,
+      16148,
+      510,
+      7141,
+      13440,
+      21619,
+      9477,
+      8287,
+      13440,
+      21619,
+      9477,
+      8287,
+      13440,
+      21619
+    ]
+  },
+  "schema_version": 1,
+  "semantic_contract": "deterministic greedy equivalence through target verification; no stochastic distribution claim",
+  "source_hashes": {
+    "experiment": "bfd6fa87740d1ae7bced6da23ba4d22dc5cc56873f524728804795151bf0d061",
+    "model_config": "afea0381eaec7bf6ada5b5773f0aaceec62ecbc189e0399b820f43a2916804f3",
+    "verified_replay_module": "7e1ad509e62b4a834380777ab4811248b4525f326d890078493d1e90f22d7c79"
+  },
+  "standard_greedy": {
+    "generated_text": " delta alpha beta gamma delta alpha beta gamma delta alpha beta gamma delta alpha beta gamma",
+    "generated_token_ids": [
+      9477,
+      8287,
+      13440,
+      21619,
+      9477,
+      8287,
+      13440,
+      21619,
+      9477,
+      8287,
+      13440,
+      21619,
+      9477,
+      8287,
+      13440,
+      21619
+    ],
+    "output_token_ids": [
+      23526,
+      279,
+      4734,
+      3950,
+      5383,
+      2041,
+      16148,
+      510,
+      7141,
+      13440,
+      21619,
+      9477,
+      8287,
+      13440,
+      21619,
+      9477,
+      8287,
+      13440,
+      21619,
+      9477,
+      8287,
+      13440,
+      21619,
+      9477,
+      8287,
+      13440,
+      21619,
+      9477,
+      8287,
+      13440,
+      21619,
+      9477,
+      8287,
+      13440,
+      21619
+    ]
+  },
+  "status": "pass",
+  "strict_corrupt_reference": {
+    "corrupt_token_id": 13441,
+    "corrupted_generated_index": 2,
+    "generated_text": " delta alpha beta gamma delta alpha beta gamma delta alpha beta gamma delta alpha beta gamma",
+    "generated_token_ids": [
+      9477,
+      8287,
+      13440,
+      21619,
+      9477,
+      8287,
+      13440,
+      21619,
+      9477,
+      8287,
+      13440,
+      21619,
+      9477,
+      8287,
+      13440,
+      21619
+    ],
+    "gold_token_id": 13440,
+    "output_token_ids": [
+      23526,
+      279,
+      4734,
+      3950,
+      5383,
+      2041,
+      16148,
+      510,
+      7141,
+      13440,
+      21619,
+      9477,
+      8287,
+      13440,
+      21619,
+      9477,
+      8287,
+      13440,
+      21619,
+      9477,
+      8287,
+      13440,
+      21619,
+      9477,
+      8287,
+      13440,
+      21619,
+      9477,
+      8287,
+      13440,
+      21619,
+      9477,
+      8287,
+      13440,
+      21619
+    ],
+    "reference_token_ids": [
+      9477,
+      8287,
+      13440,
+      21619,
+      9477,
+      8287,
+      13441,
+      21619,
+      9477,
+      8287,
+      13440,
+      21619,
+      9477,
+      8287,
+      13440,
+      21619,
+      9477,
+      8287,
+      13440,
+      21619
+    ],
+    "rounds": [
+      {
+        "accepted_draft_count": 2,
+        "committed_token_ids": [
+          9477,
+          8287,
+          13440
+        ],
+        "prefix_length_before": 19,
+        "proposal": {
+          "matched_ngram_size": 4,
+          "source_kind": "reference",
+          "source_start": 0,
+          "token_ids": [
+            9477,
+            8287,
+            13441,
+            21619,
+            9477,
+            8287
+          ]
+        },
+        "rejected_draft_token_id": 13441,
+        "target_bonus_token_id": null,
+        "target_correction_token_id": 13440,
+        "target_prediction_ids": [
+          9477,
+          8287,
+          13440,
+          36001,
+          8,
+          8,
+          13440
+        ]
+      },
+      {
+        "accepted_draft_count": 6,
+        "committed_token_ids": [
+          21619,
+          9477,
+          8287,
+          13440,
+          21619,
+          9477,
+          8287
+        ],
+        "prefix_length_before": 22,
+        "proposal": {
+          "matched_ngram_size": 4,
+          "source_kind": "reference",
+          "source_start": 7,
+          "token_ids": [
+            21619,
+            9477,
+            8287,
+            13440,
+            21619,
+            9477
+          ]
+        },
+        "rejected_draft_token_id": null,
+        "target_bonus_token_id": 8287,
+        "target_correction_token_id": null,
+        "target_prediction_ids": [
+          21619,
+          9477,
+          8287,
+          13440,
+          21619,
+          9477,
+          8287
+        ]
+      },
+      {
+        "accepted_draft_count": 0,
+        "committed_token_ids": [
+          13440
+        ],
+        "prefix_length_before": 29,
+        "proposal": {
+          "matched_ngram_size": 4,
+          "source_kind": "reference",
+          "source_start": 2,
+          "token_ids": [
+            13441,
+            21619,
+            9477,
+            8287,
+            13440,
+            21619
+          ]
+        },
+        "rejected_draft_token_id": 13441,
+        "target_bonus_token_id": null,
+        "target_correction_token_id": 13440,
+        "target_prediction_ids": [
+          13440,
+          36001,
+          8,
+          8,
+          13440,
+          21619,
+          9477
+        ]
+      },
+      {
+        "accepted_draft_count": 6,
+        "committed_token_ids": [
+          21619,
+          9477,
+          8287,
+          13440,
+          21619
+        ],
+        "prefix_length_before": 30,
+        "proposal": {
+          "matched_ngram_size": 4,
+          "source_kind": "reference",
+          "source_start": 7,
+          "token_ids": [
+            21619,
+            9477,
+            8287,
+            13440,
+            21619,
+            9477
+          ]
+        },
+        "rejected_draft_token_id": null,
+        "target_bonus_token_id": 8287,
+        "target_correction_token_id": null,
+        "target_prediction_ids": [
+          21619,
+          9477,
+          8287,
+          13440,
+          21619,
+          9477,
+          8287
+        ]
+      }
+    ],
+    "telemetry": {
+      "accepted_draft_tokens": 14,
+      "draft_acceptance_rate": 0.5833333333333334,
+      "drafted_tokens": 24,
+      "fallback_rounds": 0,
+      "rejected_draft_tokens": 2,
+      "rounds": 4,
+      "target_bonus_tokens": 2
+    }
+  },
+  "strict_gold_reference": {
+    "generated_text": " delta alpha beta gamma delta alpha beta gamma delta alpha beta gamma delta alpha beta gamma",
+    "generated_token_ids": [
+      9477,
+      8287,
+      13440,
+      21619,
+      9477,
+      8287,
+      13440,
+      21619,
+      9477,
+      8287,
+      13440,
+      21619,
+      9477,
+      8287,
+      13440,
+      21619
+    ],
+    "output_token_ids": [
+      23526,
+      279,
+      4734,
+      3950,
+      5383,
+      2041,
+      16148,
+      510,
+      7141,
+      13440,
+      21619,
+      9477,
+      8287,
+      13440,
+      21619,
+      9477,
+      8287,
+      13440,
+      21619,
+      9477,
+      8287,
+      13440,
+      21619,
+      9477,
+      8287,
+      13440,
+      21619,
+      9477,
+      8287,
+      13440,
+      21619,
+      9477,
+      8287,
+      13440,
+      21619
+    ],
+    "reference_token_ids": [
+      9477,
+      8287,
+      13440,
+      21619,
+      9477,
+      8287,
+      13440,
+      21619,
+      9477,
+      8287,
+      13440,
+      21619,
+      9477,
+      8287,
+      13440,
+      21619,
+      9477,
+      8287,
+      13440,
+      21619
+    ],
+    "rounds": [
+      {
+        "accepted_draft_count": 6,
+        "committed_token_ids": [
+          9477,
+          8287,
+          13440,
+          21619,
+          9477,
+          8287,
+          13440
+        ],
+        "prefix_length_before": 19,
+        "proposal": {
+          "matched_ngram_size": 4,
+          "source_kind": "reference",
+          "source_start": 0,
+          "token_ids": [
+            9477,
+            8287,
+            13440,
+            21619,
+            9477,
+            8287
+          ]
+        },
+        "rejected_draft_token_id": null,
+        "target_bonus_token_id": 13440,
+        "target_correction_token_id": null,
+        "target_prediction_ids": [
+          9477,
+          8287,
+          13440,
+          21619,
+          9477,
+          8287,
+          13440
+        ]
+      },
+      {
+        "accepted_draft_count": 6,
+        "committed_token_ids": [
+          21619,
+          9477,
+          8287,
+          13440,
+          21619,
+          9477,
+          8287
+        ],
+        "prefix_length_before": 26,
+        "proposal": {
+          "matched_ngram_size": 4,
+          "source_kind": "reference",
+          "source_start": 3,
+          "token_ids": [
+            21619,
+            9477,
+            8287,
+            13440,
+            21619,
+            9477
+          ]
+        },
+        "rejected_draft_token_id": null,
+        "target_bonus_token_id": 8287,
+        "target_correction_token_id": null,
+        "target_prediction_ids": [
+          21619,
+          9477,
+          8287,
+          13440,
+          21619,
+          9477,
+          8287
+        ]
+      },
+      {
+        "accepted_draft_count": 6,
+        "committed_token_ids": [
+          13440,
+          21619
+        ],
+        "prefix_length_before": 33,
+        "proposal": {
+          "matched_ngram_size": 4,
+          "source_kind": "reference",
+          "source_start": 2,
+          "token_ids": [
+            13440,
+            21619,
+            9477,
+            8287,
+            13440,
+            21619
+          ]
+        },
+        "rejected_draft_token_id": null,
+        "target_bonus_token_id": 9477,
+        "target_correction_token_id": null,
+        "target_prediction_ids": [
+          13440,
+          21619,
+          9477,
+          8287,
+          13440,
+          21619,
+          9477
+        ]
+      }
+    ],
+    "telemetry": {
+      "accepted_draft_tokens": 18,
+      "draft_acceptance_rate": 1.0,
+      "drafted_tokens": 18,
+      "fallback_rounds": 0,
+      "rejected_draft_tokens": 0,
+      "rounds": 3,
+      "target_bonus_tokens": 3
+    }
+  },
+  "strict_no_draft": {
+    "generated_text": " delta alpha beta gamma delta alpha beta gamma delta alpha beta gamma delta alpha beta gamma",
+    "generated_token_ids": [
+      9477,
+      8287,
+      13440,
+      21619,
+      9477,
+      8287,
+      13440,
+      21619,
+      9477,
+      8287,
+      13440,
+      21619,
+      9477,
+      8287,
+      13440,
+      21619
+    ],
+    "output_token_ids": [
+      23526,
+      279,
+      4734,
+      3950,
+      5383,
+      2041,
+      16148,
+      510,
+      7141,
+      13440,
+      21619,
+      9477,
+      8287,
+      13440,
+      21619,
+      9477,
+      8287,
+      13440,
+      21619,
+      9477,
+      8287,
+      13440,
+      21619,
+      9477,
+      8287,
+      13440,
+      21619,
+      9477,
+      8287,
+      13440,
+      21619,
+      9477,
+      8287,
+      13440,
+      21619
+    ],
+    "rounds": [
+      {
+        "accepted_draft_count": 0,
+        "committed_token_ids": [
+          9477
+        ],
+        "prefix_length_before": 19,
+        "proposal": null,
+        "rejected_draft_token_id": null,
+        "target_bonus_token_id": 9477,
+        "target_correction_token_id": null,
+        "target_prediction_ids": [
+          9477
+        ]
+      },
+      {
+        "accepted_draft_count": 0,
+        "committed_token_ids": [
+          8287
+        ],
+        "prefix_length_before": 20,
+        "proposal": null,
+        "rejected_draft_token_id": null,
+        "target_bonus_token_id": 8287,
+        "target_correction_token_id": null,
+        "target_prediction_ids": [
+          8287
+        ]
+      },
+      {
+        "accepted_draft_count": 0,
+        "committed_token_ids": [
+          13440
+        ],
+        "prefix_length_before": 21,
+        "proposal": null,
+        "rejected_draft_token_id": null,
+        "target_bonus_token_id": 13440,
+        "target_correction_token_id": null,
+        "target_prediction_ids": [
+          13440
+        ]
+      },
+      {
+        "accepted_draft_count": 0,
+        "committed_token_ids": [
+          21619
+        ],
+        "prefix_length_before": 22,
+        "proposal": null,
+        "rejected_draft_token_id": null,
+        "target_bonus_token_id": 21619,
+        "target_correction_token_id": null,
+        "target_prediction_ids": [
+          21619
+        ]
+      },
+      {
+        "accepted_draft_count": 0,
+        "committed_token_ids": [
+          9477
+        ],
+        "prefix_length_before": 23,
+        "proposal": null,
+        "rejected_draft_token_id": null,
+        "target_bonus_token_id": 9477,
+        "target_correction_token_id": null,
+        "target_prediction_ids": [
+          9477
+        ]
+      },
+      {
+        "accepted_draft_count": 0,
+        "committed_token_ids": [
+          8287
+        ],
+        "prefix_length_before": 24,
+        "proposal": null,
+        "rejected_draft_token_id": null,
+        "target_bonus_token_id": 8287,
+        "target_correction_token_id": null,
+        "target_prediction_ids": [
+          8287
+        ]
+      },
+      {
+        "accepted_draft_count": 0,
+        "committed_token_ids": [
+          13440
+        ],
+        "prefix_length_before": 25,
+        "proposal": null,
+        "rejected_draft_token_id": null,
+        "target_bonus_token_id": 13440,
+        "target_correction_token_id": null,
+        "target_prediction_ids": [
+          13440
+        ]
+      },
+      {
+        "accepted_draft_count": 0,
+        "committed_token_ids": [
+          21619
+        ],
+        "prefix_length_before": 26,
+        "proposal": null,
+        "rejected_draft_token_id": null,
+        "target_bonus_token_id": 21619,
+        "target_correction_token_id": null,
+        "target_prediction_ids": [
+          21619
+        ]
+      },
+      {
+        "accepted_draft_count": 0,
+        "committed_token_ids": [
+          9477
+        ],
+        "prefix_length_before": 27,
+        "proposal": null,
+        "rejected_draft_token_id": null,
+        "target_bonus_token_id": 9477,
+        "target_correction_token_id": null,
+        "target_prediction_ids": [
+          9477
+        ]
+      },
+      {
+        "accepted_draft_count": 0,
+        "committed_token_ids": [
+          8287
+        ],
+        "prefix_length_before": 28,
+        "proposal": null,
+        "rejected_draft_token_id": null,
+        "target_bonus_token_id": 8287,
+        "target_correction_token_id": null,
+        "target_prediction_ids": [
+          8287
+        ]
+      },
+      {
+        "accepted_draft_count": 0,
+        "committed_token_ids": [
+          13440
+        ],
+        "prefix_length_before": 29,
+        "proposal": null,
+        "rejected_draft_token_id": null,
+        "target_bonus_token_id": 13440,
+        "target_correction_token_id": null,
+        "target_prediction_ids": [
+          13440
+        ]
+      },
+      {
+        "accepted_draft_count": 0,
+        "committed_token_ids": [
+          21619
+        ],
+        "prefix_length_before": 30,
+        "proposal": null,
+        "rejected_draft_token_id": null,
+        "target_bonus_token_id": 21619,
+        "target_correction_token_id": null,
+        "target_prediction_ids": [
+          21619
+        ]
+      },
+      {
+        "accepted_draft_count": 0,
+        "committed_token_ids": [
+          9477
+        ],
+        "prefix_length_before": 31,
+        "proposal": null,
+        "rejected_draft_token_id": null,
+        "target_bonus_token_id": 9477,
+        "target_correction_token_id": null,
+        "target_prediction_ids": [
+          9477
+        ]
+      },
+      {
+        "accepted_draft_count": 0,
+        "committed_token_ids": [
+          8287
+        ],
+        "prefix_length_before": 32,
+        "proposal": null,
+        "rejected_draft_token_id": null,
+        "target_bonus_token_id": 8287,
+        "target_correction_token_id": null,
+        "target_prediction_ids": [
+          8287
+        ]
+      },
+      {
+        "accepted_draft_count": 0,
+        "committed_token_ids": [
+          13440
+        ],
+        "prefix_length_before": 33,
+        "proposal": null,
+        "rejected_draft_token_id": null,
+        "target_bonus_token_id": 13440,
+        "target_correction_token_id": null,
+        "target_prediction_ids": [
+          13440
+        ]
+      },
+      {
+        "accepted_draft_count": 0,
+        "committed_token_ids": [
+          21619
+        ],
+        "prefix_length_before": 34,
+        "proposal": null,
+        "rejected_draft_token_id": null,
+        "target_bonus_token_id": 21619,
+        "target_correction_token_id": null,
+        "target_prediction_ids": [
+          21619
+        ]
+      }
+    ],
+    "telemetry": {
+      "accepted_draft_tokens": 0,
+      "draft_acceptance_rate": 0.0,
+      "drafted_tokens": 0,
+      "fallback_rounds": 16,
+      "rejected_draft_tokens": 0,
+      "rounds": 16,
+      "target_bonus_tokens": 16
+    }
+  },
+  "strict_prompt_lookup": {
+    "generated_text": " delta alpha beta gamma delta alpha beta gamma delta alpha beta gamma delta alpha beta gamma",
+    "generated_token_ids": [
+      9477,
+      8287,
+      13440,
+      21619,
+      9477,
+      8287,
+      13440,
+      21619,
+      9477,
+      8287,
+      13440,
+      21619,
+      9477,
+      8287,
+      13440,
+      21619
+    ],
+    "output_token_ids": [
+      23526,
+      279,
+      4734,
+      3950,
+      5383,
+      2041,
+      16148,
+      510,
+      7141,
+      13440,
+      21619,
+      9477,
+      8287,
+      13440,
+      21619,
+      9477,
+      8287,
+      13440,
+      21619,
+      9477,
+      8287,
+      13440,
+      21619,
+      9477,
+      8287,
+      13440,
+      21619,
+      9477,
+      8287,
+      13440,
+      21619,
+      9477,
+      8287,
+      13440,
+      21619
+    ],
+    "rounds": [
+      {
+        "accepted_draft_count": 4,
+        "committed_token_ids": [
+          9477,
+          8287,
+          13440,
+          21619,
+          9477
+        ],
+        "prefix_length_before": 19,
+        "proposal": {
+          "matched_ngram_size": 4,
+          "source_kind": "prompt_lookup",
+          "source_start": 11,
+          "token_ids": [
+            9477,
+            8287,
+            13440,
+            21619
+          ]
+        },
+        "rejected_draft_token_id": null,
+        "target_bonus_token_id": 9477,
+        "target_correction_token_id": null,
+        "target_prediction_ids": [
+          9477,
+          8287,
+          13440,
+          21619,
+          9477
+        ]
+      },
+      {
+        "accepted_draft_count": 6,
+        "committed_token_ids": [
+          8287,
+          13440,
+          21619,
+          9477,
+          8287,
+          13440,
+          21619
+        ],
+        "prefix_length_before": 24,
+        "proposal": {
+          "matched_ngram_size": 4,
+          "source_kind": "prompt_lookup",
+          "source_start": 12,
+          "token_ids": [
+            8287,
+            13440,
+            21619,
+            9477,
+            8287,
+            13440
+          ]
+        },
+        "rejected_draft_token_id": null,
+        "target_bonus_token_id": 21619,
+        "target_correction_token_id": null,
+        "target_prediction_ids": [
+          8287,
+          13440,
+          21619,
+          9477,
+          8287,
+          13440,
+          21619
+        ]
+      },
+      {
+        "accepted_draft_count": 6,
+        "committed_token_ids": [
+          9477,
+          8287,
+          13440,
+          21619
+        ],
+        "prefix_length_before": 31,
+        "proposal": {
+          "matched_ngram_size": 4,
+          "source_kind": "prompt_lookup",
+          "source_start": 11,
+          "token_ids": [
+            9477,
+            8287,
+            13440,
+            21619,
+            9477,
+            8287
+          ]
+        },
+        "rejected_draft_token_id": null,
+        "target_bonus_token_id": 13440,
+        "target_correction_token_id": null,
+        "target_prediction_ids": [
+          9477,
+          8287,
+          13440,
+          21619,
+          9477,
+          8287,
+          13440
+        ]
+      }
+    ],
+    "telemetry": {
+      "accepted_draft_tokens": 16,
+      "draft_acceptance_rate": 1.0,
+      "drafted_tokens": 16,
+      "fallback_rounds": 0,
+      "rejected_draft_tokens": 0,
+      "rounds": 3,
+      "target_bonus_tokens": 3
+    }
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "candidate": {
+    "attention_implementation": "sdpa",
+    "batch_size": 1,
+    "cuda_graph_capture": false,
+    "dtype": "torch.bfloat16",
+    "model_id": "HuggingFaceTB/SmolLM2-1.7B",
+    "model_revision": "effd688a12921b4cc83e3312b6feb579f70f9c71",
+    "tf32_allowed": false,
+    "torch_compile": false
+  },
+  "decision": {
+    "backend_fallback_permitted": false,
+    "endpoint_and_cache_controls_passed": true,
+    "formal_timing_permitted": true,
+    "pf_fused_non_math_dispatch_passed": true,
+    "runtime_and_backend_controls_passed": true,
+    "shape_and_mask_controls_passed": true
+  },
+  "dispatch": {
+    "decode_one": {
+      "fused_cuda_kernel_keys": [
+        "pytorch_flash::flash_fwd_splitkv_kernel",
+        "pytorch_flash::flash_fwd_splitkv_combine_kernel"
+      ],
+      "fused_non_math_operator_pass": true,
+      "fused_operator_keys": [
+        "aten::_scaled_dot_product_flash_attention"
+      ],
+      "has_math_operator": false,
+      "key_value_length": 2561,
+      "query_length": 1
+    },
+    "pf_replay": {
+      "fused_cuda_kernel_keys": [
+        "fmha_cutlassF_bf16_aligned_64x64_rf_sm80"
+      ],
+      "fused_non_math_operator_pass": true,
+      "fused_operator_keys": [
+        "aten::_scaled_dot_product_efficient_attention"
+      ],
+      "has_math_operator": false,
+      "key_value_length": 2560,
+      "mask_shape": [
+        1,
+        1,
+        512,
+        2560
+      ],
+      "query_length": 512
+    },
+    "tx_boundary": {
+      "fused_cuda_kernel_keys": [
+        "pytorch_flash::flash_fwd_splitkv_kernel",
+        "pytorch_flash::flash_fwd_splitkv_combine_kernel"
+      ],
+      "fused_non_math_operator_pass": true,
+      "fused_operator_keys": [
+        "aten::_scaled_dot_product_flash_attention"
+      ],
+      "has_math_operator": false,
+      "key_value_length": 2560,
+      "query_length": 1
+    }
+  },
+  "privacy": {
+    "contains_decoded_text": false,
+    "contains_host": false,
+    "contains_persistent_gpu_uuid": false,
+    "contains_token_id_arrays": false
+  },
+  "runtime": {
+    "cuda_runtime": "13.0",
+    "device_memory_mib": 97887,
+    "device_name": "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition",
+    "torch": "2.12.1+cu130",
+    "transformers": "5.14.1"
+  },
+  "schema_version": "sdpa-public-eligibility-summary-v1",
+  "source_receipt_sha256": "488a3764be339c8a68e58f06a8a5a7f1e42b9829ab3abc916b54f95e2feceec9",
+  "status": "complete"
+}

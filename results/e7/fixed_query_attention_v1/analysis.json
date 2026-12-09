@@ -1,0 +1,1407 @@
+{
+  "chronology": {
+    "all_90_e5_cases_all_24_layers_all_32_heads": true,
+    "axes_selected_after_e5_component_outcome": true,
+    "conditional_same_case_mechanistic_followup": true,
+    "designed_after_e6_outcomes_known": true,
+    "e6_outcomes_used_to_select_layers_heads_cases_or_metrics": false,
+    "selection_adjusted_confirmatory_inference": false
+  },
+  "contains_decoded_text": false,
+  "contains_token_id_arrays": false,
+  "counts": {
+    "cases": 90,
+    "content_seed_counts": {
+      "11": 30,
+      "23": 30,
+      "47": 30
+    },
+    "heads_per_layer": 32,
+    "layers_per_anchor": 24,
+    "query_anchors": 2
+  },
+  "interpretation_limits": [
+    "D_V/D_K is a realized operator-effect ratio for the observed relocation errors, not input-error-normalized intrinsic V sensitivity",
+    "the directional C diagnostic is conditional and operational, not an independent selection-adjusted confirmation",
+    "fixed-query counterfactuals are local operator diagnostics, not reachable model paths",
+    "the same 90 E5 cases are reused, so E7 is not an independent sample replication",
+    "boundary-only evidence does not establish the 64-token propagation mechanism",
+    "SmolLM2 MHA evidence does not establish architecture-independent V dominance",
+    "no repair, latency, memory, or quality-speed claim is supported"
+  ],
+  "protocol_sha256": "5e72a3eac5c5cb6821c20b038ec26e42015cac17bf569d4e7fe4498a32378e37",
+  "run_fingerprint": "d3e1917155e83fa2b6ada1b568c5801590097b72ee162dc6ab07b7e7866da7f6",
+  "schema_version": "e7-fixed-query-attention-analysis-v1",
+  "source_evidence": {
+    "case_evidence_canonical_sha256": "25fb54055d5c3ee18a4c110d109886aae6c30b1d2e437cf26df02fabcf993197",
+    "complete_environment_freeze_sha256": "3f5f31113056c6d989e78e3b3ba0aa61744475a2750833d49fe634ac25efe88b",
+    "completion": {
+      "path": "results/raw/remote/e7/fixed_query_attention_v1/completion.json",
+      "sha256": "dabd1654d6de60b8a83f5757ec5b3f15906bc8efd33bc623f56806680fe410ee"
+    },
+    "manifest": {
+      "path": "results/raw/remote/e7/fixed_query_attention_v1/manifest.json",
+      "sha256": "21ad839487df3e8c1219d6861827c4986f0f3b7362ec09cf9eede9f22e259d2b"
+    }
+  },
+  "statistics": {
+    "anchor_summaries": {
+      "gold": {
+        "D_K": {
+          "bootstrap_standard_error": 0.002357284742583445,
+          "ci95_high": 0.12195052152372236,
+          "ci95_low": 0.11266931055640537,
+          "mean": 0.1171895983051899
+        },
+        "D_V": {
+          "bootstrap_standard_error": 0.004660797772809,
+          "ci95_high": 0.22805389661586203,
+          "ci95_low": 0.2097293197531319,
+          "mean": 0.21857452652715442
+        },
+        "D_interaction": {
+          "bootstrap_standard_error": 0.0021549748033638026,
+          "ci95_high": 0.11639181146055536,
+          "ci95_low": 0.10795382284611008,
+          "mean": 0.11207206983388779
+        },
+        "D_joint": {
+          "bootstrap_standard_error": 0.0047541337936377465,
+          "ci95_high": 0.24870020241896032,
+          "ci95_low": 0.2300161646034617,
+          "mean": 0.2391192086021378
+        },
+        "log_DV_over_DK": {
+          "bootstrap_standard_error": 0.01798253868166117,
+          "ci95_high": 0.6560791307460179,
+          "ci95_low": 0.5859049414964209,
+          "mean": 0.6216094804368572
+        },
+        "mean_full_js_nats": {
+          "bootstrap_standard_error": 0.0007128549753055209,
+          "ci95_high": 0.028028187187753732,
+          "ci95_low": 0.025252801049027336,
+          "mean": 0.0266230314095311
+        },
+        "mean_full_js_over_ln2": {
+          "bootstrap_standard_error": 0.0010284323377462992,
+          "ci95_high": 0.04043612666087989,
+          "ci95_low": 0.036432090841987355,
+          "mean": 0.03840891538796162
+        },
+        "mean_full_tv": {
+          "bootstrap_standard_error": 0.0022176374301515656,
+          "ci95_high": 0.11696081953443477,
+          "ci95_low": 0.10828830739929167,
+          "mean": 0.11260673921908838
+        },
+        "mean_mapped_abs_mass_delta": {
+          "bootstrap_standard_error": 0.0018655295980743857,
+          "ci95_high": 0.08356386767036436,
+          "ci95_low": 0.07629304599356697,
+          "mean": 0.07984590820325782
+        },
+        "mean_mapped_conditional_js_nats": {
+          "bootstrap_standard_error": 0.0028458028722094723,
+          "ci95_high": 0.10948178590684823,
+          "ci95_low": 0.0984020777753862,
+          "mean": 0.10397531499384147
+        },
+        "mean_mapped_gold_mass": {
+          "bootstrap_standard_error": 0.0030753352543624194,
+          "ci95_high": 0.26285050329577186,
+          "ci95_low": 0.25079169776557714,
+          "mean": 0.25687584140177067
+        },
+        "mean_mapped_raw_mass": {
+          "bootstrap_standard_error": 0.0038734952071879758,
+          "ci95_high": 0.32014118883064646,
+          "ci95_low": 0.3048979939470684,
+          "mean": 0.31263217549477
+        }
+      },
+      "raw": {
+        "D_K": {
+          "bootstrap_standard_error": 0.003967221619121712,
+          "ci95_high": 0.19732769491031973,
+          "ci95_low": 0.18161290118145182,
+          "mean": 0.18945648874078003
+        },
+        "D_V": {
+          "bootstrap_standard_error": 0.007010142848815516,
+          "ci95_high": 0.22702534169960406,
+          "ci95_low": 0.1994654319179907,
+          "mean": 0.21290022440930556
+        },
+        "D_interaction": {
+          "bootstrap_standard_error": 0.0038320293907611602,
+          "ci95_high": 0.1638345078233876,
+          "ci95_low": 0.14878363762245495,
+          "mean": 0.15607040779020523
+        },
+        "D_joint": {
+          "bootstrap_standard_error": 0.006849167261513933,
+          "ci95_high": 0.28712976626176234,
+          "ci95_low": 0.2601968761875804,
+          "mean": 0.27323784892212843
+        },
+        "log_DV_over_DK": {
+          "bootstrap_standard_error": 0.02927994800643573,
+          "ci95_high": 0.14887090453723312,
+          "ci95_low": 0.033222894908186376,
+          "mean": 0.0925078986932162
+        },
+        "mean_full_js_nats": {
+          "bootstrap_standard_error": 0.001016830200523253,
+          "ci95_high": 0.03693842297634639,
+          "ci95_low": 0.032992593826893686,
+          "mean": 0.03498373538131595
+        },
+        "mean_full_js_over_ln2": {
+          "bootstrap_standard_error": 0.0014669758877210268,
+          "ci95_high": 0.053290879646233864,
+          "ci95_low": 0.047598251500123354,
+          "mean": 0.05047086154639629
+        },
+        "mean_full_tv": {
+          "bootstrap_standard_error": 0.0032381229129043506,
+          "ci95_high": 0.1497998950654136,
+          "ci95_low": 0.1371959053460077,
+          "mean": 0.14357130277849808
+        },
+        "mean_mapped_abs_mass_delta": {
+          "bootstrap_standard_error": 0.0027862654237854534,
+          "ci95_high": 0.12011222526498279,
+          "ci95_low": 0.10927722113080565,
+          "mean": 0.11472092261766699
+        },
+        "mean_mapped_conditional_js_nats": {
+          "bootstrap_standard_error": 0.0027984302435397727,
+          "ci95_high": 0.09798493387061133,
+          "ci95_low": 0.08701564355339997,
+          "mean": 0.09253257152737454
+        },
+        "mean_mapped_gold_mass": {
+          "bootstrap_standard_error": 0.004042839515266424,
+          "ci95_high": 0.2708575788494446,
+          "ci95_low": 0.25506665251845934,
+          "mean": 0.26313875709425666
+        },
+        "mean_mapped_raw_mass": {
+          "bootstrap_standard_error": 0.005964366929722612,
+          "ci95_high": 0.3785610823732451,
+          "ci95_low": 0.3553073764321845,
+          "mean": 0.36715031948117893
+        }
+      }
+    },
+    "bootstrap": {
+      "indices_sha256": "ce1adde40b6658d1cc9789bb0fdfc02e73d00b5522e495d23f49d98ff8a5a380",
+      "resamples": 10000,
+      "seed": 20260727,
+      "strata": [
+        11,
+        23,
+        47
+      ]
+    },
+    "frozen_decisions": {
+      "conditional_v_larger_than_k_ci_excludes_zero": true,
+      "near_gold_attention_operational_descriptor_allowed": false,
+      "neither_gate_is_task_quality_or_distribution_equivalence": true,
+      "primary_anchor": "gold",
+      "raw_anchor_is_secondary_sensitivity": true
+    },
+    "layer_profiles": {
+      "gold": {
+        "delta_k_relative_to_gold_output": [
+          {
+            "layer": 0,
+            "mean": 0.002283933662939137,
+            "simultaneous_ci95_high": 0.0025751969898223453,
+            "simultaneous_ci95_low": 0.0019926703360559285
+          },
+          {
+            "layer": 1,
+            "mean": 0.06016419896390504,
+            "simultaneous_ci95_high": 0.06593248340534083,
+            "simultaneous_ci95_low": 0.05439591452246925
+          },
+          {
+            "layer": 2,
+            "mean": 0.24638807137381397,
+            "simultaneous_ci95_high": 0.29449043319803936,
+            "simultaneous_ci95_low": 0.19828570954958857
+          },
+          {
+            "layer": 3,
+            "mean": 0.3254389100808408,
+            "simultaneous_ci95_high": 0.39815980343908813,
+            "simultaneous_ci95_low": 0.2527180167225935
+          },
+          {
+            "layer": 4,
+            "mean": 0.25200617788602725,
+            "simultaneous_ci95_high": 0.2993811469289033,
+            "simultaneous_ci95_low": 0.20463120884315122
+          },
+          {
+            "layer": 5,
+            "mean": 0.24008470920908348,
+            "simultaneous_ci95_high": 0.2895143383664759,
+            "simultaneous_ci95_low": 0.19065508005169107
+          },
+          {
+            "layer": 6,
+            "mean": 0.2598699495245225,
+            "simultaneous_ci95_high": 0.30916172277587567,
+            "simultaneous_ci95_low": 0.21057817627316935
+          },
+          {
+            "layer": 7,
+            "mean": 0.19789999522062132,
+            "simultaneous_ci95_high": 0.24493689391325216,
+            "simultaneous_ci95_low": 0.1508630965279905
+          },
+          {
+            "layer": 8,
+            "mean": 0.12414753154077753,
+            "simultaneous_ci95_high": 0.1366558721439278,
+            "simultaneous_ci95_low": 0.11163919093762727
+          },
+          {
+            "layer": 9,
+            "mean": 0.13595502180464475,
+            "simultaneous_ci95_high": 0.14810705315463352,
+            "simultaneous_ci95_low": 0.123802990454656
+          },
+          {
+            "layer": 10,
+            "mean": 0.13760940472766006,
+            "simultaneous_ci95_high": 0.14974555219206387,
+            "simultaneous_ci95_low": 0.12547325726325625
+          },
+          {
+            "layer": 11,
+            "mean": 0.17876960699977065,
+            "simultaneous_ci95_high": 0.19556699055231813,
+            "simultaneous_ci95_low": 0.16197222344722317
+          },
+          {
+            "layer": 12,
+            "mean": 0.13308904725613452,
+            "simultaneous_ci95_high": 0.14466689050349832,
+            "simultaneous_ci95_low": 0.12151120400877072
+          },
+          {
+            "layer": 13,
+            "mean": 0.2869342722735736,
+            "simultaneous_ci95_high": 0.309574777642017,
+            "simultaneous_ci95_low": 0.2642937669051302
+          },
+          {
+            "layer": 14,
+            "mean": 0.29623631032837977,
+            "simultaneous_ci95_high": 0.31103277561936976,
+            "simultaneous_ci95_low": 0.2814398450373898
+          },
+          {
+            "layer": 15,
+            "mean": 0.16594286524281407,
+            "simultaneous_ci95_high": 0.17954333235224765,
+            "simultaneous_ci95_low": 0.1523423981333805
+          },
+          {
+            "layer": 16,
+            "mean": 0.13675735254288726,
+            "simultaneous_ci95_high": 0.14757423106025455,
+            "simultaneous_ci95_low": 0.12594047402551997
+          },
+          {
+            "layer": 17,
+            "mean": 0.20967997316714562,
+            "simultaneous_ci95_high": 0.22421872095946338,
+            "simultaneous_ci95_low": 0.19514122537482786
+          },
+          {
+            "layer": 18,
+            "mean": 0.11542034655743476,
+            "simultaneous_ci95_high": 0.12795964968240664,
+            "simultaneous_ci95_low": 0.10288104343246288
+          },
+          {
+            "layer": 19,
+            "mean": 0.11109192953159307,
+            "simultaneous_ci95_high": 0.12167886428872152,
+            "simultaneous_ci95_low": 0.10050499477446462
+          },
+          {
+            "layer": 20,
+            "mean": 0.10770761880383613,
+            "simultaneous_ci95_high": 0.12127592829079896,
+            "simultaneous_ci95_low": 0.0941393093168733
+          },
+          {
+            "layer": 21,
+            "mean": 0.10985148939730678,
+            "simultaneous_ci95_high": 0.12892191959923993,
+            "simultaneous_ci95_low": 0.09078105919537363
+          },
+          {
+            "layer": 22,
+            "mean": 0.11163427945268786,
+            "simultaneous_ci95_high": 0.12509155206535666,
+            "simultaneous_ci95_low": 0.09817700684001907
+          },
+          {
+            "layer": 23,
+            "mean": 0.08566715427149754,
+            "simultaneous_ci95_high": 0.09471959355254893,
+            "simultaneous_ci95_low": 0.07661471499044616
+          }
+        ],
+        "delta_v_relative_to_gold_output": [
+          {
+            "layer": 0,
+            "mean": 0.0,
+            "simultaneous_ci95_high": 0.0,
+            "simultaneous_ci95_low": 0.0
+          },
+          {
+            "layer": 1,
+            "mean": 0.04120739719030624,
+            "simultaneous_ci95_high": 0.04357444955752643,
+            "simultaneous_ci95_low": 0.038840344823086057
+          },
+          {
+            "layer": 2,
+            "mean": 0.06768884819748486,
+            "simultaneous_ci95_high": 0.07386884975538209,
+            "simultaneous_ci95_low": 0.061508846639587625
+          },
+          {
+            "layer": 3,
+            "mean": 0.10241286367089619,
+            "simultaneous_ci95_high": 0.11112695160877606,
+            "simultaneous_ci95_low": 0.09369877573301633
+          },
+          {
+            "layer": 4,
+            "mean": 0.072961381691922,
+            "simultaneous_ci95_high": 0.08185214606307983,
+            "simultaneous_ci95_low": 0.06407061732076416
+          },
+          {
+            "layer": 5,
+            "mean": 0.22566904534450438,
+            "simultaneous_ci95_high": 0.2566100543511144,
+            "simultaneous_ci95_low": 0.19472803633789434
+          },
+          {
+            "layer": 6,
+            "mean": 0.20582441534175114,
+            "simultaneous_ci95_high": 0.23068599740342982,
+            "simultaneous_ci95_low": 0.18096283328007245
+          },
+          {
+            "layer": 7,
+            "mean": 0.179811517010599,
+            "simultaneous_ci95_high": 0.19802615708269367,
+            "simultaneous_ci95_low": 0.16159687693850433
+          },
+          {
+            "layer": 8,
+            "mean": 0.1579529376677026,
+            "simultaneous_ci95_high": 0.17300249234876766,
+            "simultaneous_ci95_low": 0.14290338298663754
+          },
+          {
+            "layer": 9,
+            "mean": 0.4099619202816231,
+            "simultaneous_ci95_high": 0.43790838816234456,
+            "simultaneous_ci95_low": 0.3820154524009016
+          },
+          {
+            "layer": 10,
+            "mean": 0.2727170063143284,
+            "simultaneous_ci95_high": 0.29574445223032597,
+            "simultaneous_ci95_low": 0.2496895603983308
+          },
+          {
+            "layer": 11,
+            "mean": 0.6469097131779427,
+            "simultaneous_ci95_high": 0.6715836024281165,
+            "simultaneous_ci95_low": 0.6222358239277688
+          },
+          {
+            "layer": 12,
+            "mean": 0.249499127756639,
+            "simultaneous_ci95_high": 0.2744094947681003,
+            "simultaneous_ci95_low": 0.22458876074517767
+          },
+          {
+            "layer": 13,
+            "mean": 0.6030461909567661,
+            "simultaneous_ci95_high": 0.6231566889670024,
+            "simultaneous_ci95_low": 0.5829356929465299
+          },
+          {
+            "layer": 14,
+            "mean": 0.6876341472060027,
+            "simultaneous_ci95_high": 0.7114310553515114,
+            "simultaneous_ci95_low": 0.663837239060494
+          },
+          {
+            "layer": 15,
+            "mean": 0.4239914784372539,
+            "simultaneous_ci95_high": 0.4460983079986211,
+            "simultaneous_ci95_low": 0.40188464887588665
+          },
+          {
+            "layer": 16,
+            "mean": 0.3749728158470621,
+            "simultaneous_ci95_high": 0.3949922854696957,
+            "simultaneous_ci95_low": 0.3549533462244285
+          },
+          {
+            "layer": 17,
+            "mean": 0.5653840864465535,
+            "simultaneous_ci95_high": 0.5896083693173222,
+            "simultaneous_ci95_low": 0.5411598035757847
+          },
+          {
+            "layer": 18,
+            "mean": 0.25848724743337725,
+            "simultaneous_ci95_high": 0.27832051988383205,
+            "simultaneous_ci95_low": 0.23865397498292248
+          },
+          {
+            "layer": 19,
+            "mean": 0.21828860924236107,
+            "simultaneous_ci95_high": 0.24836810945442042,
+            "simultaneous_ci95_low": 0.18820910903030172
+          },
+          {
+            "layer": 20,
+            "mean": 0.14518423389250582,
+            "simultaneous_ci95_high": 0.16372126652012536,
+            "simultaneous_ci95_low": 0.12664720126488627
+          },
+          {
+            "layer": 21,
+            "mean": 0.1316003953324097,
+            "simultaneous_ci95_high": 0.15598639965729033,
+            "simultaneous_ci95_low": 0.10721439100752905
+          },
+          {
+            "layer": 22,
+            "mean": 0.139110350063903,
+            "simultaneous_ci95_high": 0.163350963948493,
+            "simultaneous_ci95_low": 0.11486973617931298
+          },
+          {
+            "layer": 23,
+            "mean": 0.11453943141877819,
+            "simultaneous_ci95_high": 0.12910202084259345,
+            "simultaneous_ci95_low": 0.09997684199496291
+          }
+        ],
+        "mean_full_js_over_ln2": [
+          {
+            "layer": 0,
+            "mean": 1.4142904917060594e-05,
+            "simultaneous_ci95_high": 1.563505032164291e-05,
+            "simultaneous_ci95_low": 1.2650759512478278e-05
+          },
+          {
+            "layer": 1,
+            "mean": 0.020200203871744375,
+            "simultaneous_ci95_high": 0.023127225870098102,
+            "simultaneous_ci95_low": 0.017273181873390647
+          },
+          {
+            "layer": 2,
+            "mean": 0.043596654421455244,
+            "simultaneous_ci95_high": 0.051725934784433214,
+            "simultaneous_ci95_low": 0.035467374058477275
+          },
+          {
+            "layer": 3,
+            "mean": 0.04637296349222874,
+            "simultaneous_ci95_high": 0.05453940972044174,
+            "simultaneous_ci95_low": 0.03820651726401574
+          },
+          {
+            "layer": 4,
+            "mean": 0.04861396265263802,
+            "simultaneous_ci95_high": 0.05697709866303856,
+            "simultaneous_ci95_low": 0.040250826642237475
+          },
+          {
+            "layer": 5,
+            "mean": 0.05017716195621113,
+            "simultaneous_ci95_high": 0.05889341947619879,
+            "simultaneous_ci95_low": 0.04146090443622347
+          },
+          {
+            "layer": 6,
+            "mean": 0.048878821789509974,
+            "simultaneous_ci95_high": 0.05715733254016882,
+            "simultaneous_ci95_low": 0.04060031103885113
+          },
+          {
+            "layer": 7,
+            "mean": 0.044559704520459584,
+            "simultaneous_ci95_high": 0.052295130500123466,
+            "simultaneous_ci95_low": 0.0368242785407957
+          },
+          {
+            "layer": 8,
+            "mean": 0.011851488317111232,
+            "simultaneous_ci95_high": 0.013868571984762343,
+            "simultaneous_ci95_low": 0.00983440464946012
+          },
+          {
+            "layer": 9,
+            "mean": 0.011628342336273337,
+            "simultaneous_ci95_high": 0.013571935781301198,
+            "simultaneous_ci95_low": 0.009684748891245477
+          },
+          {
+            "layer": 10,
+            "mean": 0.018259161947652633,
+            "simultaneous_ci95_high": 0.020089716637126935,
+            "simultaneous_ci95_low": 0.01642860725817833
+          },
+          {
+            "layer": 11,
+            "mean": 0.0329042979556116,
+            "simultaneous_ci95_high": 0.03617091819653387,
+            "simultaneous_ci95_low": 0.029637677714689337
+          },
+          {
+            "layer": 12,
+            "mean": 0.040705694764951436,
+            "simultaneous_ci95_high": 0.04578687097099171,
+            "simultaneous_ci95_low": 0.03562451855891116
+          },
+          {
+            "layer": 13,
+            "mean": 0.0652406754720968,
+            "simultaneous_ci95_high": 0.0713796523984873,
+            "simultaneous_ci95_low": 0.0591016985457063
+          },
+          {
+            "layer": 14,
+            "mean": 0.06666305450948447,
+            "simultaneous_ci95_high": 0.07146785267058128,
+            "simultaneous_ci95_low": 0.06185825634838765
+          },
+          {
+            "layer": 15,
+            "mean": 0.04532572673768525,
+            "simultaneous_ci95_high": 0.04973547427918247,
+            "simultaneous_ci95_low": 0.04091597919618803
+          },
+          {
+            "layer": 16,
+            "mean": 0.02964694669138499,
+            "simultaneous_ci95_high": 0.032818420080159116,
+            "simultaneous_ci95_low": 0.026475473302610866
+          },
+          {
+            "layer": 17,
+            "mean": 0.04226448343882243,
+            "simultaneous_ci95_high": 0.04566730365431365,
+            "simultaneous_ci95_low": 0.038861663223331205
+          },
+          {
+            "layer": 18,
+            "mean": 0.03427415341196852,
+            "simultaneous_ci95_high": 0.0377514830528564,
+            "simultaneous_ci95_low": 0.03079682377108064
+          },
+          {
+            "layer": 19,
+            "mean": 0.0279980746104029,
+            "simultaneous_ci95_high": 0.03205420487245543,
+            "simultaneous_ci95_low": 0.02394194434835037
+          },
+          {
+            "layer": 20,
+            "mean": 0.026867863770280314,
+            "simultaneous_ci95_high": 0.030558712928512005,
+            "simultaneous_ci95_low": 0.023177014612048623
+          },
+          {
+            "layer": 21,
+            "mean": 0.03309160559396706,
+            "simultaneous_ci95_high": 0.038065322072398225,
+            "simultaneous_ci95_low": 0.028117889115535893
+          },
+          {
+            "layer": 22,
+            "mean": 0.055799488167873425,
+            "simultaneous_ci95_high": 0.06283453699748565,
+            "simultaneous_ci95_low": 0.048764439338261203
+          },
+          {
+            "layer": 23,
+            "mean": 0.07687929597634834,
+            "simultaneous_ci95_high": 0.08607289344071593,
+            "simultaneous_ci95_low": 0.06768569851198074
+          }
+        ]
+      },
+      "raw": {
+        "delta_k_relative_to_gold_output": [
+          {
+            "layer": 0,
+            "mean": 0.002283933662939137,
+            "simultaneous_ci95_high": 0.0025743942698549733,
+            "simultaneous_ci95_low": 0.0019934730560233005
+          },
+          {
+            "layer": 1,
+            "mean": 0.06006703727098272,
+            "simultaneous_ci95_high": 0.06579451942802012,
+            "simultaneous_ci95_low": 0.05433955511394532
+          },
+          {
+            "layer": 2,
+            "mean": 0.24117077167865242,
+            "simultaneous_ci95_high": 0.286182037592216,
+            "simultaneous_ci95_low": 0.19615950576508884
+          },
+          {
+            "layer": 3,
+            "mean": 0.3140955678841606,
+            "simultaneous_ci95_high": 0.38050831885623254,
+            "simultaneous_ci95_low": 0.24768281691208865
+          },
+          {
+            "layer": 4,
+            "mean": 0.25691780064074016,
+            "simultaneous_ci95_high": 0.3025656743031345,
+            "simultaneous_ci95_low": 0.2112699269783458
+          },
+          {
+            "layer": 5,
+            "mean": 0.2304788648110963,
+            "simultaneous_ci95_high": 0.2764722815742412,
+            "simultaneous_ci95_low": 0.18448544804795142
+          },
+          {
+            "layer": 6,
+            "mean": 0.2518159448491938,
+            "simultaneous_ci95_high": 0.2999850522827685,
+            "simultaneous_ci95_low": 0.20364683741561906
+          },
+          {
+            "layer": 7,
+            "mean": 0.202494323636613,
+            "simultaneous_ci95_high": 0.2471368795133696,
+            "simultaneous_ci95_low": 0.15785176775985638
+          },
+          {
+            "layer": 8,
+            "mean": 0.15240858974848998,
+            "simultaneous_ci95_high": 0.1703278655137706,
+            "simultaneous_ci95_low": 0.13448931398320935
+          },
+          {
+            "layer": 9,
+            "mean": 0.12005740045031738,
+            "simultaneous_ci95_high": 0.1339794593428433,
+            "simultaneous_ci95_low": 0.10613534155779146
+          },
+          {
+            "layer": 10,
+            "mean": 0.23379706931288993,
+            "simultaneous_ci95_high": 0.25970633340275384,
+            "simultaneous_ci95_low": 0.20788780522302602
+          },
+          {
+            "layer": 11,
+            "mean": 0.19662685889577003,
+            "simultaneous_ci95_high": 0.2095913202319684,
+            "simultaneous_ci95_low": 0.18366239755957167
+          },
+          {
+            "layer": 12,
+            "mean": 0.43080783633127395,
+            "simultaneous_ci95_high": 0.47633807305805564,
+            "simultaneous_ci95_low": 0.38527759960449226
+          },
+          {
+            "layer": 13,
+            "mean": 0.5433040638540525,
+            "simultaneous_ci95_high": 0.589845141460494,
+            "simultaneous_ci95_low": 0.4967629862476109
+          },
+          {
+            "layer": 14,
+            "mean": 0.2979127024326965,
+            "simultaneous_ci95_high": 0.31964529510819806,
+            "simultaneous_ci95_low": 0.276180109757195
+          },
+          {
+            "layer": 15,
+            "mean": 0.8271611944130606,
+            "simultaneous_ci95_high": 0.899531951707114,
+            "simultaneous_ci95_low": 0.7547904371190072
+          },
+          {
+            "layer": 16,
+            "mean": 0.3237854143684099,
+            "simultaneous_ci95_high": 0.3544719996975092,
+            "simultaneous_ci95_low": 0.2930988290393106
+          },
+          {
+            "layer": 17,
+            "mean": 0.34673605334193425,
+            "simultaneous_ci95_high": 0.382104654738204,
+            "simultaneous_ci95_low": 0.3113674519456645
+          },
+          {
+            "layer": 18,
+            "mean": 0.44466481933150387,
+            "simultaneous_ci95_high": 0.4863287069280382,
+            "simultaneous_ci95_low": 0.40300093173496954
+          },
+          {
+            "layer": 19,
+            "mean": 0.2555832539672574,
+            "simultaneous_ci95_high": 0.2790965035744593,
+            "simultaneous_ci95_low": 0.23207000436005548
+          },
+          {
+            "layer": 20,
+            "mean": 0.242507836709529,
+            "simultaneous_ci95_high": 0.27509282685919423,
+            "simultaneous_ci95_low": 0.20992284655986376
+          },
+          {
+            "layer": 21,
+            "mean": 0.20344885812922595,
+            "simultaneous_ci95_high": 0.23129439702430604,
+            "simultaneous_ci95_low": 0.17560331923414585
+          },
+          {
+            "layer": 22,
+            "mean": 0.19924386284192339,
+            "simultaneous_ci95_high": 0.22232229408713108,
+            "simultaneous_ci95_low": 0.1761654315967157
+          },
+          {
+            "layer": 23,
+            "mean": 0.10930362765144332,
+            "simultaneous_ci95_high": 0.12371724749037658,
+            "simultaneous_ci95_low": 0.09489000781251006
+          }
+        ],
+        "delta_v_relative_to_gold_output": [
+          {
+            "layer": 0,
+            "mean": 0.0,
+            "simultaneous_ci95_high": 0.0,
+            "simultaneous_ci95_low": 0.0
+          },
+          {
+            "layer": 1,
+            "mean": 0.04122296224471226,
+            "simultaneous_ci95_high": 0.04359934034821515,
+            "simultaneous_ci95_low": 0.03884658414120937
+          },
+          {
+            "layer": 2,
+            "mean": 0.06792276926986084,
+            "simultaneous_ci95_high": 0.07399874575794951,
+            "simultaneous_ci95_low": 0.061846792781772165
+          },
+          {
+            "layer": 3,
+            "mean": 0.10003481264759194,
+            "simultaneous_ci95_high": 0.10867803831659219,
+            "simultaneous_ci95_low": 0.09139158697859169
+          },
+          {
+            "layer": 4,
+            "mean": 0.07473142890133745,
+            "simultaneous_ci95_high": 0.08382985300223499,
+            "simultaneous_ci95_low": 0.06563300480043992
+          },
+          {
+            "layer": 5,
+            "mean": 0.22770192272387818,
+            "simultaneous_ci95_high": 0.25867954977214774,
+            "simultaneous_ci95_low": 0.19672429567560862
+          },
+          {
+            "layer": 6,
+            "mean": 0.22740455195633366,
+            "simultaneous_ci95_high": 0.2616334874675089,
+            "simultaneous_ci95_low": 0.1931756164451584
+          },
+          {
+            "layer": 7,
+            "mean": 0.19069307982333447,
+            "simultaneous_ci95_high": 0.20911848059080398,
+            "simultaneous_ci95_low": 0.17226767905586496
+          },
+          {
+            "layer": 8,
+            "mean": 0.17124105829819863,
+            "simultaneous_ci95_high": 0.18767530124552945,
+            "simultaneous_ci95_low": 0.15480681535086782
+          },
+          {
+            "layer": 9,
+            "mean": 0.4319742924996144,
+            "simultaneous_ci95_high": 0.4616948424190181,
+            "simultaneous_ci95_low": 0.4022537425802107
+          },
+          {
+            "layer": 10,
+            "mean": 0.29579570519587667,
+            "simultaneous_ci95_high": 0.32293055102247675,
+            "simultaneous_ci95_low": 0.2686608593692766
+          },
+          {
+            "layer": 11,
+            "mean": 0.6999442811576129,
+            "simultaneous_ci95_high": 0.7291225031705666,
+            "simultaneous_ci95_low": 0.6707660591446591
+          },
+          {
+            "layer": 12,
+            "mean": 0.38039510988679937,
+            "simultaneous_ci95_high": 0.4067869380625696,
+            "simultaneous_ci95_low": 0.3540032817110291
+          },
+          {
+            "layer": 13,
+            "mean": 0.6304579085199872,
+            "simultaneous_ci95_high": 0.6547788470537669,
+            "simultaneous_ci95_low": 0.6061369699862075
+          },
+          {
+            "layer": 14,
+            "mean": 0.7001956139418392,
+            "simultaneous_ci95_high": 0.7270622877304055,
+            "simultaneous_ci95_low": 0.6733289401532728
+          },
+          {
+            "layer": 15,
+            "mean": 0.41488464269231434,
+            "simultaneous_ci95_high": 0.445935685147002,
+            "simultaneous_ci95_low": 0.3838336002376267
+          },
+          {
+            "layer": 16,
+            "mean": 0.49621026708454347,
+            "simultaneous_ci95_high": 0.5286981891513923,
+            "simultaneous_ci95_low": 0.46372234501769455
+          },
+          {
+            "layer": 17,
+            "mean": 0.557171800352874,
+            "simultaneous_ci95_high": 0.591182701585452,
+            "simultaneous_ci95_low": 0.5231608991202958
+          },
+          {
+            "layer": 18,
+            "mean": 0.41458904796850715,
+            "simultaneous_ci95_high": 0.4550880584047543,
+            "simultaneous_ci95_low": 0.37409003753226
+          },
+          {
+            "layer": 19,
+            "mean": 0.29892400476929787,
+            "simultaneous_ci95_high": 0.3354176224582842,
+            "simultaneous_ci95_low": 0.2624303870803115
+          },
+          {
+            "layer": 20,
+            "mean": 0.19526427233828514,
+            "simultaneous_ci95_high": 0.22342213457005367,
+            "simultaneous_ci95_low": 0.1671064101065166
+          },
+          {
+            "layer": 21,
+            "mean": 0.1479334086256014,
+            "simultaneous_ci95_high": 0.17732680695709171,
+            "simultaneous_ci95_low": 0.11854001029411107
+          },
+          {
+            "layer": 22,
+            "mean": 0.1870028034038037,
+            "simultaneous_ci95_high": 0.2205508011925269,
+            "simultaneous_ci95_low": 0.15345480561508051
+          },
+          {
+            "layer": 23,
+            "mean": 0.11832293170438517,
+            "simultaneous_ci95_high": 0.14009611912746275,
+            "simultaneous_ci95_low": 0.09654974428130758
+          }
+        ],
+        "mean_full_js_over_ln2": [
+          {
+            "layer": 0,
+            "mean": 1.4142904917060594e-05,
+            "simultaneous_ci95_high": 1.5606536496547545e-05,
+            "simultaneous_ci95_low": 1.2679273337573641e-05
+          },
+          {
+            "layer": 1,
+            "mean": 0.020191722119481104,
+            "simultaneous_ci95_high": 0.023080030584828444,
+            "simultaneous_ci95_low": 0.017303413654133765
+          },
+          {
+            "layer": 2,
+            "mean": 0.0435676843820996,
+            "simultaneous_ci95_high": 0.05150767092770287,
+            "simultaneous_ci95_low": 0.03562769783649632
+          },
+          {
+            "layer": 3,
+            "mean": 0.04604196390142627,
+            "simultaneous_ci95_high": 0.05396604736642826,
+            "simultaneous_ci95_low": 0.038117880436424285
+          },
+          {
+            "layer": 4,
+            "mean": 0.049052251436783836,
+            "simultaneous_ci95_high": 0.05728594523739993,
+            "simultaneous_ci95_low": 0.04081855763616774
+          },
+          {
+            "layer": 5,
+            "mean": 0.049787781786263925,
+            "simultaneous_ci95_high": 0.05822874786354859,
+            "simultaneous_ci95_low": 0.04134681570897926
+          },
+          {
+            "layer": 6,
+            "mean": 0.04886878332851078,
+            "simultaneous_ci95_high": 0.05694829706336992,
+            "simultaneous_ci95_low": 0.04078926959365164
+          },
+          {
+            "layer": 7,
+            "mean": 0.0443939573213594,
+            "simultaneous_ci95_high": 0.05180967092152286,
+            "simultaneous_ci95_low": 0.036978243721195944
+          },
+          {
+            "layer": 8,
+            "mean": 0.012450107785855875,
+            "simultaneous_ci95_high": 0.01457877801035867,
+            "simultaneous_ci95_low": 0.010321437561353081
+          },
+          {
+            "layer": 9,
+            "mean": 0.009203717224630408,
+            "simultaneous_ci95_high": 0.010848949609337206,
+            "simultaneous_ci95_low": 0.00755848483992361
+          },
+          {
+            "layer": 10,
+            "mean": 0.02412684189894936,
+            "simultaneous_ci95_high": 0.02739681347255904,
+            "simultaneous_ci95_low": 0.02085687032533968
+          },
+          {
+            "layer": 11,
+            "mean": 0.030564015931011806,
+            "simultaneous_ci95_high": 0.034267354052568956,
+            "simultaneous_ci95_low": 0.026860677809454652
+          },
+          {
+            "layer": 12,
+            "mean": 0.06317445925500208,
+            "simultaneous_ci95_high": 0.07037500279150133,
+            "simultaneous_ci95_low": 0.055973915718502826
+          },
+          {
+            "layer": 13,
+            "mean": 0.07138063270176098,
+            "simultaneous_ci95_high": 0.07911034151320287,
+            "simultaneous_ci95_low": 0.0636509238903191
+          },
+          {
+            "layer": 14,
+            "mean": 0.05742506144961536,
+            "simultaneous_ci95_high": 0.06281790601843998,
+            "simultaneous_ci95_low": 0.05203221688079074
+          },
+          {
+            "layer": 15,
+            "mean": 0.10734141007410981,
+            "simultaneous_ci95_high": 0.11958650951063966,
+            "simultaneous_ci95_low": 0.09509631063757996
+          },
+          {
+            "layer": 16,
+            "mean": 0.06179459926935357,
+            "simultaneous_ci95_high": 0.06979445333809067,
+            "simultaneous_ci95_low": 0.05379474520061647
+          },
+          {
+            "layer": 17,
+            "mean": 0.05897080075200664,
+            "simultaneous_ci95_high": 0.0648801662442967,
+            "simultaneous_ci95_low": 0.05306143525971658
+          },
+          {
+            "layer": 18,
+            "mean": 0.0751737912651558,
+            "simultaneous_ci95_high": 0.08405880633288426,
+            "simultaneous_ci95_low": 0.06628877619742735
+          },
+          {
+            "layer": 19,
+            "mean": 0.05705498402567706,
+            "simultaneous_ci95_high": 0.0643670004271359,
+            "simultaneous_ci95_low": 0.049742967624218225
+          },
+          {
+            "layer": 20,
+            "mean": 0.05516786816713443,
+            "simultaneous_ci95_high": 0.06331561869453903,
+            "simultaneous_ci95_low": 0.04702011763972984
+          },
+          {
+            "layer": 21,
+            "mean": 0.06225114165808716,
+            "simultaneous_ci95_high": 0.07135474955618623,
+            "simultaneous_ci95_low": 0.05314753375998808
+          },
+          {
+            "layer": 22,
+            "mean": 0.0788431931607677,
+            "simultaneous_ci95_high": 0.08932401898501247,
+            "simultaneous_ci95_low": 0.06836236733652293
+          },
+          {
+            "layer": 23,
+            "mean": 0.08445976531355098,
+            "simultaneous_ci95_high": 0.09477470647934519,
+            "simultaneous_ci95_low": 0.07414482414775678
+          }
+        ]
+      }
+    },
+    "state_error_layer_profiles": {
+      "key_relative_l2": [
+        {
+          "layer": 0,
+          "mean": 0.003546637436375022,
+          "simultaneous_ci95_high": 0.003549386185079408,
+          "simultaneous_ci95_low": 0.0035438886876706364
+        },
+        {
+          "layer": 1,
+          "mean": 0.060771114006638524,
+          "simultaneous_ci95_high": 0.06263821363621663,
+          "simultaneous_ci95_low": 0.05890401437706042
+        },
+        {
+          "layer": 2,
+          "mean": 0.0836176812234852,
+          "simultaneous_ci95_high": 0.08693823115095363,
+          "simultaneous_ci95_low": 0.08029713129601677
+        },
+        {
+          "layer": 3,
+          "mean": 0.08900568787422446,
+          "simultaneous_ci95_high": 0.09259575636158984,
+          "simultaneous_ci95_low": 0.08541561938685907
+        },
+        {
+          "layer": 4,
+          "mean": 0.1012135854197873,
+          "simultaneous_ci95_high": 0.10484251944397824,
+          "simultaneous_ci95_low": 0.09758465139559636
+        },
+        {
+          "layer": 5,
+          "mean": 0.0950688579844104,
+          "simultaneous_ci95_high": 0.09844636132303702,
+          "simultaneous_ci95_low": 0.09169135464578376
+        },
+        {
+          "layer": 6,
+          "mean": 0.12063526088992754,
+          "simultaneous_ci95_high": 0.12379274081335756,
+          "simultaneous_ci95_low": 0.11747778096649752
+        },
+        {
+          "layer": 7,
+          "mean": 0.11815968735350503,
+          "simultaneous_ci95_high": 0.12149624543506692,
+          "simultaneous_ci95_low": 0.11482312927194314
+        },
+        {
+          "layer": 8,
+          "mean": 0.15111675817105505,
+          "simultaneous_ci95_high": 0.15459039500427807,
+          "simultaneous_ci95_low": 0.14764312133783203
+        },
+        {
+          "layer": 9,
+          "mean": 0.14894315517610973,
+          "simultaneous_ci95_high": 0.1524641276262045,
+          "simultaneous_ci95_low": 0.14542218272601495
+        },
+        {
+          "layer": 10,
+          "mean": 0.19987797008620367,
+          "simultaneous_ci95_high": 0.20467524568620485,
+          "simultaneous_ci95_low": 0.1950806944862025
+        },
+        {
+          "layer": 11,
+          "mean": 0.233807739118735,
+          "simultaneous_ci95_high": 0.23951611457825756,
+          "simultaneous_ci95_low": 0.22809936365921246
+        },
+        {
+          "layer": 12,
+          "mean": 0.32596990002526177,
+          "simultaneous_ci95_high": 0.33158256939055913,
+          "simultaneous_ci95_low": 0.3203572306599644
+        },
+        {
+          "layer": 13,
+          "mean": 0.33107041252983943,
+          "simultaneous_ci95_high": 0.33569300713370376,
+          "simultaneous_ci95_low": 0.3264478179259751
+        },
+        {
+          "layer": 14,
+          "mean": 0.3285813841554854,
+          "simultaneous_ci95_high": 0.33243760565467384,
+          "simultaneous_ci95_low": 0.3247251626562969
+        },
+        {
+          "layer": 15,
+          "mean": 0.39569778078132206,
+          "simultaneous_ci95_high": 0.400136603903519,
+          "simultaneous_ci95_low": 0.3912589576591251
+        },
+        {
+          "layer": 16,
+          "mean": 0.3362659447722965,
+          "simultaneous_ci95_high": 0.33961147667125163,
+          "simultaneous_ci95_low": 0.33292041287334134
+        },
+        {
+          "layer": 17,
+          "mean": 0.33696064717239804,
+          "simultaneous_ci95_high": 0.3402747059749383,
+          "simultaneous_ci95_low": 0.3336465883698578
+        },
+        {
+          "layer": 18,
+          "mean": 0.35111136767599316,
+          "simultaneous_ci95_high": 0.3548149554865072,
+          "simultaneous_ci95_low": 0.3474077798654791
+        },
+        {
+          "layer": 19,
+          "mean": 0.33025838368468813,
+          "simultaneous_ci95_high": 0.33385623206365683,
+          "simultaneous_ci95_low": 0.3266605353057194
+        },
+        {
+          "layer": 20,
+          "mean": 0.33561239937941234,
+          "simultaneous_ci95_high": 0.33930491738482094,
+          "simultaneous_ci95_low": 0.33191988137400374
+        },
+        {
+          "layer": 21,
+          "mean": 0.34954123232099743,
+          "simultaneous_ci95_high": 0.3535036314306141,
+          "simultaneous_ci95_low": 0.3455788332113808
+        },
+        {
+          "layer": 22,
+          "mean": 0.3707046780321333,
+          "simultaneous_ci95_high": 0.375054253074652,
+          "simultaneous_ci95_low": 0.3663551029896146
+        },
+        {
+          "layer": 23,
+          "mean": 0.3036081532637278,
+          "simultaneous_ci95_high": 0.30731661065583704,
+          "simultaneous_ci95_low": 0.2998996958716186
+        }
+      ],
+      "value_relative_l2": [
+        {
+          "layer": 0,
+          "mean": 0.0,
+          "simultaneous_ci95_high": 0.0,
+          "simultaneous_ci95_low": 0.0
+        },
+        {
+          "layer": 1,
+          "mean": 0.08786865671475728,
+          "simultaneous_ci95_high": 0.09079358389893817,
+          "simultaneous_ci95_low": 0.0849437295305764
+        },
+        {
+          "layer": 2,
+          "mean": 0.15270002997583812,
+          "simultaneous_ci95_high": 0.15693530768934336,
+          "simultaneous_ci95_low": 0.14846475226233288
+        },
+        {
+          "layer": 3,
+          "mean": 0.17157948248916202,
+          "simultaneous_ci95_high": 0.17714368863676722,
+          "simultaneous_ci95_low": 0.16601527634155683
+        },
+        {
+          "layer": 4,
+          "mean": 0.18694957511292565,
+          "simultaneous_ci95_high": 0.19242492475325015,
+          "simultaneous_ci95_low": 0.18147422547260114
+        },
+        {
+          "layer": 5,
+          "mean": 0.24828739629851448,
+          "simultaneous_ci95_high": 0.2537537031893493,
+          "simultaneous_ci95_low": 0.24282108940767963
+        },
+        {
+          "layer": 6,
+          "mean": 0.31386414037810434,
+          "simultaneous_ci95_high": 0.32103977178393267,
+          "simultaneous_ci95_low": 0.306688508972276
+        },
+        {
+          "layer": 7,
+          "mean": 0.28130326983001497,
+          "simultaneous_ci95_high": 0.28791026793682806,
+          "simultaneous_ci95_low": 0.2746962717232019
+        },
+        {
+          "layer": 8,
+          "mean": 0.3306999236345291,
+          "simultaneous_ci95_high": 0.3382921059617192,
+          "simultaneous_ci95_low": 0.323107741307339
+        },
+        {
+          "layer": 9,
+          "mean": 0.38003236055374146,
+          "simultaneous_ci95_high": 0.3896851407239868,
+          "simultaneous_ci95_low": 0.3703795803834961
+        },
+        {
+          "layer": 10,
+          "mean": 0.46427375740475124,
+          "simultaneous_ci95_high": 0.47614530140835326,
+          "simultaneous_ci95_low": 0.4524022134011492
+        },
+        {
+          "layer": 11,
+          "mean": 0.5981306764814589,
+          "simultaneous_ci95_high": 0.6095920723945812,
+          "simultaneous_ci95_low": 0.5866692805683366
+        },
+        {
+          "layer": 12,
+          "mean": 0.5990110953648885,
+          "simultaneous_ci95_high": 0.6090655479834325,
+          "simultaneous_ci95_low": 0.5889566427463445
+        },
+        {
+          "layer": 13,
+          "mean": 0.7559504191080729,
+          "simultaneous_ci95_high": 0.7654132138520569,
+          "simultaneous_ci95_low": 0.746487624364089
+        },
+        {
+          "layer": 14,
+          "mean": 0.8298881815539466,
+          "simultaneous_ci95_high": 0.8363064354135107,
+          "simultaneous_ci95_low": 0.8234699276943825
+        },
+        {
+          "layer": 15,
+          "mean": 0.7462506824069552,
+          "simultaneous_ci95_high": 0.7518484428370256,
+          "simultaneous_ci95_low": 0.7406529219768849
+        },
+        {
+          "layer": 16,
+          "mean": 0.7348622249232398,
+          "simultaneous_ci95_high": 0.7413307941209838,
+          "simultaneous_ci95_low": 0.7283936557254959
+        },
+        {
+          "layer": 17,
+          "mean": 0.7063004195690155,
+          "simultaneous_ci95_high": 0.7134324207841825,
+          "simultaneous_ci95_low": 0.6991684183538485
+        },
+        {
+          "layer": 18,
+          "mean": 0.7181210014555189,
+          "simultaneous_ci95_high": 0.7254889999068289,
+          "simultaneous_ci95_low": 0.710753003004209
+        },
+        {
+          "layer": 19,
+          "mean": 0.6913578987121582,
+          "simultaneous_ci95_high": 0.6989869669629489,
+          "simultaneous_ci95_low": 0.6837288304613676
+        },
+        {
+          "layer": 20,
+          "mean": 0.6874358197053273,
+          "simultaneous_ci95_high": 0.6947431286794682,
+          "simultaneous_ci95_low": 0.6801285107311864
+        },
+        {
+          "layer": 21,
+          "mean": 0.7489108953211042,
+          "simultaneous_ci95_high": 0.7571282766198382,
+          "simultaneous_ci95_low": 0.7406935140223703
+        },
+        {
+          "layer": 22,
+          "mean": 0.859318431880739,
+          "simultaneous_ci95_high": 0.8681911047163423,
+          "simultaneous_ci95_low": 0.8504457590451356
+        },
+        {
+          "layer": 23,
+          "mean": 0.8875649015108744,
+          "simultaneous_ci95_high": 0.8974917377604297,
+          "simultaneous_ci95_low": 0.8776380652613192
+        }
+      ]
+    },
+    "state_error_summaries": {
+      "mean_key_relative_l2": {
+        "bootstrap_standard_error": 0.0009193136620794559,
+        "ci95_high": 0.23099897949764214,
+        "ci95_low": 0.2273854543519755,
+        "mean": 0.22921443410558387
+      },
+      "mean_value_relative_l2": {
+        "bootstrap_standard_error": 0.0018412609046479633,
+        "ci95_high": 0.5111699651672368,
+        "ci95_low": 0.5038499040898212,
+        "mean": 0.507527551682735
+      }
+    }
+  },
+  "status": "complete"
+}

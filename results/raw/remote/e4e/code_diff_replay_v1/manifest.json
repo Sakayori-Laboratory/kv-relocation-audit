@@ -1,0 +1,360 @@
+{
+  "attention_implementation": "eager",
+  "checkpoint": {
+    "config_sha256": "33397f6af8090f7290f27ce6fb1cd23a95fd0915a5c648dfd10b6002aaf7fc48",
+    "dtype_parameter_counts": {
+      "BF16": 1711376384
+    },
+    "exact_file_count": 10,
+    "model_manifest_sha256": "490003f2f98ef7a0eac0847dd9cdf3e0108cc49089dc263522453f8e1250e5a2",
+    "parameter_count": 1711376384,
+    "safetensors_header_bytes": 25176,
+    "safetensors_sha256": "1193528982f4ac0c0b707ce36fd7dc03a0ef6f3e1a432deb886dce2e90c300c0",
+    "tensor_count": 218
+  },
+  "contains_decoded_text": false,
+  "contains_source_code_text": false,
+  "contains_token_id_arrays": false,
+  "determinism": {
+    "cublas_workspace_config": ":4096:8",
+    "deterministic_algorithms": true,
+    "float32_matmul_precision": "highest",
+    "tf32": false
+  },
+  "dtype": "torch.bfloat16",
+  "geometry": {
+    "b": 64,
+    "l": 512,
+    "n": 2048
+  },
+  "method_semantics": {
+    "pf": "clone target-prefix cache and parallel-forward all 512 copied tokens",
+    "tx_b1": "position-map source KV for 511 tokens and forward copied boundary token"
+  },
+  "methods": [
+    "pf",
+    "tx_b1"
+  ],
+  "model_id": "HuggingFaceTB/SmolLM2-1.7B",
+  "model_revision": "effd688a12921b4cc83e3312b6feb579f70f9c71",
+  "num_shards": 2,
+  "order_generation": "one Python random.Random stream over sample-manifest order",
+  "order_seed": 20260722,
+  "plan": [
+    {
+      "case_id": "flask-00-1c9064a152ea",
+      "global_index": 0,
+      "method_order": [
+        "pf",
+        "tx_b1"
+      ],
+      "repository": "flask"
+    },
+    {
+      "case_id": "flask-01-283b06b5b517",
+      "global_index": 1,
+      "method_order": [
+        "tx_b1",
+        "pf"
+      ],
+      "repository": "flask"
+    },
+    {
+      "case_id": "flask-02-289c2e16ee67",
+      "global_index": 2,
+      "method_order": [
+        "pf",
+        "tx_b1"
+      ],
+      "repository": "flask"
+    },
+    {
+      "case_id": "flask-03-2a73985ef2d7",
+      "global_index": 3,
+      "method_order": [
+        "tx_b1",
+        "pf"
+      ],
+      "repository": "flask"
+    },
+    {
+      "case_id": "flask-04-2a862997946b",
+      "global_index": 4,
+      "method_order": [
+        "tx_b1",
+        "pf"
+      ],
+      "repository": "flask"
+    },
+    {
+      "case_id": "flask-05-30282e6771fb",
+      "global_index": 5,
+      "method_order": [
+        "tx_b1",
+        "pf"
+      ],
+      "repository": "flask"
+    },
+    {
+      "case_id": "flask-06-49194df6b8b0",
+      "global_index": 6,
+      "method_order": [
+        "tx_b1",
+        "pf"
+      ],
+      "repository": "flask"
+    },
+    {
+      "case_id": "flask-07-783b482854a5",
+      "global_index": 7,
+      "method_order": [
+        "pf",
+        "tx_b1"
+      ],
+      "repository": "flask"
+    },
+    {
+      "case_id": "flask-08-83e261b3758b",
+      "global_index": 8,
+      "method_order": [
+        "tx_b1",
+        "pf"
+      ],
+      "repository": "flask"
+    },
+    {
+      "case_id": "flask-09-903c16c650f6",
+      "global_index": 9,
+      "method_order": [
+        "pf",
+        "tx_b1"
+      ],
+      "repository": "flask"
+    },
+    {
+      "case_id": "requests-00-094d1173d6ce",
+      "global_index": 10,
+      "method_order": [
+        "pf",
+        "tx_b1"
+      ],
+      "repository": "requests"
+    },
+    {
+      "case_id": "requests-01-0e585556f488",
+      "global_index": 11,
+      "method_order": [
+        "tx_b1",
+        "pf"
+      ],
+      "repository": "requests"
+    },
+    {
+      "case_id": "requests-02-185eb1a973e4",
+      "global_index": 12,
+      "method_order": [
+        "pf",
+        "tx_b1"
+      ],
+      "repository": "requests"
+    },
+    {
+      "case_id": "requests-03-18b8e5338722",
+      "global_index": 13,
+      "method_order": [
+        "pf",
+        "tx_b1"
+      ],
+      "repository": "requests"
+    },
+    {
+      "case_id": "requests-04-252e56c6d8e9",
+      "global_index": 14,
+      "method_order": [
+        "pf",
+        "tx_b1"
+      ],
+      "repository": "requests"
+    },
+    {
+      "case_id": "requests-05-35d4a6a870ed",
+      "global_index": 15,
+      "method_order": [
+        "tx_b1",
+        "pf"
+      ],
+      "repository": "requests"
+    },
+    {
+      "case_id": "requests-06-38843418f203",
+      "global_index": 16,
+      "method_order": [
+        "tx_b1",
+        "pf"
+      ],
+      "repository": "requests"
+    },
+    {
+      "case_id": "requests-07-3b552d6af901",
+      "global_index": 17,
+      "method_order": [
+        "pf",
+        "tx_b1"
+      ],
+      "repository": "requests"
+    },
+    {
+      "case_id": "requests-08-706fbcbdb09f",
+      "global_index": 18,
+      "method_order": [
+        "tx_b1",
+        "pf"
+      ],
+      "repository": "requests"
+    },
+    {
+      "case_id": "requests-09-95f7f4f1f8b7",
+      "global_index": 19,
+      "method_order": [
+        "pf",
+        "tx_b1"
+      ],
+      "repository": "requests"
+    },
+    {
+      "case_id": "httpx-00-02c3d728ba1b",
+      "global_index": 20,
+      "method_order": [
+        "pf",
+        "tx_b1"
+      ],
+      "repository": "httpx"
+    },
+    {
+      "case_id": "httpx-01-02f5c41d77f9",
+      "global_index": 21,
+      "method_order": [
+        "pf",
+        "tx_b1"
+      ],
+      "repository": "httpx"
+    },
+    {
+      "case_id": "httpx-02-05dcf182f3da",
+      "global_index": 22,
+      "method_order": [
+        "pf",
+        "tx_b1"
+      ],
+      "repository": "httpx"
+    },
+    {
+      "case_id": "httpx-03-07930d970f0b",
+      "global_index": 23,
+      "method_order": [
+        "pf",
+        "tx_b1"
+      ],
+      "repository": "httpx"
+    },
+    {
+      "case_id": "httpx-04-13c6fd3ff37b",
+      "global_index": 24,
+      "method_order": [
+        "pf",
+        "tx_b1"
+      ],
+      "repository": "httpx"
+    },
+    {
+      "case_id": "httpx-05-188165ef6527",
+      "global_index": 25,
+      "method_order": [
+        "pf",
+        "tx_b1"
+      ],
+      "repository": "httpx"
+    },
+    {
+      "case_id": "httpx-06-22b2e1fbb3b5",
+      "global_index": 26,
+      "method_order": [
+        "tx_b1",
+        "pf"
+      ],
+      "repository": "httpx"
+    },
+    {
+      "case_id": "httpx-07-24c71de7fb96",
+      "global_index": 27,
+      "method_order": [
+        "tx_b1",
+        "pf"
+      ],
+      "repository": "httpx"
+    },
+    {
+      "case_id": "httpx-08-26d57090bba9",
+      "global_index": 28,
+      "method_order": [
+        "pf",
+        "tx_b1"
+      ],
+      "repository": "httpx"
+    },
+    {
+      "case_id": "httpx-09-29727f0b7b38",
+      "global_index": 29,
+      "method_order": [
+        "tx_b1",
+        "pf"
+      ],
+      "repository": "httpx"
+    }
+  ],
+  "prepared_at": "2026-07-20T08:46:23.565543Z",
+  "provenance_sha256": {
+    "analyzer": "61e3d5985040825b1c16d44495cfe7fdce7c0c39f582373bf895a6516471829e",
+    "analyzer_tests": "aad7cbca4dfb8023f7eaf2cceb4f29f2107a1a580832e3a8642ec44d5fae0060",
+    "builder": "26b1d2aef24fcc94d86c5f14823ba45140aab17644a21ed9f6c04dfd667cf3ca",
+    "builder_tests": "9a06e6fe095b5b31b78ee3e566b5018419ce7b5aa515b10df44da66af703d66a",
+    "cache_helper": "9c6fd921319cb54ae1bf5c2265c2714cb44de0cd77baa68cb6dbba20bdea8982",
+    "cache_helper_tests": "3d0bbed5f5675fc6ca1f45c377bcb93d57664cb2af5eb74bbb6dd74668259c76",
+    "e0_correctness_runner": "71e55c470a789954e6371474933a2c4034d95d4be3093608b5c96979095781be",
+    "e0_smollm2_correctness_evidence": "89f8d428d3908127c4e594cfe00caaf2363b16b365b671a9bf734b1824a55b2f",
+    "e1_dependency": "87d5ea83b9a5405b11eccbcc29d760064823a7535d2c8321f5c850719d85655e",
+    "e4_runner_dependency": "4f9db4747b4640227155304767f07c9514c24c66c2912a6c9f19f464206e3b2e",
+    "environment_pip_freeze": "74339becbfbfd1125a2cbd7f43d6458df646b61ee985645bde2c31dba7aec8c6",
+    "environment_python_torch": "dff3a52badf8aefe9fceac244324ba5c9c33163638e08fa084bdc090a2e1f7fb",
+    "gpu_guard_script": "75ab5006a4cbb3a1f1f7df70f549944408411263cb44122a05c27e94588fdf29",
+    "model_config": "eb3b4a2c15466a2cd5851799531689c8af4a7b1bbdce98d4cf98e939fc2c32fe",
+    "model_manifest": "490003f2f98ef7a0eac0847dd9cdf3e0108cc49089dc263522453f8e1250e5a2",
+    "protocol": "097d871b728d1c47148284f68976377452d57ae93604423da4227ca4d167f8f7",
+    "requirements_data": "4fe2aeeb12a38597525d8748b2d5409ee5a72e7c08cffed5dbc801e03cc35860",
+    "requirements_experiment": "337a009dd94faf962e2c323bee860f0486ebabba314cc91c33d59e301afa727b",
+    "requirements_torch_cu130": "c8f4341d2edc4ce599e8ac9bc2656ede2d5d1aa8823bc7243ae289563d4e2677",
+    "rope_helper": "89422a67247c0ed50dc492f62184a678c409edf9a196ee6c19a033ad28e3026c",
+    "rope_helper_tests": "8adaa7beed9c9d9738bbfac10d3cb84bed1e96f424f58f429f902954941cba5e",
+    "runner": "b8dfcaa07eacbdad38b97487a3d315a65c83e598c5072913ffcbf8ee3929b6da",
+    "runner_tests": "e5e5eb9eac4e8ba1dcfcd1666a04ac91baecb427a4703b051f5c7716b66fa713",
+    "sample_manifest": "e5f5e4d99839737ffeac09871cde886bb1ccd69d241465e252926b5b05ffa690"
+  },
+  "quality_only": true,
+  "run_fingerprint": "6d226a25cfc6d0ef6ac5140f7d8638bf5c595ddebbad2995f72df0698c034113",
+  "runtime": {
+    "cuda_build": "13.0",
+    "python": [
+      3,
+      12,
+      3
+    ],
+    "python_full_sha256": "3d0f50cbe9dfb7f34997c541091cef920355cdba20d4032c29d3a5f4b2cb8c2c",
+    "tokenizers": "0.22.2",
+    "torch": "2.12.1+cu130",
+    "transformers": "5.14.1"
+  },
+  "schema_version": "e4e-code-diff-replay-run-v1",
+  "shard_assignment": "global_index modulo num_shards",
+  "status": "prepared_before_e4e_model_execution",
+  "timing_reportable": false
+}
