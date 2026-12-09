@@ -1,0 +1,12 @@
+# The remote virtual environment inherits only the pinned project's PyTorch
+# 2.12.1+cu130 installation.  These packages override the parent environment's
+# Transformers stack so the released PIE implementation's custom Llama file
+# can be imported.
+transformers==4.39.1
+tokenizers==0.15.2
+huggingface-hub==0.22.2
+fuzzywuzzy==0.18.0
+fire==0.7.1
+cffi==2.0.0
+pycparser==3.0
+numpy==2.5.1

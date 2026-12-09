@@ -1,0 +1,50 @@
+{
+  "canonical_manifest": {
+    "included_in_public_release": false,
+    "sha256": "3ed2ddde6752c6cad20dea16b5b73c748e14ba22a8bed83490830151b112e636"
+  },
+  "case_selection": {
+    "control_cases": 12,
+    "excluded_dataset_indices": 193,
+    "excluded_dataset_indices_sha256": "08134840c4e7ab1707cf58428713ca026d513542af6344b408162bbf670ff2a9",
+    "formal_cases": 180,
+    "warmup_cases": 1
+  },
+  "evidence_chain": {
+    "control_receipt_sha256": "11917ae090a636cb37bb554161a9f1e258004b15f1f8d398cb9b656a49c5b1ed",
+    "stage2_completion_receipt_sha256": "f70cf95b9b9331e2f8e706dfed4ff25aef8d2eb24ac852e88c64f1f3a374c331",
+    "suffix30_completion_receipt_sha256": "2195b7a32c594822d01da219e79e4f41b3943d49ca60a38645b82f491820dda7"
+  },
+  "frozen_sources": {
+    "dataset_sha256": "0296d2ef679a913646e41d0563552a725ae2bdfc7e5b798d814c48f767c2efd6",
+    "model_id": "deepseek-ai/deepseek-coder-1.3b-base",
+    "model_revision": "c919139c3a9b4070729c8b2cca4847ab29ca8d94"
+  },
+  "outcome_firewall": {
+    "formal_model_forward_before_v1_1_manifest": false,
+    "v1_0_control_forward_before_v1_1_manifest": true,
+    "v1_0_formal_cases": 0,
+    "v1_0_stop_controls_sha256": "e3a8a521e0286d03d47d691d76e7e92871b1454c8f5f8826ae49d72beff34fd9",
+    "v1_0_stop_manifest_sha256": "f65e9fe2f4b6a31288782b9e2c43a70ad99071462253791e3fbca151ce9400d7"
+  },
+  "privacy": {
+    "contains_decoded_text": false,
+    "contains_host": false,
+    "contains_persistent_gpu_uuid": false,
+    "contains_token_id_arrays": false
+  },
+  "protocol_id": "a11-pie-dual-contract-v1.1",
+  "run_fingerprint": "ecc87d665aa85472186a8cd350a4a43cc2422dff14e17ce9d07a6603ed661247",
+  "schedule_amendment": {
+    "all_other_case_path_threshold_and_timing_rules_unchanged": true,
+    "formal_forward_before_freeze": false,
+    "one_chunk_pf_retained_for_timing": true,
+    "pf_quality_is_schedule_matched": true,
+    "v1_0_control_total_variation": [
+      0.0368,
+      0.0420,
+      0.0619
+    ]
+  },
+  "schema_version": "a11-public-evidence-summary-v1"
+}

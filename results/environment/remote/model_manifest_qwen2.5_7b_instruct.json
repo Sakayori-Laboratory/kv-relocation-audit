@@ -1,0 +1,261 @@
+{
+  "builder": {
+    "path": "scripts/build_qwen_checkpoint_manifests.py",
+    "python": "3.12.3 (main, Jan 22 2026, 20:57:42) [GCC 13.3.0]",
+    "sha256": "f20a455ee3f5177f8935917d0da711d4fddc9509a9f11a844474c5db5019fbcb"
+  },
+  "canonical_payload_sha256_without_this_field": "1f5c96d1b25834e9f24ad6004a4c9c2a4a171b3ca81bd5a84ef8e24d4801e5e4",
+  "checkpoint_path_binding": {
+    "required_suffix": "qwen2.5-7b-instruct/a09a35458c702b33eeacc393d103063234e8bc28"
+  },
+  "checkpoint_path_disclosed": false,
+  "config": {
+    "derived_head_dim": 128,
+    "rope_scaling_present": false,
+    "validated_fields": {
+      "architectures": [
+        "Qwen2ForCausalLM"
+      ],
+      "hidden_size": 3584,
+      "intermediate_size": 18944,
+      "max_position_embeddings": 32768,
+      "num_attention_heads": 28,
+      "num_hidden_layers": 28,
+      "num_key_value_heads": 4,
+      "rope_theta": 1000000.0,
+      "sliding_window": 131072,
+      "tie_word_embeddings": false,
+      "torch_dtype": "bfloat16",
+      "use_sliding_window": false,
+      "vocab_size": 152064
+    }
+  },
+  "files": [
+    {
+      "bytes": 1519,
+      "path": ".gitattributes",
+      "sha256": "11ad7efa24975ee4b0c3c3a38ed18737f0658a5f75a0a96787b576a78a023361"
+    },
+    {
+      "bytes": 11343,
+      "path": "LICENSE",
+      "sha256": "832dd9e00a68dd83b3c3fb9f5588dad7dcf337a0db50f7d9483f310cd292e92e"
+    },
+    {
+      "bytes": 6240,
+      "path": "README.md",
+      "sha256": "f366f33bbf6bcadbb7d87f0a21a7b65584a56b8d58b0743c77c88bee625b93a6"
+    },
+    {
+      "bytes": 663,
+      "path": "config.json",
+      "sha256": "7463bb0ea78315365e6c6b74de4e73bbcc8359dfb0c5a737584e077d42c0b03c"
+    },
+    {
+      "bytes": 243,
+      "path": "generation_config.json",
+      "sha256": "3a8f9087e486054c8a4a08dae2e5a3ba62e23da212b5b8c08bc42cb983c3459f"
+    },
+    {
+      "bytes": 1671839,
+      "path": "merges.txt",
+      "sha256": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3"
+    },
+    {
+      "bytes": 3945441440,
+      "official_lfs_metadata_source": "huggingface_hub.HfApi.model_info(files_metadata=True)",
+      "official_lfs_oid_sha256": "a1333e6293854747c481288ea83b348226af178dd565c49b6f9495ba1966aba7",
+      "path": "model-00001-of-00004.safetensors",
+      "sha256": "a1333e6293854747c481288ea83b348226af178dd565c49b6f9495ba1966aba7"
+    },
+    {
+      "bytes": 3864726352,
+      "official_lfs_metadata_source": "huggingface_hub.HfApi.model_info(files_metadata=True)",
+      "official_lfs_oid_sha256": "f5d25a2772cb825164a2a2c0fb6d51a87e282abf21e4dd75bc5cfb3cd0ea6185",
+      "path": "model-00002-of-00004.safetensors",
+      "sha256": "f5d25a2772cb825164a2a2c0fb6d51a87e282abf21e4dd75bc5cfb3cd0ea6185"
+    },
+    {
+      "bytes": 3864726424,
+      "official_lfs_metadata_source": "huggingface_hub.HfApi.model_info(files_metadata=True)",
+      "official_lfs_oid_sha256": "8efdec4c1bc12317ae1a38dc42b595ce777738a64deea3fcb8a0a91381bcdfd5",
+      "path": "model-00003-of-00004.safetensors",
+      "sha256": "8efdec4c1bc12317ae1a38dc42b595ce777738a64deea3fcb8a0a91381bcdfd5"
+    },
+    {
+      "bytes": 3556377672,
+      "official_lfs_metadata_source": "huggingface_hub.HfApi.model_info(files_metadata=True)",
+      "official_lfs_oid_sha256": "1a72d403cdf0c1ec3cb7f289f17b394a01e64394c2e9b3c0f94dbce3faf879bd",
+      "path": "model-00004-of-00004.safetensors",
+      "sha256": "1a72d403cdf0c1ec3cb7f289f17b394a01e64394c2e9b3c0f94dbce3faf879bd"
+    },
+    {
+      "bytes": 27752,
+      "path": "model.safetensors.index.json",
+      "sha256": "624bf7c47cd12468fdc16e38a47cf4f19e0415b859a223ba3c027eed2f0e1028"
+    },
+    {
+      "bytes": 7031645,
+      "path": "tokenizer.json",
+      "sha256": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539"
+    },
+    {
+      "bytes": 7305,
+      "path": "tokenizer_config.json",
+      "sha256": "5b5d4f65d0acd3b2d56a35b56d374a36cbc1c8fa5cf3b3febbbfabf22f359583"
+    },
+    {
+      "bytes": 2776833,
+      "path": "vocab.json",
+      "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+    }
+  ],
+  "model": {
+    "id": "Qwen/Qwen2.5-7B-Instruct",
+    "license": "Apache-2.0",
+    "local_slug": "qwen2.5-7b-instruct",
+    "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+    "role": "e4c_e5c_7b"
+  },
+  "model_forward_executed": false,
+  "model_instantiated": false,
+  "official_revision_evidence": {
+    "api": "huggingface_hub.HfApi.model_info",
+    "files": [
+      {
+        "bytes": 1519,
+        "path": ".gitattributes"
+      },
+      {
+        "bytes": 11343,
+        "path": "LICENSE"
+      },
+      {
+        "bytes": 6240,
+        "path": "README.md"
+      },
+      {
+        "bytes": 663,
+        "path": "config.json"
+      },
+      {
+        "bytes": 243,
+        "path": "generation_config.json"
+      },
+      {
+        "bytes": 1671839,
+        "path": "merges.txt"
+      },
+      {
+        "bytes": 3945441440,
+        "lfs_oid_sha256": "a1333e6293854747c481288ea83b348226af178dd565c49b6f9495ba1966aba7",
+        "path": "model-00001-of-00004.safetensors"
+      },
+      {
+        "bytes": 3864726352,
+        "lfs_oid_sha256": "f5d25a2772cb825164a2a2c0fb6d51a87e282abf21e4dd75bc5cfb3cd0ea6185",
+        "path": "model-00002-of-00004.safetensors"
+      },
+      {
+        "bytes": 3864726424,
+        "lfs_oid_sha256": "8efdec4c1bc12317ae1a38dc42b595ce777738a64deea3fcb8a0a91381bcdfd5",
+        "path": "model-00003-of-00004.safetensors"
+      },
+      {
+        "bytes": 3556377672,
+        "lfs_oid_sha256": "1a72d403cdf0c1ec3cb7f289f17b394a01e64394c2e9b3c0f94dbce3faf879bd",
+        "path": "model-00004-of-00004.safetensors"
+      },
+      {
+        "bytes": 27752,
+        "path": "model.safetensors.index.json"
+      },
+      {
+        "bytes": 7031645,
+        "path": "tokenizer.json"
+      },
+      {
+        "bytes": 7305,
+        "path": "tokenizer_config.json"
+      },
+      {
+        "bytes": 2776833,
+        "path": "vocab.json"
+      }
+    ],
+    "files_metadata": true,
+    "repo_id": "Qwen/Qwen2.5-7B-Instruct",
+    "requested_revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+    "resolved_revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+    "weight_lfs_objects": [
+      {
+        "bytes": 3945441440,
+        "lfs_oid_sha256": "a1333e6293854747c481288ea83b348226af178dd565c49b6f9495ba1966aba7",
+        "path": "model-00001-of-00004.safetensors"
+      },
+      {
+        "bytes": 3864726352,
+        "lfs_oid_sha256": "f5d25a2772cb825164a2a2c0fb6d51a87e282abf21e4dd75bc5cfb3cd0ea6185",
+        "path": "model-00002-of-00004.safetensors"
+      },
+      {
+        "bytes": 3864726424,
+        "lfs_oid_sha256": "8efdec4c1bc12317ae1a38dc42b595ce777738a64deea3fcb8a0a91381bcdfd5",
+        "path": "model-00003-of-00004.safetensors"
+      },
+      {
+        "bytes": 3556377672,
+        "lfs_oid_sha256": "1a72d403cdf0c1ec3cb7f289f17b394a01e64394c2e9b3c0f94dbce3faf879bd",
+        "path": "model-00004-of-00004.safetensors"
+      }
+    ]
+  },
+  "protocol": {
+    "path": "experiments/E5B_E4C_E5C_PROTOCOL.md",
+    "sha256": "62cce47ac8e1f23d97f3033771bc4de5bc930818a3ab7883964cd584e11eb7f7",
+    "version": "qwen-kv-relocation-replication-v1.0"
+  },
+  "safetensors": {
+    "all_stored_tensors_bf16": true,
+    "index_validated": true,
+    "inspection_method": "JSON header only; no tensor payload mapped or loaded",
+    "parameter_count": 7615616512,
+    "parameters_by_dtype": {
+      "BF16": 7615616512
+    },
+    "shard_count": 4,
+    "shards": [
+      {
+        "data_region_bytes": 3945432064,
+        "header_bytes": 9368,
+        "path": "model-00001-of-00004.safetensors",
+        "tensor_count": 82
+      },
+      {
+        "data_region_bytes": 3864715264,
+        "header_bytes": 11080,
+        "path": "model-00002-of-00004.safetensors",
+        "tensor_count": 97
+      },
+      {
+        "data_region_bytes": 3864715264,
+        "header_bytes": 11152,
+        "path": "model-00003-of-00004.safetensors",
+        "tensor_count": 97
+      },
+      {
+        "data_region_bytes": 3556370432,
+        "header_bytes": 7232,
+        "path": "model-00004-of-00004.safetensors",
+        "tensor_count": 63
+      }
+    ],
+    "tensor_bytes_by_dtype": {
+      "BF16": 15231233024
+    },
+    "tensor_count": 339
+  },
+  "schema_version": "qwen-replication-checkpoint-evidence-v1",
+  "status": "verified",
+  "tensor_payload_loaded": false
+}

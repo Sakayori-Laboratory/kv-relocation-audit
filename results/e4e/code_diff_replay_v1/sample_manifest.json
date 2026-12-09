@@ -1,0 +1,4384 @@
+{
+  "assertions": {
+    "A_hashes_unique": true,
+    "B_hashes_unique": true,
+    "contains_decoded_text": false,
+    "contains_token_id_arrays": false,
+    "repository_counts_10_each": {
+      "flask": 10,
+      "httpx": 10,
+      "requests": 10
+    },
+    "sample_count_30": true
+  },
+  "builder": {
+    "model_forward_executed": false,
+    "path": "scripts/prepare_e4e_code_diff.py",
+    "python": "3.12.3 (main, Jan 22 2026, 20:57:42) [GCC 13.3.0]",
+    "runtime": {
+      "cuda_build": "13.0",
+      "python": [
+        3,
+        12,
+        3
+      ],
+      "python_full_sha256": "3d0f50cbe9dfb7f34997c541091cef920355cdba20d4032c29d3a5f4b2cb8c2c",
+      "tokenizers": "0.22.2",
+      "torch": "2.12.1+cu130",
+      "transformers": "5.14.1"
+    },
+    "sha256": "26b1d2aef24fcc94d86c5f14823ba45140aab17644a21ed9f6c04dfd667cf3ca"
+  },
+  "canonical_payload_sha256_without_this_field": "13213a0cf1b4cea4a14fcdb0edfd20c7ba02ec21cabfa6e3089998d2570749e9",
+  "filter_count_log": {
+    "flask": {
+      "all_status_paths_under_root": 75,
+      "commits_traversed": 500,
+      "fully_eligible_candidates": 23,
+      "modified_files_inspected": 75,
+      "modified_status_paths_under_root": 75,
+      "production_python_paths": 75,
+      "reject_insufficient-old-post-boundary-tokens": 2,
+      "reject_insufficient-pre-edit-tokens": 15,
+      "reject_new-hunk-overlap-below-eight": 15,
+      "reject_old-file-shorter-than-window": 1,
+      "reject_pure-deletion": 19,
+      "status_M": 75
+    },
+    "httpx": {
+      "all_status_paths_under_root": 408,
+      "commits_traversed": 500,
+      "fully_eligible_candidates": 88,
+      "modified_files_inspected": 404,
+      "modified_status_paths_under_root": 404,
+      "production_python_paths": 404,
+      "reject_first-divergent-token-does-not-overlap-new-hunk": 2,
+      "reject_insufficient-old-post-boundary-tokens": 3,
+      "reject_insufficient-pre-edit-tokens": 189,
+      "reject_insufficient-source-prefix-inside-window": 2,
+      "reject_new-hunk-overlap-below-eight": 46,
+      "reject_no-token-level-divergence": 1,
+      "reject_old-file-shorter-than-window": 12,
+      "reject_pure-deletion": 61,
+      "reject_status_A": 3,
+      "reject_status_D": 1,
+      "status_A": 3,
+      "status_D": 1,
+      "status_M": 404
+    },
+    "requests": {
+      "all_status_paths_under_root": 113,
+      "commits_traversed": 500,
+      "fully_eligible_candidates": 18,
+      "modified_files_inspected": 93,
+      "modified_status_paths_under_root": 93,
+      "production_python_paths": 93,
+      "reject_insufficient-pre-edit-tokens": 52,
+      "reject_insufficient-source-prefix-inside-window": 1,
+      "reject_new-hunk-overlap-below-eight": 9,
+      "reject_old-file-shorter-than-window": 6,
+      "reject_pure-deletion": 7,
+      "reject_status_A": 20,
+      "status_A": 20,
+      "status_M": 93
+    }
+  },
+  "geometry": {
+    "b": 64,
+    "l": 512,
+    "maximum_model_input_position_id": 2622,
+    "maximum_predicted_position_id": 2623,
+    "n": 2048
+  },
+  "model": {
+    "attention_implementation": "eager",
+    "dtype": "bfloat16",
+    "id": "HuggingFaceTB/SmolLM2-1.7B",
+    "revision": "effd688a12921b4cc83e3312b6feb579f70f9c71"
+  },
+  "privacy": {
+    "contains_commit_message_or_author_identity": false,
+    "contains_decoded_prompt": false,
+    "contains_source_code_text": false,
+    "contains_token_id_arrays": false
+  },
+  "protocol": {
+    "path": "experiments/E4E_PROTOCOL.md",
+    "sha256": "097d871b728d1c47148284f68976377452d57ae93604423da4227ca4d167f8f7",
+    "version": "e4e-code-diff-replay-v1"
+  },
+  "repositories": [
+    {
+      "allowed_root": "src/flask/**/*.py",
+      "candidate_pool": {
+        "canonical_sha256": "ab6d4be7f2bc17cca0f2b03e7c6916da529b28d14f284f7b0e2d08e459c10544",
+        "fully_eligible_count": 23,
+        "ordered_candidate_digests": [
+          {
+            "candidate_record_sha256": "d8820c91a0e278fc09de17bf7939a890ab0583be2a14f5c140c1ba91e6e3bb2f",
+            "child": "fac630379d31baaa1667894c2b5613304285a4bb",
+            "hunk_ordinal": 1,
+            "parent": "5512a6688193758a24ef0b6825217030da9fed21",
+            "path": "src/flask/helpers.py",
+            "repo": "flask",
+            "selection_score": "1c9064a152ea68d65f2590a353b25d6950b710262ef4c4f4eaa25ff52dbb7f7f"
+          },
+          {
+            "candidate_record_sha256": "15e076c54d76327795955058d2dcf097c0a2206f6d69bd1dc66ac32fdb01abe5",
+            "child": "9532cba45d2339e90ebf04f178b1e4f2064e7328",
+            "hunk_ordinal": 1,
+            "parent": "0bc7356ce1ae11e633426902aba76d525f4523da",
+            "path": "src/flask/app.py",
+            "repo": "flask",
+            "selection_score": "283b06b5b51790949308daf9b8e7c13492ef98e103599b741ee77f1edd21b69b"
+          },
+          {
+            "candidate_record_sha256": "0c6735de5d7c87acda3d0284dd2fe508a1c643233e212ed4e8f3b2b040cdf7fa",
+            "child": "171aabc87dd8bff0367d0555c8be6105b00c22ce",
+            "hunk_ordinal": 1,
+            "parent": "f2f027d1fbc12f3ff24f3e471e11ac56e1a5d869",
+            "path": "src/flask/helpers.py",
+            "repo": "flask",
+            "selection_score": "289c2e16ee67b1fe11e8acaaff361de003e8aa678258765ac7a38dd4d6ab0782"
+          },
+          {
+            "candidate_record_sha256": "dcec072504e95dac85878c59157d96838974f443e8c160a43976d321a8a879fc",
+            "child": "5d60cce2429e2c7e11e9acc5ea030464bf169f84",
+            "hunk_ordinal": 1,
+            "parent": "070a0c1c759e686ac03e9cdfca64b116665df6d4",
+            "path": "src/flask/helpers.py",
+            "repo": "flask",
+            "selection_score": "2a73985ef2d7ad98d1d7cff031b381568d4fde3854bf4ee7b348526318ced29f"
+          },
+          {
+            "candidate_record_sha256": "d51dc45cf57d56af9bfefdeeeef7e92c34682cf56eed228a8b74ae9105f13565",
+            "child": "9b44bf2818d8e3cde422ad7f43fb33dfc6737289",
+            "hunk_ordinal": 1,
+            "parent": "d7482cd765351e7495bfce45f9fb55732e91ab3a",
+            "path": "src/flask/app.py",
+            "repo": "flask",
+            "selection_score": "2a862997946b2f4529f2306e9a450a781f18b91b6264d7ab55485f78be77b11f"
+          },
+          {
+            "candidate_record_sha256": "b8cb65fc939ffa1a2eeed8080f8f02fab778204ca0aa17d4e0e633f255e179f0",
+            "child": "0d8c8ba71bc6362e6ea9af08146dc97e1a0a8abc",
+            "hunk_ordinal": 1,
+            "parent": "9c3deeee963e62dfb60c9343fad4ec2ec752fdba",
+            "path": "src/flask/app.py",
+            "repo": "flask",
+            "selection_score": "30282e6771fb8f265602429d1f3c03d2a37f7b6652ddd5510d4599a6edb89bf0"
+          },
+          {
+            "candidate_record_sha256": "3a73edd998eca9d12333a1afb76d6d281fd7adadb8db887a4a491e425a947ed7",
+            "child": "7b0088693ece1bd3a9238a6fdf56ed8df7a4d43b",
+            "hunk_ordinal": 1,
+            "parent": "a411a2434b09d9cbaa4074232b2c247d591bb655",
+            "path": "src/flask/app.py",
+            "repo": "flask",
+            "selection_score": "307af22d55faeb26ec27c9c8440ccd5316467e85bbd7d794d36a1f962a52c186"
+          },
+          {
+            "candidate_record_sha256": "92df5740722c7572125a5861c46e521a857654698d0d620bfb946d95f429ffe9",
+            "child": "8ab4967703c2f5c500174f46b672d80e32f55d85",
+            "hunk_ordinal": 1,
+            "parent": "16f51ef79989e5d7677e8241a438fe37836a994d",
+            "path": "src/flask/helpers.py",
+            "repo": "flask",
+            "selection_score": "46f8abe536d2ddcf0a19e88390318f476c443550300dacf7dc99df03ac51ca09"
+          },
+          {
+            "candidate_record_sha256": "ca541de2dbf3d12b5965c220d3d3458f9b04396f2ba33425373510a3b592dba5",
+            "child": "171aabc87dd8bff0367d0555c8be6105b00c22ce",
+            "hunk_ordinal": 1,
+            "parent": "f2f027d1fbc12f3ff24f3e471e11ac56e1a5d869",
+            "path": "src/flask/cli.py",
+            "repo": "flask",
+            "selection_score": "480de56ecec73b84e33d98d1501c6a09bd7407b2036bcddc630874f39d2dabd5"
+          },
+          {
+            "candidate_record_sha256": "dfbc4b4dea58fa8a4d69e36b483a0b1f0a5e74fb376a5975a0035df63b853260",
+            "child": "a411a2434b09d9cbaa4074232b2c247d591bb655",
+            "hunk_ordinal": 1,
+            "parent": "daca74d93a0edc458e618136de7d14803f06bc28",
+            "path": "src/flask/ctx.py",
+            "repo": "flask",
+            "selection_score": "49194df6b8b0a43e2bfd3f83040ebfe0dff4093526933e3d1f9c1b359b97e3f8"
+          },
+          {
+            "candidate_record_sha256": "4b0d5ac1d6c7d643c5c7eb292ac738ca3a1aeef55e04e807c3a9c8b995be605b",
+            "child": "aa1d34dc51fc63dabc46f388822ba73b15d3ef97",
+            "hunk_ordinal": 1,
+            "parent": "24aab7a08d0b3f40d9fc9e49706854ef8be7a05f",
+            "path": "src/flask/scaffold.py",
+            "repo": "flask",
+            "selection_score": "783b482854a5562cd5fa88da3ec462f7866575f4c2f56ca0b6d88c8daaea422c"
+          },
+          {
+            "candidate_record_sha256": "a9a7e1231407fa0d1f38db0d315ab04f037ecf0a1a5780292bf229d9fe7b234a",
+            "child": "171aabc87dd8bff0367d0555c8be6105b00c22ce",
+            "hunk_ordinal": 1,
+            "parent": "f2f027d1fbc12f3ff24f3e471e11ac56e1a5d869",
+            "path": "src/flask/json/__init__.py",
+            "repo": "flask",
+            "selection_score": "79c7e4b1b08cc84f3191db09ee0735132232c884522735071693b5f88fef8f21"
+          },
+          {
+            "candidate_record_sha256": "ba088968e822bae883d7979ebe7f47478ef13ae3bc93d8656a00d7f4472f633a",
+            "child": "095651be9eec58ddb0c2eb6158318b1c703c67c5",
+            "hunk_ordinal": 1,
+            "parent": "02a08512527f997e43d1c01d03d4d473cab3b239",
+            "path": "src/flask/ctx.py",
+            "repo": "flask",
+            "selection_score": "83e261b3758bf794872913742d2c98a52a6d77f23ada58c6001eb3566075f187"
+          },
+          {
+            "candidate_record_sha256": "de26bcec0365cc3bcd6288fe1555c6e80a8318ea210078925310da958a0a4925",
+            "child": "cc66213e579d6b35d9951c21b685d0078f373c44",
+            "hunk_ordinal": 1,
+            "parent": "3dc6db9d0cfddcfb971c382b014bb56ac3761d3c",
+            "path": "src/flask/app.py",
+            "repo": "flask",
+            "selection_score": "87e9f622daa7d07002e0ba242ea7fc91ffb547372a1f297f91e06ed81c81f783"
+          },
+          {
+            "candidate_record_sha256": "ea8d20c21495b3b71a6b47a0d9dd042260f5b51d6ea045a3da72238103e77180",
+            "child": "22987b68173e9bf56cc450cb7aeb93f5480a2660",
+            "hunk_ordinal": 1,
+            "parent": "7a444c5dab97d640282ec8fc4838bef2c128273f",
+            "path": "src/flask/sessions.py",
+            "repo": "flask",
+            "selection_score": "903c16c650f622d45975ddd38bfad8b0029883185b1daa55da5bed98a7a3a2fb"
+          },
+          {
+            "candidate_record_sha256": "37acc6888b918eea1699868f0b773bf3e15e37e5ee029aa29151a05392874eb8",
+            "child": "06ea505ce2b2042af26e96d35ebf159af7c0869d",
+            "hunk_ordinal": 1,
+            "parent": "2ac89889f4cc330eabd50f295dcef02828522c69",
+            "path": "src/flask/ctx.py",
+            "repo": "flask",
+            "selection_score": "9907aa9511f9fbd2a9c347b1a169fdc249f38d88b44d494dbd0d4b0511b54d8f"
+          },
+          {
+            "candidate_record_sha256": "f221ad712157f50431d0cae3c7e452ec57883e8e27561288fd36d8e19998c9a2",
+            "child": "d718ecf6d3dfc4656d262154c59672437c1ea075",
+            "hunk_ordinal": 1,
+            "parent": "0ce27278d234c13ce00019540ff8e9891542d1f2",
+            "path": "src/flask/app.py",
+            "repo": "flask",
+            "selection_score": "a425a3798e46a1eca72beb461b813d0fb0d0c618dabdc3282a09bef95bf8db10"
+          },
+          {
+            "candidate_record_sha256": "3a8ba68cdfef168409f89b99c9510ab509c34b3a26a60babab8f4f4e70195f4e",
+            "child": "d718ecf6d3dfc4656d262154c59672437c1ea075",
+            "hunk_ordinal": 1,
+            "parent": "0ce27278d234c13ce00019540ff8e9891542d1f2",
+            "path": "src/flask/sansio/app.py",
+            "repo": "flask",
+            "selection_score": "a4fc8e549cf6cfc6f4c2568725a93519cc30d1e39117d4027e374d5b302f0ccd"
+          },
+          {
+            "candidate_record_sha256": "9f2ee25a0c516c9ac43ea57a1907abb7902fb0f54b8b18f52b37b56372493b14",
+            "child": "171aabc87dd8bff0367d0555c8be6105b00c22ce",
+            "hunk_ordinal": 1,
+            "parent": "f2f027d1fbc12f3ff24f3e471e11ac56e1a5d869",
+            "path": "src/flask/testing.py",
+            "repo": "flask",
+            "selection_score": "a8ae38b2fd56e3e71434709d6c649baa504b4c8fcc1cae10d71a9b35a0c5e470"
+          },
+          {
+            "candidate_record_sha256": "44c95c13991f9aa1bba5457a9eab4d94d92120a1f7b900b3c1a48e2a9c242013",
+            "child": "171aabc87dd8bff0367d0555c8be6105b00c22ce",
+            "hunk_ordinal": 1,
+            "parent": "f2f027d1fbc12f3ff24f3e471e11ac56e1a5d869",
+            "path": "src/flask/app.py",
+            "repo": "flask",
+            "selection_score": "ab440da8073b64d5909a79bc55340395a10025a1e2d1e8945708d28c53fafb01"
+          },
+          {
+            "candidate_record_sha256": "334a87356745a7ae7ae4fdfcbde26ea88be79b2616eceaa934a5913544652132",
+            "child": "2fab8a31ae2639b3eacdd3935d58203b09650f29",
+            "hunk_ordinal": 1,
+            "parent": "7d2ba3e1fc55e8d04308ede674263727c85c86d2",
+            "path": "src/flask/json/__init__.py",
+            "repo": "flask",
+            "selection_score": "af53e23fa6768cf5f3bb4332899f2670aab90b6622074d738f883fd77c786200"
+          },
+          {
+            "candidate_record_sha256": "54b4fe9c2b81ccc79e78f39b230a5c78358db29754d89eb6205608ec0dca191c",
+            "child": "171aabc87dd8bff0367d0555c8be6105b00c22ce",
+            "hunk_ordinal": 1,
+            "parent": "f2f027d1fbc12f3ff24f3e471e11ac56e1a5d869",
+            "path": "src/flask/blueprints.py",
+            "repo": "flask",
+            "selection_score": "c114cb1c56fff362014b015cd649711bd72b5fc980920c9d325ecdf9d91b5341"
+          },
+          {
+            "candidate_record_sha256": "5b2f5f33db805f170ae82744864dd616a44790ecaed8d239f0fa4c639b2c0d53",
+            "child": "fac630379d31baaa1667894c2b5613304285a4bb",
+            "hunk_ordinal": 1,
+            "parent": "5512a6688193758a24ef0b6825217030da9fed21",
+            "path": "src/flask/app.py",
+            "repo": "flask",
+            "selection_score": "e65f765ce731196049eaaeb3f5e525cf429d7016bd9b86b106f0a7e75b277c6e"
+          }
+        ]
+      },
+      "checkout": {
+        "grafts_absent": true,
+        "head": "36e4a824f340fdee7ed50937ba8e7f6bc7d17f81",
+        "head_equals_pin": true,
+        "info_attributes_absent": true,
+        "porcelain_status_empty_including_untracked": true,
+        "replace_refs_absent": true,
+        "shallow_boundary_absent": true
+      },
+      "git_environment": {
+        "command_line_config": {
+          "core.attributesFile": "/dev/null",
+          "diff.interHunkContext": "0"
+        },
+        "config": {
+          "core.attributesFile": "<unset>",
+          "core.autocrlf": "<unset>",
+          "diff.algorithm": "<unset>",
+          "diff.external": "<unset>",
+          "diff.indentHeuristic": "<unset>",
+          "diff.interHunkContext": "<unset>"
+        },
+        "diff_controls": [
+          "--no-renames",
+          "--no-ext-diff",
+          "--no-textconv",
+          "--diff-algorithm=myers",
+          "--indent-heuristic",
+          "-U0"
+        ],
+        "process_environment": {
+          "GIT_ATTR_NOSYSTEM": "1",
+          "GIT_CONFIG_GLOBAL": "/dev/null",
+          "GIT_CONFIG_NOSYSTEM": "1",
+          "GIT_NO_REPLACE_OBJECTS": "1",
+          "LANG": "C",
+          "LC_ALL": "C"
+        },
+        "removed_inherited_overrides": [
+          "GIT_ALTERNATE_OBJECT_DIRECTORIES",
+          "GIT_CEILING_DIRECTORIES",
+          "GIT_COMMON_DIR",
+          "GIT_CONFIG_COUNT",
+          "GIT_CONFIG_PARAMETERS",
+          "GIT_DIR",
+          "GIT_DISCOVERY_ACROSS_FILESYSTEM",
+          "GIT_INDEX_FILE",
+          "GIT_OBJECT_DIRECTORY",
+          "GIT_WORK_TREE",
+          "GIT_CONFIG_KEY_*",
+          "GIT_CONFIG_VALUE_*"
+        ],
+        "version": "git version 2.43.0"
+      },
+      "history_limit": 500,
+      "history_order_sha256": "babcc2eb1c5647bd892ce3cbe14536cf8a451f0e1c4cb1765165f883e2cacf46",
+      "license": {
+        "bytes": 1475,
+        "path": "LICENSE.txt",
+        "sha256": "489a8e1108509ed98a37bb983e11e0f7e1d31f0bd8f99a79c8448e7ff37d07ea",
+        "spdx": "BSD-3-Clause"
+      },
+      "observed_origin": "https://github.com/pallets/flask.git",
+      "official_remote": "https://github.com/pallets/flask.git",
+      "pin": "36e4a824f340fdee7ed50937ba8e7f6bc7d17f81",
+      "resolved_pin": "36e4a824f340fdee7ed50937ba8e7f6bc7d17f81",
+      "stratum": "flask",
+      "traversed_commits": 500
+    },
+    {
+      "allowed_root": "src/requests/**/*.py",
+      "candidate_pool": {
+        "canonical_sha256": "c2d28d6d2ac5ec65655b7e625e7c47086bffe4d906207a668aa30d144aca7c45",
+        "fully_eligible_count": 18,
+        "ordered_candidate_digests": [
+          {
+            "candidate_record_sha256": "61764afc2cb9c7729b3487e90f426c6fb95ad41d458b0fd73ed85b6923802c2a",
+            "child": "6f205ff422bccd5e4c4fc0b64c5f3e7df5181db6",
+            "hunk_ordinal": 1,
+            "parent": "661970d171d9c3e12e4c789c4768db647d8c4da0",
+            "path": "src/requests/models.py",
+            "repo": "requests",
+            "selection_score": "094d1173d6ceeb9749d288f91adda00a559307e99296c237a642df391b6c863c"
+          },
+          {
+            "candidate_record_sha256": "641e18546b21a70b3fc29e1a4e72b5182abe22a332e0bd392e77cc1fea3e6210",
+            "child": "b684dcb9bbf3aa557d1238e72062c4a29737dd1c",
+            "hunk_ordinal": 1,
+            "parent": "dc9dbdfb3434c6e58d48fd102f93e5342308817e",
+            "path": "src/requests/sessions.py",
+            "repo": "requests",
+            "selection_score": "0e585556f4883523e14078b98aa658ef292ce624da5749e4139a666ff093aa3d"
+          },
+          {
+            "candidate_record_sha256": "66396223e50782ce488fa4cc36aeb36cb01527acf868b370dec8bddeaacb2921",
+            "child": "5b4b64c3467fd7a3c03f91ee641aaa348b6bed3b",
+            "hunk_ordinal": 1,
+            "parent": "7bc45877a86192af77645e156eb3744f95b47dae",
+            "path": "src/requests/utils.py",
+            "repo": "requests",
+            "selection_score": "185eb1a973e43705486b09e4d04ed24666028f08b747941a1ae8aa409490ef2b"
+          },
+          {
+            "candidate_record_sha256": "4fa89461ad4472607361be66518122dcdc41b39fd439be5c16fa68de52b723de",
+            "child": "e50e5945294f79ee9ab4ec69de24d14f9b26a7ae",
+            "hunk_ordinal": 1,
+            "parent": "3be097d450ee4ca8a2f9c1a3a58eb61ed19936b0",
+            "path": "src/requests/models.py",
+            "repo": "requests",
+            "selection_score": "18b8e5338722e7d434b182eff5d84feb4753cf170869c8cf12f435b67d5534fd"
+          },
+          {
+            "candidate_record_sha256": "923607cfa907bd1ef081ccaf1534dd0b34ef492f2b75e4a8a22f0196a9c06dd9",
+            "child": "66d21cb07bd6255b1280291c4fafb71803cdb3b7",
+            "hunk_ordinal": 1,
+            "parent": "8b9bc8fc0f63be84602387913c4b689f19efd028",
+            "path": "src/requests/utils.py",
+            "repo": "requests",
+            "selection_score": "252e56c6d8e907715450b37e2cd3f1e03ceb25b0422f0b467fa32582614aa0ae"
+          },
+          {
+            "candidate_record_sha256": "2dd3e2a1f404e021278346514f689b6956f125f329358549353ad3983db6b504",
+            "child": "d58d8aa2f45c3575268d6d5250745ef69f9cf8b7",
+            "hunk_ordinal": 1,
+            "parent": "91a3eabd3dcc4d7f36dd8249e4777a90ef9b4305",
+            "path": "src/requests/sessions.py",
+            "repo": "requests",
+            "selection_score": "35d4a6a870ed32c9052f61b0e65257a20fbbbd983ab9039ed9533bbbdb1a3174"
+          },
+          {
+            "candidate_record_sha256": "e120ae0cb7e9f214d559638cce9f3fb66f71202d4bf0ea2cf74f26d351dfdc4a",
+            "child": "5f338446f9eabd956e7e132668f330d9de4fc368",
+            "hunk_ordinal": 1,
+            "parent": "47914226c2968802f2cdee3f6f0f6e06e4472f64",
+            "path": "src/requests/sessions.py",
+            "repo": "requests",
+            "selection_score": "38843418f20308a14df2bd13ff921a18f33813c05ac438efb1a0d813ff7e384c"
+          },
+          {
+            "candidate_record_sha256": "08d72b76345fad51e22169c11640b16e99675fa487dae4c94521624308ce0b83",
+            "child": "96ba401c1296ab1dda74a2365ef36d88f7d144ef",
+            "hunk_ordinal": 1,
+            "parent": "7341690e842a23cf18ded0abd9229765fa88c4e2",
+            "path": "src/requests/utils.py",
+            "repo": "requests",
+            "selection_score": "3b552d6af901f046a33b41f7a89d7a915cea21a34ecc737b7dac4966861cbb29"
+          },
+          {
+            "candidate_record_sha256": "8fa890e3a4f8126c8cb9297560c1414386db666f1e1b4e703243cd6439d66da2",
+            "child": "86b378d3f60f828daa13ca50aa82e287ff7b66b4",
+            "hunk_ordinal": 1,
+            "parent": "a4f9a5999bdb9bf2d6e7c8aa973b28cacb17134f",
+            "path": "src/requests/sessions.py",
+            "repo": "requests",
+            "selection_score": "568384a472a4e40fe0fc0e9a56011d41056ebc569a20a0e2091e26a67066a172"
+          },
+          {
+            "candidate_record_sha256": "078eb118eda4224858dd2df01e9f773fe50ee4521ae3c3580deeaf7bfc2cf1b1",
+            "child": "a044b020dea43230585126901684a0f30ec635a8",
+            "hunk_ordinal": 1,
+            "parent": "16df2a09173b17a82d607c31a6826b7c5dd0fc57",
+            "path": "src/requests/auth.py",
+            "repo": "requests",
+            "selection_score": "706fbcbdb09fc26a13697d60504611bc8baa0ce5c5ab884d5d60b6a1890de2c7"
+          },
+          {
+            "candidate_record_sha256": "a1994af6777b1ff115e88ae050578e5d1dc7e519037502bbd2fa59bd38f7deb9",
+            "child": "cd90742ed94d901759e26766197d0ce7c7bd9c8e",
+            "hunk_ordinal": 1,
+            "parent": "6e83187b8feb273ed4c6cdab5efd8d54901dfab3",
+            "path": "src/requests/sessions.py",
+            "repo": "requests",
+            "selection_score": "7cf9f19bb5262fb38f19a213333a76d14066c3e12c3bfa41a5c72939d17ad163"
+          },
+          {
+            "candidate_record_sha256": "6379df6f47d0d42ce4a202ccba7d2c273a54bfe5f2597c59c66f9d616d724027",
+            "child": "6404f345e562d962abe6700a1c357ec1e7e18232",
+            "hunk_ordinal": 1,
+            "parent": "0b401c76b6e80a4eecf3c690085b2553f6e261ca",
+            "path": "src/requests/models.py",
+            "repo": "requests",
+            "selection_score": "95f7f4f1f8b71ad44003522db8f2173e16d20e2e8adc9dfb3cb335fff4998a55"
+          },
+          {
+            "candidate_record_sha256": "742341af6ebef8259cc965e54ae8e3bfdb04bbb4f3d0542f330fe3cc918defa6",
+            "child": "d2f6bdecc835475c3cfbb83565ea879d7b2712ca",
+            "hunk_ordinal": 1,
+            "parent": "a044b020dea43230585126901684a0f30ec635a8",
+            "path": "src/requests/models.py",
+            "repo": "requests",
+            "selection_score": "a7dc48a8b84752ead6c4636872b5d6981e726c120af4f484affdf5d39caadc5b"
+          },
+          {
+            "candidate_record_sha256": "e97c6db776b07654638a0a5d5bd38135bf6059cf2a7b67483d52e32e3c17c157",
+            "child": "e511bc72777a94c45d004e010c597925092e1efe",
+            "hunk_ordinal": 1,
+            "parent": "5691f596134c2feb121e595c77a0178921fcce61",
+            "path": "src/requests/sessions.py",
+            "repo": "requests",
+            "selection_score": "ac59acae99f44f7f5f8b79439e63c2f91a6751f28cb3c809f6c2655bcb0198bb"
+          },
+          {
+            "candidate_record_sha256": "0e65f9e5e47e98923c48a0b8f497a6b3618045f86e55554a7c77ebcb28cb54a7",
+            "child": "a4f9a5999bdb9bf2d6e7c8aa973b28cacb17134f",
+            "hunk_ordinal": 1,
+            "parent": "3816cfa1abd42dca21b9e837f26c59b246016aaf",
+            "path": "src/requests/utils.py",
+            "repo": "requests",
+            "selection_score": "c2cd44ccdfd0e719135fbb511a18241470aa945408cb61d9c3d16bf6953d9b12"
+          },
+          {
+            "candidate_record_sha256": "b301f935b7525c0235ec1f0358cc515a9f702098253f6003fd6535fcf138ca6a",
+            "child": "27e0981962d355b9532256f4dcb3d42f64b04d9c",
+            "hunk_ordinal": 1,
+            "parent": "6ec76b4a36fba4a32fb72f5f9ba04e632635e477",
+            "path": "src/requests/adapters.py",
+            "repo": "requests",
+            "selection_score": "d25b1ab0716f1351971a884333999943a9fb29008330f2ae75f2b64984978cd6"
+          },
+          {
+            "candidate_record_sha256": "44495a0acc726e953dcfcf1c5091c9aba49c98ba20940e5080c21e02149e6fc3",
+            "child": "3816cfa1abd42dca21b9e837f26c59b246016aaf",
+            "hunk_ordinal": 1,
+            "parent": "b684dcb9bbf3aa557d1238e72062c4a29737dd1c",
+            "path": "src/requests/utils.py",
+            "repo": "requests",
+            "selection_score": "efccda6838aab35666230ae634ad40cb8b89af0a26fd497ebf1acee9c4321fb6"
+          },
+          {
+            "candidate_record_sha256": "a1966d3ec0ff63a62b579a447ea6d4ee3be0248aaf64f5d33d28f7a93cfeedae",
+            "child": "1190afd14fca74292946d62c4c8169880a47ff67",
+            "hunk_ordinal": 1,
+            "parent": "e50e5945294f79ee9ab4ec69de24d14f9b26a7ae",
+            "path": "src/requests/models.py",
+            "repo": "requests",
+            "selection_score": "f8f92eda1f82cd0d7b796e94fb14dcf209109133d3d21bc676318c98a05a4313"
+          }
+        ]
+      },
+      "checkout": {
+        "grafts_absent": true,
+        "head": "f361ead047be5cb873174218582f7d8b9fcd9f49",
+        "head_equals_pin": true,
+        "info_attributes_absent": true,
+        "porcelain_status_empty_including_untracked": true,
+        "replace_refs_absent": true,
+        "shallow_boundary_absent": true
+      },
+      "git_environment": {
+        "command_line_config": {
+          "core.attributesFile": "/dev/null",
+          "diff.interHunkContext": "0"
+        },
+        "config": {
+          "core.attributesFile": "<unset>",
+          "core.autocrlf": "<unset>",
+          "diff.algorithm": "<unset>",
+          "diff.external": "<unset>",
+          "diff.indentHeuristic": "<unset>",
+          "diff.interHunkContext": "<unset>"
+        },
+        "diff_controls": [
+          "--no-renames",
+          "--no-ext-diff",
+          "--no-textconv",
+          "--diff-algorithm=myers",
+          "--indent-heuristic",
+          "-U0"
+        ],
+        "process_environment": {
+          "GIT_ATTR_NOSYSTEM": "1",
+          "GIT_CONFIG_GLOBAL": "/dev/null",
+          "GIT_CONFIG_NOSYSTEM": "1",
+          "GIT_NO_REPLACE_OBJECTS": "1",
+          "LANG": "C",
+          "LC_ALL": "C"
+        },
+        "removed_inherited_overrides": [
+          "GIT_ALTERNATE_OBJECT_DIRECTORIES",
+          "GIT_CEILING_DIRECTORIES",
+          "GIT_COMMON_DIR",
+          "GIT_CONFIG_COUNT",
+          "GIT_CONFIG_PARAMETERS",
+          "GIT_DIR",
+          "GIT_DISCOVERY_ACROSS_FILESYSTEM",
+          "GIT_INDEX_FILE",
+          "GIT_OBJECT_DIRECTORY",
+          "GIT_WORK_TREE",
+          "GIT_CONFIG_KEY_*",
+          "GIT_CONFIG_VALUE_*"
+        ],
+        "version": "git version 2.43.0"
+      },
+      "history_limit": 500,
+      "history_order_sha256": "8ea8cc02aef059375d2b913f7051f087f36c3b5bd80a169ee8f08a58f366e08b",
+      "license": {
+        "bytes": 10142,
+        "path": "LICENSE",
+        "sha256": "09e8a9bcec8067104652c168685ab0931e7868f9c8284b66f5ae6edae5f1130b",
+        "spdx": "Apache-2.0"
+      },
+      "observed_origin": "https://github.com/psf/requests.git",
+      "official_remote": "https://github.com/psf/requests.git",
+      "pin": "f361ead047be5cb873174218582f7d8b9fcd9f49",
+      "resolved_pin": "f361ead047be5cb873174218582f7d8b9fcd9f49",
+      "stratum": "requests",
+      "traversed_commits": 500
+    },
+    {
+      "allowed_root": "httpx/**/*.py",
+      "candidate_pool": {
+        "canonical_sha256": "5da2dfdc510f23e0a4ec65a9cb006af017211a87ff871a82dfee486df3d4df61",
+        "fully_eligible_count": 88,
+        "ordered_candidate_digests": [
+          {
+            "candidate_record_sha256": "c574a742ed7917f1b08548f63c245b92df82d01cd53c5dfc2bf3bcc5a06f93ee",
+            "child": "a7092af2fda78d92daaad7627e4cf0cf5e94b019",
+            "hunk_ordinal": 1,
+            "parent": "be56b747350008b7b0456242691919f9086c0f32",
+            "path": "httpx/_urlparse.py",
+            "repo": "httpx",
+            "selection_score": "02c3d728ba1b826178c31e5fd874ff47c5ec0d6a0972547c5cde070ac7b8b784"
+          },
+          {
+            "candidate_record_sha256": "16007c8cc3e0bd4afbac20bb3e66c4abcf03529dd4670be6156437af8af653b2",
+            "child": "fd60b1815cf92354d097ac46aea63ebc0f34fd21",
+            "hunk_ordinal": 1,
+            "parent": "90d71e63e017fb5535a97c3c880d1373ae8918f4",
+            "path": "httpx/_decoders.py",
+            "repo": "httpx",
+            "selection_score": "02f5c41d77f9b9594b8b7d03ee658c49888691d47e25e9ac4107df366be89096"
+          },
+          {
+            "candidate_record_sha256": "e86fad26223f6b4a51df279abd063918aec837cd650037c38a72ec9efffda5b3",
+            "child": "cdde07f2aa3db1e0eab6d421e829529c272135d5",
+            "hunk_ordinal": 1,
+            "parent": "8152c4facd0f71e0f376287e41a0810a60fec9c6",
+            "path": "httpx/_client.py",
+            "repo": "httpx",
+            "selection_score": "05dcf182f3dac5ec78d4e091e26a536e8930eaec4a107d21098ae41f9717156e"
+          },
+          {
+            "candidate_record_sha256": "21db3be4d12db9792b24c21f26948f21b178fce5c4a5d3b16845abf6b4e4cb92",
+            "child": "a4161062501a32ce258e9f990737d494bfe419aa",
+            "hunk_ordinal": 1,
+            "parent": "7d3a5347a9717169c00c73b71ba7c560e9a04443",
+            "path": "httpx/_utils.py",
+            "repo": "httpx",
+            "selection_score": "07930d970f0bd3f32691f8016e97955528f780f29bddef3e99aad427d8dafb67"
+          },
+          {
+            "candidate_record_sha256": "5786088e3d44b829264d0c2e51d591b2b9311fde6c24ceeeeaccc6a0929587d7",
+            "child": "fd60b1815cf92354d097ac46aea63ebc0f34fd21",
+            "hunk_ordinal": 1,
+            "parent": "90d71e63e017fb5535a97c3c880d1373ae8918f4",
+            "path": "httpx/_models.py",
+            "repo": "httpx",
+            "selection_score": "0c51d0e959f78fe6d12a6f943f0122eb9c5cfe646b2787ac3b2a8325463e79be"
+          },
+          {
+            "candidate_record_sha256": "cd6afdbbb7ce0883121e99a91c2fd0c6816367017088c461f7a26396ae79eadd",
+            "child": "e874351f04471029b2c5dcb2d0b50baccc7b9bc0",
+            "hunk_ordinal": 1,
+            "parent": "7ecd828237cc33f80bef657e33af368e94b8546c",
+            "path": "httpx/_models.py",
+            "repo": "httpx",
+            "selection_score": "13c6fd3ff37bf963b4ddcf05f01220daa978fcadabb8ce15a5af6950c6023497"
+          },
+          {
+            "candidate_record_sha256": "02cdc35aaeae3988db8d29810909a330914c8c9aac1196583296aa562460ede4",
+            "child": "b471f01d668b9ef730e8843531b07b1c21b74c47",
+            "hunk_ordinal": 1,
+            "parent": "5b5f6d8e172910371b5901f6e21717097274c513",
+            "path": "httpx/_urlparse.py",
+            "repo": "httpx",
+            "selection_score": "188165ef65275f128feb94353ca5a9ceae86099bff7452bdd94e9d60d4c2a607"
+          },
+          {
+            "candidate_record_sha256": "618bbd99f894cf1e341d9f455fc8336589be30db87595689e8ae9bd67aa3eb13",
+            "child": "fd60b1815cf92354d097ac46aea63ebc0f34fd21",
+            "hunk_ordinal": 1,
+            "parent": "90d71e63e017fb5535a97c3c880d1373ae8918f4",
+            "path": "httpx/_transports/default.py",
+            "repo": "httpx",
+            "selection_score": "206e22861226269c67df76f7fac5584b44df58a99e677adee99246b29e16028d"
+          },
+          {
+            "candidate_record_sha256": "d0c3e39a664be99efc2b811c4ee6ff1d0b5056255153d12db66891ff9173fef7",
+            "child": "acb5e6ac500fbe172f5958f480866da719aeb858",
+            "hunk_ordinal": 1,
+            "parent": "77246617ca6b5d282f3c3191a8532e5158005077",
+            "path": "httpx/_decoders.py",
+            "repo": "httpx",
+            "selection_score": "22b2e1fbb3b548491154dd93a4081f398be63da37f945f2af4f3eeb9f42b7c2a"
+          },
+          {
+            "candidate_record_sha256": "39a19942233ffa118dec8ba93de6a169d908849f7350d7b364f409dfe98dc434",
+            "child": "f8981f3d124f9b8db9073fd5c8afa11acb55a738",
+            "hunk_ordinal": 1,
+            "parent": "b471f01d668b9ef730e8843531b07b1c21b74c47",
+            "path": "httpx/_main.py",
+            "repo": "httpx",
+            "selection_score": "24c71de7fb969ad3b0d72acf20bdfa77f01ed72331b1aa3a6fc62b1f2cce3ae5"
+          },
+          {
+            "candidate_record_sha256": "e61316c817f2a43959977a909b5f0d455e58a43bf8909e1ef43136d9bd28bd0c",
+            "child": "c5e9c82c909d14884e1616a7a25ec44cf0694e98",
+            "hunk_ordinal": 1,
+            "parent": "ead8010a5782baf57517fb1a50b2b855d41f5161",
+            "path": "httpx/_client.py",
+            "repo": "httpx",
+            "selection_score": "26d57090bba9bd6a4f20659294bf56e6c1e27c91b19b5b62fbf4e59a5b095d8d"
+          },
+          {
+            "candidate_record_sha256": "4ed1484ab5286f1f621ad077434e4f29eecb9f6ab4cac08b2eb55b81d6cc78c4",
+            "child": "920333ea98118e9cf617f246905d7b202510941c",
+            "hunk_ordinal": 1,
+            "parent": "301b8fb03a81447c5b5ab1ca991202e10826fbda",
+            "path": "httpx/_urlparse.py",
+            "repo": "httpx",
+            "selection_score": "29727f0b7b381547ab357a081700a96379bfdddb49ae730fdb358bbb2b0dd185"
+          },
+          {
+            "candidate_record_sha256": "ad17c48b05f0d1aadc0821677e2a98e59cb2afd37427ece9827ea06fe520ffad",
+            "child": "d5900cd40ec85e47800e21e77bc684b9f65325ed",
+            "hunk_ordinal": 1,
+            "parent": "3eee17e69e43f74df2c9bfaa442da2feac81363c",
+            "path": "httpx/_urls.py",
+            "repo": "httpx",
+            "selection_score": "315c51f72d0f9682f6f254b73d69104fc1b99f13eab2fb91f0de0798aca063f3"
+          },
+          {
+            "candidate_record_sha256": "90126706c98fa7f401c8c7974852fe933e1c662d4c8be6c1bd6ea4434ba9608e",
+            "child": "3b9060ee1121b48669e0b30045c9344065f4f2ae",
+            "hunk_ordinal": 1,
+            "parent": "2318fd822cdb16435ccb5cabcba16c0b7969c1e4",
+            "path": "httpx/_utils.py",
+            "repo": "httpx",
+            "selection_score": "31a62107a7297ad85b034fd7c3f6793a5ca1843f4b4a752bbbaf9f7c38215071"
+          },
+          {
+            "candidate_record_sha256": "c7185672f30bb2d56e78d1f16b9acf37da5e91f27f76dadb2ac4f192079f64af",
+            "child": "12be5c44caa7a34bfe19f82eace5150ddeba2612",
+            "hunk_ordinal": 1,
+            "parent": "e9cabc8e1deb6548c5c5e2f453e343d39a2a5321",
+            "path": "httpx/_transports/default.py",
+            "repo": "httpx",
+            "selection_score": "34c50325f379aca298c03fb15a5df70bad4c17d621750e40be279d1ea8b744c9"
+          },
+          {
+            "candidate_record_sha256": "6650b0c37c85aa050990c50bea6e9874601d442c622573e6cc10f3ca733415d6",
+            "child": "82ba15b52189eacec74f2ec7dbd81f3c70a69261",
+            "hunk_ordinal": 1,
+            "parent": "3c5884eeaab92eb751771bda08ef23ac3b908491",
+            "path": "httpx/_content.py",
+            "repo": "httpx",
+            "selection_score": "37e930f32c947dab95bdc0eacdb8a73b695094276fc35e3f2091eb0f75851a22"
+          },
+          {
+            "candidate_record_sha256": "544c243c7bbaab61418035d3f33ef55c276ac24f4333b02b84917270784388b7",
+            "child": "1b4e7fbb4825aefa0bce9565af94499bc3ae8c76",
+            "hunk_ordinal": 1,
+            "parent": "16e2830624247c67573d076c3a0b327d483adfe8",
+            "path": "httpx/_main.py",
+            "repo": "httpx",
+            "selection_score": "3be898e7e745cf2ff204cfdc8a506d1f5c636ef50f95f635169374c7e399d0cd"
+          },
+          {
+            "candidate_record_sha256": "cb53ef0f675401871bb51a74a4463ec5b883b8baa0583713cefde39eecdaa0b2",
+            "child": "82ba15b52189eacec74f2ec7dbd81f3c70a69261",
+            "hunk_ordinal": 1,
+            "parent": "3c5884eeaab92eb751771bda08ef23ac3b908491",
+            "path": "httpx/_client.py",
+            "repo": "httpx",
+            "selection_score": "3df93d62023fea77c0c31f78e9747c26528298edf6b4844e09d2378e0fa55050"
+          },
+          {
+            "candidate_record_sha256": "bc04d37976530b331d34b711f645bb147285405a70912aec8e8b946ae3d982bf",
+            "child": "47f4a96ffaaaa07dca1614409549b5d7a6e7af49",
+            "hunk_ordinal": 1,
+            "parent": "189fc4bcbe5f314128775dec66a616ac9a31ad48",
+            "path": "httpx/_decoders.py",
+            "repo": "httpx",
+            "selection_score": "403de5e87da0ecad57f27837d6d1730fcdd7a4921f1f5cd879e926f6181cc26e"
+          },
+          {
+            "candidate_record_sha256": "56aba0a9cb224c138c880212c80ece64aded8d7594459629712f671a8cb549f6",
+            "child": "4189b7f051c6c51ce74c3bee1a5f269f9c50c6b2",
+            "hunk_ordinal": 1,
+            "parent": "e70d0b08c929e5140e38aa92a419de0c6d494148",
+            "path": "httpx/_client.py",
+            "repo": "httpx",
+            "selection_score": "45bc49ad365f9d0193f8b5139137fedd4c647002c3d877fa1bed213894c10ebf"
+          },
+          {
+            "candidate_record_sha256": "f470e40de777cf55731bf9585e51d09638604e24522ba97cfa64583788ff4f5f",
+            "child": "37593c1952f4972040f6163da67e3777fd3d2e94",
+            "hunk_ordinal": 1,
+            "parent": "88a81c5d31a4a8b4bd0a860dedd3bb12dc09ff86",
+            "path": "httpx/_urlparse.py",
+            "repo": "httpx",
+            "selection_score": "460b68c91f3c1dcba06dc86fc5fbfed6adc1c6509b8fe7a686823dfd2f97fe86"
+          },
+          {
+            "candidate_record_sha256": "a59acb1ec9b4a88c09c37125e47b234e8667342434a1c164d5999d8636fd6811",
+            "child": "4b5a92e88e03443c2619f0905d756b159f9f0222",
+            "hunk_ordinal": 1,
+            "parent": "579a3f2fb8e1ebd151b8f3a6c1e9bc6dedf5f5bd",
+            "path": "httpx/_client.py",
+            "repo": "httpx",
+            "selection_score": "4775bc6c653f0f51827637decf4b46bf1969c0f8dfc53f7dd74cbb5352256431"
+          },
+          {
+            "candidate_record_sha256": "61dd0ce3e3c505135a16d041cd959e79616b81238347cce38804529b727c8a9d",
+            "child": "1c33a2854e5d18955c8766c5c01e6229716b5b7a",
+            "hunk_ordinal": 1,
+            "parent": "940d61b239d0f387405f56005b13ad5aed3216b0",
+            "path": "httpx/_client.py",
+            "repo": "httpx",
+            "selection_score": "4f66423c1963d6e3534b708616eeb0cfb911dd1188e35588340e6aee453ae92e"
+          },
+          {
+            "candidate_record_sha256": "c52f7e1441027a14eaa2073e5cc24e077d4736ad41ac2a7faba94881d65889b3",
+            "child": "26dc39213a2520f86b9b4e36bfa2eb2974116d5b",
+            "hunk_ordinal": 1,
+            "parent": "cca62060cb958e89078279e625a752aa0d02c40c",
+            "path": "httpx/_urlparse.py",
+            "repo": "httpx",
+            "selection_score": "4ff9ddb08c2dd846876df20413248d6ef318a20c91275500c4069d023b87cada"
+          },
+          {
+            "candidate_record_sha256": "4684680e0f7ab596a5e23fbc0eea7869845bf716e08ef5482508326a1a13db73",
+            "child": "0fc9009b90534d95c1ea1848a0463abbb6cc619f",
+            "hunk_ordinal": 1,
+            "parent": "c5e9c82c909d14884e1616a7a25ec44cf0694e98",
+            "path": "httpx/_client.py",
+            "repo": "httpx",
+            "selection_score": "500a24245a5af0a7253d2fa51da615b25cfceb5b5539e49af824ba6cdf519ec2"
+          },
+          {
+            "candidate_record_sha256": "e79a59773c8963d28124d61d118c081770e5ee7bba85a9953cf692ff192344fc",
+            "child": "14a1704be507cf435fa84da75c249c2ecd1c3981",
+            "hunk_ordinal": 1,
+            "parent": "9673a3555c39dfc7b91b0da19cf0a28e357692bc",
+            "path": "httpx/_client.py",
+            "repo": "httpx",
+            "selection_score": "52ac813637a3192d1c3f8a5fdd0002da97e0c636b0a537dab82d37c495a1a1fc"
+          },
+          {
+            "candidate_record_sha256": "fe54a9e5eca17b85b2c231bf68492c3d2652262291e83b50236c8952a463ffc2",
+            "child": "10b60d47c71e352f06c418f31095f381ea36c6b8",
+            "hunk_ordinal": 1,
+            "parent": "06498df528d0f6e0b0fe9c2695b56aedf03de635",
+            "path": "httpx/_models.py",
+            "repo": "httpx",
+            "selection_score": "5352c302d84e1594034ac114789ed9390d7091d5488725ef9c55e437936bf9a0"
+          },
+          {
+            "candidate_record_sha256": "c900f5e5a32505d59b1275acf659c009314dbe29f4b5d0b0a7ffb6e2c8fa0c8f",
+            "child": "2d37321842c566b1fd81f9627ab4072064286d16",
+            "hunk_ordinal": 1,
+            "parent": "0eb97fc9888fb13ca1322d0bd5319e479621f309",
+            "path": "httpx/_decoders.py",
+            "repo": "httpx",
+            "selection_score": "5529a7c1b85da4c8e3b4764093fa3459a05c1142dfab5062e57af3e121842d72"
+          },
+          {
+            "candidate_record_sha256": "e1e8d704d6ba31d897149328ab35d6b697240b34c164e6f722cdf8aaf9660d59",
+            "child": "82ba15b52189eacec74f2ec7dbd81f3c70a69261",
+            "hunk_ordinal": 1,
+            "parent": "3c5884eeaab92eb751771bda08ef23ac3b908491",
+            "path": "httpx/_utils.py",
+            "repo": "httpx",
+            "selection_score": "576e9d26fac33c1fb37dde299c7606912f100aa9c6d4a614a7ff63f4c86cf1bf"
+          },
+          {
+            "candidate_record_sha256": "ebd80f8e2c2daa1bdf89e2f52d84027482554b99381dbfea782b30e1c6f329fc",
+            "child": "1805ee0d22f96e2b29f0500dd3076e10020004bf",
+            "hunk_ordinal": 1,
+            "parent": "41597adffa9d34171a63f7511fc0f702558dd08c",
+            "path": "httpx/_urls.py",
+            "repo": "httpx",
+            "selection_score": "5dd144bdad01d1e8f1e041b4c518a6e2d4df5263138f7177792ad6ad74bbc747"
+          },
+          {
+            "candidate_record_sha256": "b637fd1d19f9b25e81ed51a6598ab53fe5fdf6270baa7353518dbb5594d8b469",
+            "child": "47266d763bdef9dc99f9c9d09d49d441b87802e6",
+            "hunk_ordinal": 1,
+            "parent": "0b4a83257bef85559d91b466e4ac94a216a25485",
+            "path": "httpx/_client.py",
+            "repo": "httpx",
+            "selection_score": "5e85b7eb78ddad86a5bd708d5f7a46f614656813586712c0c4ade9fa56d829bf"
+          },
+          {
+            "candidate_record_sha256": "b6b1a610c5ffb31aa1a0109182d84abe6f979f30ba39e44c53c8ff6877dd7436",
+            "child": "fd60b1815cf92354d097ac46aea63ebc0f34fd21",
+            "hunk_ordinal": 1,
+            "parent": "90d71e63e017fb5535a97c3c880d1373ae8918f4",
+            "path": "httpx/_client.py",
+            "repo": "httpx",
+            "selection_score": "5fe22c5088e78ed06bd59edba19685a648cdde3c73da503a6a781fdb38188224"
+          },
+          {
+            "candidate_record_sha256": "e36410044debd1a363a6a0fb6d508c59765d8844805a8c242cbd9d633fa3230a",
+            "child": "0ebe9259aca97baf4cadf112b0aa47152bec426c",
+            "hunk_ordinal": 1,
+            "parent": "770d4f2254acd5f4c67eaf25634f70ec1640c443",
+            "path": "httpx/_multipart.py",
+            "repo": "httpx",
+            "selection_score": "610cd30df842546ea14965c96f1514b266d9544da468a2e26142937723ecbac5"
+          },
+          {
+            "candidate_record_sha256": "ef72e8144bcbc92d584c347cf37bec06cbc16dac5a6db0103ab25335fa988b3a",
+            "child": "f3eb3c90fdd19d2e4c5239e19a3588d072ff53fb",
+            "hunk_ordinal": 1,
+            "parent": "7e10342c2ad44955582e4fef96470f3e653347d4",
+            "path": "httpx/_client.py",
+            "repo": "httpx",
+            "selection_score": "6510c38ecb69ae392352473584efc12212cbceb55591fcedfcf28ddb7bcedaf9"
+          },
+          {
+            "candidate_record_sha256": "8ee195164e79cf3e4191c463ed435f1148d182b8fca51d1812b1bebb2801bd3a",
+            "child": "82ba15b52189eacec74f2ec7dbd81f3c70a69261",
+            "hunk_ordinal": 1,
+            "parent": "3c5884eeaab92eb751771bda08ef23ac3b908491",
+            "path": "httpx/_models.py",
+            "repo": "httpx",
+            "selection_score": "65e98cc42735610a19fcdbb62736d0587148e71c98bf39dd5d6510cdfc75a5af"
+          },
+          {
+            "candidate_record_sha256": "a646673241a93e31e3c779daa3fa3229cb31ca8b76a46ef126fdeef6358d49a0",
+            "child": "a54ecccd5b7e61b29ec13df45ecc0b82a2c168bb",
+            "hunk_ordinal": 1,
+            "parent": "adbcd0e0e7fcb174ce60772c7d6104b8b9d329ca",
+            "path": "httpx/_transports/default.py",
+            "repo": "httpx",
+            "selection_score": "6845469a80269497c78d05b016af02cbce32d14077bb34b7a6407ffdefb34f48"
+          },
+          {
+            "candidate_record_sha256": "784a43e65351079da1489ea0887f7daff72461b61809813ee6a6d5a60f3daf41",
+            "child": "7b6af4d12327b770405a7a059653ec47c54f6112",
+            "hunk_ordinal": 1,
+            "parent": "15c51b9dd5dfe3ede3d8c2de72073e3a678ff5a2",
+            "path": "httpx/_api.py",
+            "repo": "httpx",
+            "selection_score": "71c69ea3522266cb081f0837455f4c6a28d51746b3db0fcebfb154f982bbf7ab"
+          },
+          {
+            "candidate_record_sha256": "020d5111b2557383756cbb467409d27087908ddabbb52b2c042ad0a92aed5199",
+            "child": "2a08edc4714ea18f8bda893dc7c723972af58bd6",
+            "hunk_ordinal": 1,
+            "parent": "7883c98556eaa7630454d5b62426a5c497542408",
+            "path": "httpx/_config.py",
+            "repo": "httpx",
+            "selection_score": "732ec83e38304256251f4834f6f6338987ab758d282f366b84bfe4e1062094da"
+          },
+          {
+            "candidate_record_sha256": "86124e8783754dc4e4f2fe1720045e53ae9615a6168aaa451ddc94a378b003f7",
+            "child": "5b06aea1d64f0815af6fe71da3ac725bed3ec09f",
+            "hunk_ordinal": 1,
+            "parent": "89cdd903b2f339c6ae319773c31b8c9352bd9cd8",
+            "path": "httpx/_client.py",
+            "repo": "httpx",
+            "selection_score": "73f4c112648816879f3b1eb924ff6280a0fe53cec4614bf7f0b1365f973ac5f9"
+          },
+          {
+            "candidate_record_sha256": "a61ac98a495d47729a20340ad4244f66eeb694dcd71a09bfc180b7b54c72d26d",
+            "child": "392dbe45f086d0877bd288c5d68abf860653b680",
+            "hunk_ordinal": 1,
+            "parent": "7df47ce4d93a06f2c3310cd692b4c2336d7663ba",
+            "path": "httpx/_models.py",
+            "repo": "httpx",
+            "selection_score": "7451e04df997cbf5693c8f4a3596c5eca3bcdb40fac675262d5d0504086f23f5"
+          },
+          {
+            "candidate_record_sha256": "c10a5c8156c971a11b401713a660d223198aafd2aafd08ddce8f5d40bf74e910",
+            "child": "8dc9b6bd59114439128d23a60609bee09daf508c",
+            "hunk_ordinal": 1,
+            "parent": "7f0d43daad60b37d07f7734a83986e9dade59bf7",
+            "path": "httpx/_transports/default.py",
+            "repo": "httpx",
+            "selection_score": "78c89f13361d90ff8cd38f6104fd25d68f943ad035b2b60018b63f8a1145c998"
+          },
+          {
+            "candidate_record_sha256": "10fbf37b36ac7110cf9a466e02fe408c5bb5f2e2f7906942bcf7710c9d8a8916",
+            "child": "a761e17abc9649d62dd1ff4c9df975c5ed1c6f99",
+            "hunk_ordinal": 1,
+            "parent": "ff9813e84dab56f0f3c4ef3a159a4cce8c644a91",
+            "path": "httpx/_models.py",
+            "repo": "httpx",
+            "selection_score": "7b226e0b5b1b5a1f42427df0cffeb297e371b02cf88b90619afdaf5c3f1bf48d"
+          },
+          {
+            "candidate_record_sha256": "821b9657964ceb28fd61d6e296a11454b59627b4907021f863da3655f6a5ffdb",
+            "child": "a54ecccd5b7e61b29ec13df45ecc0b82a2c168bb",
+            "hunk_ordinal": 1,
+            "parent": "adbcd0e0e7fcb174ce60772c7d6104b8b9d329ca",
+            "path": "httpx/_config.py",
+            "repo": "httpx",
+            "selection_score": "7bfa81da115d385921acd1da49c7f3d35ccce4dff26a808dd11c20d89d838395"
+          },
+          {
+            "candidate_record_sha256": "ea80f92322c08e793632f523168a147697d47bd20454306b3ddd5e8a4950f245",
+            "child": "ee432c0d3098375df258b6d5844e7569080b2369",
+            "hunk_ordinal": 1,
+            "parent": "df5dbc05580a4c3225e70153729e2a306d67a472",
+            "path": "httpx/_urlparse.py",
+            "repo": "httpx",
+            "selection_score": "86b8765e2a53e3f9fb3fd6c1da242ff044c27a9ef512d12f1fcb1e0a57e4c597"
+          },
+          {
+            "candidate_record_sha256": "e7536a526ddd15277dcb0ab6baa46b3c5fc47fa4241162e12166ccc1e0a09ddf",
+            "child": "efc841a9e8e709f5cc40257927dd7461dc832330",
+            "hunk_ordinal": 1,
+            "parent": "6f5865f8605b2cf15872388c3d9bc3623bbf265e",
+            "path": "httpx/_client.py",
+            "repo": "httpx",
+            "selection_score": "89898f24d0929f171172ea19b2b9c82106edbc9fff934888b68b911d0d5ecfa2"
+          },
+          {
+            "candidate_record_sha256": "40f185126ec499408e5d215fa7118a4b77efbe7333e5554f8edae5d840c20550",
+            "child": "1b4e7fbb4825aefa0bce9565af94499bc3ae8c76",
+            "hunk_ordinal": 1,
+            "parent": "16e2830624247c67573d076c3a0b327d483adfe8",
+            "path": "httpx/_utils.py",
+            "repo": "httpx",
+            "selection_score": "8f3b395116d5e29a412f234b00c718e41288bdc9bad93739cf0230d57af30dc5"
+          },
+          {
+            "candidate_record_sha256": "22e677d6360f02332c1942d0cb60bdc0077630f73bede29883752660e70ced6b",
+            "child": "8327e1345476ca38bd058545585d14890823aeb8",
+            "hunk_ordinal": 1,
+            "parent": "69e13cbc393ee13624d0e4aa4b6f861a95e3f91c",
+            "path": "httpx/_auth.py",
+            "repo": "httpx",
+            "selection_score": "913beac01635b5429c2ab866818e877ddb488d5279175ab2e793e51e21ab7a65"
+          },
+          {
+            "candidate_record_sha256": "f9d2367a000f1b244aeef636444d4b95a9ebd45c3c72d40d3d111a4f7dbaf655",
+            "child": "12be5c44caa7a34bfe19f82eace5150ddeba2612",
+            "hunk_ordinal": 1,
+            "parent": "e9cabc8e1deb6548c5c5e2f453e343d39a2a5321",
+            "path": "httpx/_config.py",
+            "repo": "httpx",
+            "selection_score": "91f646ea825aa6ba943661d6e2791c38e54017161fc7a139a86c500b0d7d020e"
+          },
+          {
+            "candidate_record_sha256": "f178d6862f17acf7fa14d92c2faa340707ec3b41a76c91838f6c175350a0594e",
+            "child": "4401d55ecf0d95be237098b6c73c45420d54d499",
+            "hunk_ordinal": 1,
+            "parent": "4f8068a7ade1f4d10403e325ed2354109df1724f",
+            "path": "httpx/_utils.py",
+            "repo": "httpx",
+            "selection_score": "9a6b881c2453e1f06d08d242249145e76b73cdab35150f1962808e483d107b56"
+          },
+          {
+            "candidate_record_sha256": "b91f0433254f3ead7c176da6c485c2d83a770fbc0e0d927f749fa6b68557a535",
+            "child": "927c88d34f73d98af5827aaa571e74d6159e5735",
+            "hunk_ordinal": 1,
+            "parent": "77193b2ab6e7be04bc8793e9fff21c690ac2db12",
+            "path": "httpx/_client.py",
+            "repo": "httpx",
+            "selection_score": "9e2d890d6f2d41e7a1a5fa932cc1b6be032fb832c6f7489c0f50aa73bba7ae1c"
+          },
+          {
+            "candidate_record_sha256": "5ab51253bff8361c824953ba32662d3ae7f2f1679fc941688d5c6b5608fa882e",
+            "child": "99cba6ac642b12f0331d069ae324402c54c4c600",
+            "hunk_ordinal": 1,
+            "parent": "ca51b4532a4495c38c8abf1a393dbd80099deae3",
+            "path": "httpx/_auth.py",
+            "repo": "httpx",
+            "selection_score": "9f3fea65ff5e99fc7bccc64afa0b273a0ea5f1854f4e576d9f220d67de0da98e"
+          },
+          {
+            "candidate_record_sha256": "e5ea37168871bd8e4fb8859258c79d67f66e4fccba178e239db28f442db46f19",
+            "child": "364697efcafe39290358745da8be451a40a3eab2",
+            "hunk_ordinal": 1,
+            "parent": "89102021fcb44f6c3fab6304e5f951692723c908",
+            "path": "httpx/_urls.py",
+            "repo": "httpx",
+            "selection_score": "a1763715d2e575110d9a63505cc31d8fe7141124151a0c2b45188d7d12a68a92"
+          },
+          {
+            "candidate_record_sha256": "e151864583908cca9404c510ae74a3e02e27a4dfd1c5338cbba577b00417f878",
+            "child": "e63b6594f2863b7c8274eb0991ebc6cad63661f7",
+            "hunk_ordinal": 1,
+            "parent": "3ba5fe0d7ac70222590e759c31442b1cab263791",
+            "path": "httpx/_urlparse.py",
+            "repo": "httpx",
+            "selection_score": "a2768f91da8acdb4c20dc5b88680270cb19b5aa865032d86484390bda54cc0c6"
+          },
+          {
+            "candidate_record_sha256": "b0a2fee63742743fbf7248fc10ab1754636497c5d9f617fb4df5941251819d0f",
+            "child": "2d37321842c566b1fd81f9627ab4072064286d16",
+            "hunk_ordinal": 1,
+            "parent": "0eb97fc9888fb13ca1322d0bd5319e479621f309",
+            "path": "httpx/_main.py",
+            "repo": "httpx",
+            "selection_score": "a7b8003dcfe933e3f28b3b0b2a9fb71c8121dc7f7963a00aed00c67e176ee8ef"
+          },
+          {
+            "candidate_record_sha256": "92b18641eed7d79d1c44aef18b629195f27e1076b6777d4f9eef093e32f4148d",
+            "child": "ca51b4532a4495c38c8abf1a393dbd80099deae3",
+            "hunk_ordinal": 1,
+            "parent": "c6907c22034e2739c4c1af89908e3c9f90602788",
+            "path": "httpx/_client.py",
+            "repo": "httpx",
+            "selection_score": "aee92cfa3ecdb67438732edfbea26ee2704cee4b3edba74aa90ebae83971f2d6"
+          },
+          {
+            "candidate_record_sha256": "6bfce6d06a385417f196e9dcaa9a12ba3e5beb41b3f71bf2086a853a8c4118e9",
+            "child": "85c5898d8e48011ab7b660fe8aac58910e45c84b",
+            "hunk_ordinal": 1,
+            "parent": "e486fbceea7a933baa4b52852681f9c6ac80ac96",
+            "path": "httpx/_decoders.py",
+            "repo": "httpx",
+            "selection_score": "b4dc81f356b0e525bab9a92e75de5e23ee71ef6e82865a10e669c7754f7f5f93"
+          },
+          {
+            "candidate_record_sha256": "ef16b9424f35a0bbfdd6171365f509cb15bac32ce548e57944636904cc78bd5b",
+            "child": "fd60b1815cf92354d097ac46aea63ebc0f34fd21",
+            "hunk_ordinal": 1,
+            "parent": "90d71e63e017fb5535a97c3c880d1373ae8918f4",
+            "path": "httpx/_urlparse.py",
+            "repo": "httpx",
+            "selection_score": "b78c6302a88158372e729e05df080fe0bff54fc1a557ad19ae7f8fbb0d374d8a"
+          },
+          {
+            "candidate_record_sha256": "694c5a313f5951480de207fd1e387765313d5508609186cf09aa63f8b24e7610",
+            "child": "2d37321842c566b1fd81f9627ab4072064286d16",
+            "hunk_ordinal": 1,
+            "parent": "0eb97fc9888fb13ca1322d0bd5319e479621f309",
+            "path": "httpx/_urls.py",
+            "repo": "httpx",
+            "selection_score": "bb483a0a67fba27266985e816e29f2772f43121a220b21abd7a3402853d97113"
+          },
+          {
+            "candidate_record_sha256": "b171f047fee615c193008060f841940581d8e57e5382059880a4ebe095b138fc",
+            "child": "9ae170a936df39f42a6ddf8eb2c27026e20bea7e",
+            "hunk_ordinal": 1,
+            "parent": "15d09a3bbc20372cd87e48f17f7c9381c8220a0f",
+            "path": "httpx/_urlparse.py",
+            "repo": "httpx",
+            "selection_score": "be710fd9c82c856165ff9ed12e194c76d52f3d4c9ca1c376b88585a1e69231f2"
+          },
+          {
+            "candidate_record_sha256": "943803684d33eb2da87c23c2c58235108b7333d93f5f578ae7d920adea91521c",
+            "child": "14a1704be507cf435fa84da75c249c2ecd1c3981",
+            "hunk_ordinal": 1,
+            "parent": "9673a3555c39dfc7b91b0da19cf0a28e357692bc",
+            "path": "httpx/_urls.py",
+            "repo": "httpx",
+            "selection_score": "bec1fd7d4c4b662cfe1a3d18dec62c33ba773c4636e13e1106ee5469b5b680b3"
+          },
+          {
+            "candidate_record_sha256": "f49bb0a80bde099ec2eb2158607d7eefa7d05a932d3e63d956d632be25491b76",
+            "child": "2d37321842c566b1fd81f9627ab4072064286d16",
+            "hunk_ordinal": 1,
+            "parent": "0eb97fc9888fb13ca1322d0bd5319e479621f309",
+            "path": "httpx/_models.py",
+            "repo": "httpx",
+            "selection_score": "bee1958759249e91b5de5b070aba6da6b4af8171c62c044e2d88ba44811fea47"
+          },
+          {
+            "candidate_record_sha256": "fc05f70e5436daebdc6bcc2d2bc1aa3719a7254a0f60f6afa0444a04b3d02780",
+            "child": "1ba3e2ad4c08772d1a826a192410fa0f1e61f171",
+            "hunk_ordinal": 1,
+            "parent": "8e5e3b871be2eb05f3c0775940fc32e266f3122d",
+            "path": "httpx/_client.py",
+            "repo": "httpx",
+            "selection_score": "c01fa22b2abeee7e945d2801ee2b7c1be7cc74d680265f59425f1ccf6f04502b"
+          },
+          {
+            "candidate_record_sha256": "269b08a0331d5a7610d85b25c99e248720cef841cd7d9ec257eda074fbaf0c01",
+            "child": "9fd6f0ca6616d0310a3ee0b0c6ef509a97995797",
+            "hunk_ordinal": 1,
+            "parent": "8e36f2bc685dfbe43cd7503bc1c422a6ed6e05a5",
+            "path": "httpx/_content.py",
+            "repo": "httpx",
+            "selection_score": "c4ce61942f2a2fd729d13c838d8652aa5506e00b17479a962e92d89f06721fb9"
+          },
+          {
+            "candidate_record_sha256": "a6dd93f05a1590e7f60678e688eeb8ffceb24cbf8356a8385990267783a2a4d7",
+            "child": "14a1704be507cf435fa84da75c249c2ecd1c3981",
+            "hunk_ordinal": 1,
+            "parent": "9673a3555c39dfc7b91b0da19cf0a28e357692bc",
+            "path": "httpx/_decoders.py",
+            "repo": "httpx",
+            "selection_score": "c52ddc2abcb759a9088de4d40bcb059b490a0301405c3945bca95f09bfa5f696"
+          },
+          {
+            "candidate_record_sha256": "bde3670c1dd963a76a2140f92da8de507650451427ce4e629446ff67c82ae5fe",
+            "child": "14a1704be507cf435fa84da75c249c2ecd1c3981",
+            "hunk_ordinal": 1,
+            "parent": "9673a3555c39dfc7b91b0da19cf0a28e357692bc",
+            "path": "httpx/_transports/default.py",
+            "repo": "httpx",
+            "selection_score": "c7d89048e2c134974d43a345970f166fbcacc8a20e6d7443255a2b015b2a6303"
+          },
+          {
+            "candidate_record_sha256": "c07d15054be14ea229dc9dc36bdb056dd6d28f0faf21cbfd916e604ecce26323",
+            "child": "3f76571d3429497c4ee4ecf5d8bc034b6f765957",
+            "hunk_ordinal": 1,
+            "parent": "6f9b50990dad9645a6f9dc0e1eb90af0a6474c3b",
+            "path": "httpx/_models.py",
+            "repo": "httpx",
+            "selection_score": "cc27aafed19085e9acfec05a74a68a760e47aac4d958bd3d68e0dd308632682e"
+          },
+          {
+            "candidate_record_sha256": "eaeccc60b6f4000a2c41e2d6adf61ff015853c07824bf09daba09452109c2d25",
+            "child": "db9072f998b53ff66d50778bf5edee8e2cc8ede1",
+            "hunk_ordinal": 1,
+            "parent": "92e9dfb3997ab07353bbe98f9b5a6e69b7701c70",
+            "path": "httpx/_urlparse.py",
+            "repo": "httpx",
+            "selection_score": "ceca506d75ce1b387e5b0c1dfb6e43b5096b9de0e1ad5014bdbddd5fb8037209"
+          },
+          {
+            "candidate_record_sha256": "f0e77b7ee4f02a117e014c8a163ed5063ce4009814ff941fecfcc31e862336af",
+            "child": "cabd1c095e52e2f67ab63ec17941d3a539d7c877",
+            "hunk_ordinal": 1,
+            "parent": "6f461522a5c58839c31be3c82b7bd47fba77109b",
+            "path": "httpx/_client.py",
+            "repo": "httpx",
+            "selection_score": "d2a3ac2964b1c5a7cd18bea678655729890a5f9138147739146cabf26ddd704a"
+          },
+          {
+            "candidate_record_sha256": "2e16c1339320b680a00708e246ae96fcedcb6222ba2362ca3f3df477b11fbf31",
+            "child": "18d7721c385bd06516d91b3e6e8c55c8af9ca7b6",
+            "hunk_ordinal": 1,
+            "parent": "f6866ce388266ac5c395b68ce7f664911fd09d2c",
+            "path": "httpx/_models.py",
+            "repo": "httpx",
+            "selection_score": "d3776444f66479a74be14c475ce22b0a3092d6d42f50f93125c7e16096a480e7"
+          },
+          {
+            "candidate_record_sha256": "4c3d2ecd8ee26ca1267a6fabcc36a6e77f09356d1a23af2eec484ba4aebc5b31",
+            "child": "4f6edf36e93fd9f83ff95b065718fd6bd0c4d3c5",
+            "hunk_ordinal": 1,
+            "parent": "c7cd6aa5bdcf9f9d63e7dcea33cb78d6920aeed8",
+            "path": "httpx/_models.py",
+            "repo": "httpx",
+            "selection_score": "d72ba88c93f604a9735ce93bd1f13eef724d458c9aa43a0b426e0843676c4b15"
+          },
+          {
+            "candidate_record_sha256": "d11e70e9cd1c16404a33285f79b334e1d09b1db0180b778f54fcb3f8f1745444",
+            "child": "59df8190a4c72c58238dda315ad446f1c132dcdc",
+            "hunk_ordinal": 1,
+            "parent": "e4241c6155c8a85789566b8fe10fa2291eea20f4",
+            "path": "httpx/_models.py",
+            "repo": "httpx",
+            "selection_score": "d7ea82ee1552f67b182ac8fd1cd9c1ffa67f0ae3c1532012f7a0cba0a2249bde"
+          },
+          {
+            "candidate_record_sha256": "8c7b1ef90ac0913a8dba16e3d8ecef31352b755ff38c989347a1c1ec2c820a16",
+            "child": "71ee50b27770b461a5d2aaba9fca1fbc261bede1",
+            "hunk_ordinal": 1,
+            "parent": "36f16234bc47006c7efd1b8d4b363000ab8b2b3d",
+            "path": "httpx/_client.py",
+            "repo": "httpx",
+            "selection_score": "dbde132a999daa3a9192b55af012aef38b84092a02b36de98c7fe63ebb52d98d"
+          },
+          {
+            "candidate_record_sha256": "6fca4e540a1f4d8cee1831b95bb90d0198849d7aa92b47699f6f9fa974eebfba",
+            "child": "6d852d319acd5d97caf14037dff15ede04b37542",
+            "hunk_ordinal": 1,
+            "parent": "df5345140e09ac6c2de0d9589bcd6f3e31c6aa3f",
+            "path": "httpx/_client.py",
+            "repo": "httpx",
+            "selection_score": "de1f92fb20043874b51146a4c5acbe1f4c273823c27ed518a4f69469d6f4e0d0"
+          },
+          {
+            "candidate_record_sha256": "e36a1c662c3f9a149223dd9ae2579f9a4dbef851fe4f880186d1b61cb308a764",
+            "child": "1e110964736a95d822144390b99d7ecf17fca527",
+            "hunk_ordinal": 1,
+            "parent": "90538a3b4610ba49ce16c997bcfdb9101f9503be",
+            "path": "httpx/_models.py",
+            "repo": "httpx",
+            "selection_score": "e1924168b2223b26f27654eb79a85f2198e524c3d1a5b4efd21a072579c6c579"
+          },
+          {
+            "candidate_record_sha256": "bc535af2acbfb6fab957f417ea7db77df3e40311a6de946900398247d03b17f1",
+            "child": "4189b7f051c6c51ce74c3bee1a5f269f9c50c6b2",
+            "hunk_ordinal": 1,
+            "parent": "e70d0b08c929e5140e38aa92a419de0c6d494148",
+            "path": "httpx/_models.py",
+            "repo": "httpx",
+            "selection_score": "e3590af6b58ec9092aad5850d4e67ee6924b8dd9e3f377d20ba3f4882d83e1bf"
+          },
+          {
+            "candidate_record_sha256": "84b58a0456d51727c58818e6b7f0f3326386dee47abbb2d637ed27fb018825e6",
+            "child": "47266d763bdef9dc99f9c9d09d49d441b87802e6",
+            "hunk_ordinal": 1,
+            "parent": "0b4a83257bef85559d91b466e4ac94a216a25485",
+            "path": "httpx/_models.py",
+            "repo": "httpx",
+            "selection_score": "e490973cf1b9c3eb521b256f700690d8eb145b8e5f220830d5fc03cdf6d0f805"
+          },
+          {
+            "candidate_record_sha256": "45d5e4495b3f5affcf49fc75674f7212ac70c1c01ae6bc9631a91238af11a205",
+            "child": "420911bc693ec3a7f2fbd81c18cffb8fdb12e4c8",
+            "hunk_ordinal": 1,
+            "parent": "0088253b32c7e6541ce85f40429f133c01ca35dc",
+            "path": "httpx/_models.py",
+            "repo": "httpx",
+            "selection_score": "e4d0313a55d41f4e0704b344a6121ae636fd50a2811a5721c76b6b23c9b8d05a"
+          },
+          {
+            "candidate_record_sha256": "1e5f49f262e78d152d8035105c2e29c4a72d21d4d21d9805118ffb4f6d7ef42c",
+            "child": "321d4aa5097fe7f24cdfed7191c44de589294780",
+            "hunk_ordinal": 1,
+            "parent": "8dc9b6bd59114439128d23a60609bee09daf508c",
+            "path": "httpx/_models.py",
+            "repo": "httpx",
+            "selection_score": "e50963d3bd23e449dc5b953daa256d77f5e40aca30cc78257d12313a91e02dbd"
+          },
+          {
+            "candidate_record_sha256": "48ff7eb649e65c6ed32a004c82f24f215a5b8a8b2551a86b7239f1e94443abef",
+            "child": "61188feeaec598116996ddffa801a104363be924",
+            "hunk_ordinal": 1,
+            "parent": "c531263f42e12f2874af6666fd99ea022d3c1316",
+            "path": "httpx/_client.py",
+            "repo": "httpx",
+            "selection_score": "ea56127a89f765b06f7e77f2837093144baa702da9530e5cbac534ef4bdcc154"
+          },
+          {
+            "candidate_record_sha256": "4e78647d592eba85258a7d6351b2d7021338efcafbf6fdf29adba044d25ff63b",
+            "child": "a8dd079be7028b2bf4cdbbbc3a6793a5f78ecc85",
+            "hunk_ordinal": 1,
+            "parent": "563a1031f5bd37445d2fdbf622ba5cab926207c9",
+            "path": "httpx/_content.py",
+            "repo": "httpx",
+            "selection_score": "ec80885005b12421076f3e090700ed7d5568dbc4362095a2a3aea1d1975a7b2c"
+          },
+          {
+            "candidate_record_sha256": "9d5b54212b58f936883fc95560e6805be765a877060918ee265003cf465408f8",
+            "child": "7c0cda153d301bde9a011e1dd7157d7e2b20889d",
+            "hunk_ordinal": 1,
+            "parent": "beb501fc28cb24ef7cd584159bc6ac55d2244dea",
+            "path": "httpx/_urlparse.py",
+            "repo": "httpx",
+            "selection_score": "f00aa535818d1cba9db2cfe58d65a1fbedb253151b656def375472b706a1d393"
+          },
+          {
+            "candidate_record_sha256": "ba45a77fec6c6fc75ff517826f43b620f5eb5c31e35a7fcb7b88c1b7ccf5b7d9",
+            "child": "8152c4facd0f71e0f376287e41a0810a60fec9c6",
+            "hunk_ordinal": 1,
+            "parent": "27db35296bdace08ebbbefc512f8ad5cc89c6c58",
+            "path": "httpx/_main.py",
+            "repo": "httpx",
+            "selection_score": "f0c5ffc0703d47ea028b41d6bba36e11635018cb6907a59aa3e095ab65832af9"
+          },
+          {
+            "candidate_record_sha256": "fcd04e3d0637eb0bfe6a48d4e45a2a5de7e39b08840397be9c3c3b7acadc2808",
+            "child": "406700317bfd83a65d78094e4ce8e9261c284399",
+            "hunk_ordinal": 1,
+            "parent": "9d543750b97107a94ee88a19432f1c28db4fae3e",
+            "path": "httpx/_transports/default.py",
+            "repo": "httpx",
+            "selection_score": "f25b71ed0f7a9ee66ecf97fc7d23f7f01b78466524743626dde2d8a348a28eeb"
+          },
+          {
+            "candidate_record_sha256": "15b014b2522210dc5397117df840b20b4ee4650455d7349b05e2d2ee9ae5c1cd",
+            "child": "e9b0c85dd4f4e4469c57c4b38e5101fd12081b5c",
+            "hunk_ordinal": 1,
+            "parent": "b07fe7b0745e62be5ef9bce1bee9e7d7a8878552",
+            "path": "httpx/_urls.py",
+            "repo": "httpx",
+            "selection_score": "f38d2d09d2eba02a04360f05930d5d9b24b093c0f46ca126daaf8fe09fa40bda"
+          },
+          {
+            "candidate_record_sha256": "146302a297f40c716b4ef2e63f661387e47f08ed4e14adfce4362e1695520b3c",
+            "child": "e486fbceea7a933baa4b52852681f9c6ac80ac96",
+            "hunk_ordinal": 1,
+            "parent": "0fc9009b90534d95c1ea1848a0463abbb6cc619f",
+            "path": "httpx/_client.py",
+            "repo": "httpx",
+            "selection_score": "f542b0675b479453b9fd4e87a6504b9c0eea6d1158529a4969b391e0d597871a"
+          },
+          {
+            "candidate_record_sha256": "cc5aaf6831b2a5c9e600b8cfe62ff8bcda89ae3f784eb6db29cfe8f1937dc061",
+            "child": "336204f0121a9aefdebac5cacd81f912bafe8057",
+            "hunk_ordinal": 1,
+            "parent": "6c7af967734bafd011164f2a1653abc87905a62b",
+            "path": "httpx/_transports/default.py",
+            "repo": "httpx",
+            "selection_score": "fb4d2170d4a6c09737fc235fb97d5ec5324bfb6bd9098d1eeb9a5e44f494ee98"
+          },
+          {
+            "candidate_record_sha256": "8e013e9b9f8faf4231b2a21d3e6b17dbdb9774a1b946d0dd9333c964806749e0",
+            "child": "2d37321842c566b1fd81f9627ab4072064286d16",
+            "hunk_ordinal": 1,
+            "parent": "0eb97fc9888fb13ca1322d0bd5319e479621f309",
+            "path": "httpx/_utils.py",
+            "repo": "httpx",
+            "selection_score": "fbc98f6a913d1882705fb654d44f5a092d8f4388d7ffe85fee67ee20de4ce726"
+          },
+          {
+            "candidate_record_sha256": "b40c38b4d015a8926fd752b31158b8d22775d6279b41d399a798fcccd1907d16",
+            "child": "88a81c5d31a4a8b4bd0a860dedd3bb12dc09ff86",
+            "hunk_ordinal": 1,
+            "parent": "fa6dac8383541669f42086d4f07c71b0f8d6a279",
+            "path": "httpx/_transports/default.py",
+            "repo": "httpx",
+            "selection_score": "ffc54bc75edae18934aa7540ca9d0eefd8f39a9a3c547c6861fb86079e15d7a1"
+          }
+        ]
+      },
+      "checkout": {
+        "grafts_absent": true,
+        "head": "b5addb64f0161ff6bfe94c124ef76f6a1fba5254",
+        "head_equals_pin": true,
+        "info_attributes_absent": true,
+        "porcelain_status_empty_including_untracked": true,
+        "replace_refs_absent": true,
+        "shallow_boundary_absent": true
+      },
+      "git_environment": {
+        "command_line_config": {
+          "core.attributesFile": "/dev/null",
+          "diff.interHunkContext": "0"
+        },
+        "config": {
+          "core.attributesFile": "<unset>",
+          "core.autocrlf": "<unset>",
+          "diff.algorithm": "<unset>",
+          "diff.external": "<unset>",
+          "diff.indentHeuristic": "<unset>",
+          "diff.interHunkContext": "<unset>"
+        },
+        "diff_controls": [
+          "--no-renames",
+          "--no-ext-diff",
+          "--no-textconv",
+          "--diff-algorithm=myers",
+          "--indent-heuristic",
+          "-U0"
+        ],
+        "process_environment": {
+          "GIT_ATTR_NOSYSTEM": "1",
+          "GIT_CONFIG_GLOBAL": "/dev/null",
+          "GIT_CONFIG_NOSYSTEM": "1",
+          "GIT_NO_REPLACE_OBJECTS": "1",
+          "LANG": "C",
+          "LC_ALL": "C"
+        },
+        "removed_inherited_overrides": [
+          "GIT_ALTERNATE_OBJECT_DIRECTORIES",
+          "GIT_CEILING_DIRECTORIES",
+          "GIT_COMMON_DIR",
+          "GIT_CONFIG_COUNT",
+          "GIT_CONFIG_PARAMETERS",
+          "GIT_DIR",
+          "GIT_DISCOVERY_ACROSS_FILESYSTEM",
+          "GIT_INDEX_FILE",
+          "GIT_OBJECT_DIRECTORY",
+          "GIT_WORK_TREE",
+          "GIT_CONFIG_KEY_*",
+          "GIT_CONFIG_VALUE_*"
+        ],
+        "version": "git version 2.43.0"
+      },
+      "history_limit": 500,
+      "history_order_sha256": "49a8297d75e67b74242f6d5edb36f90c20622bc929da756e75a6152f4cb8cc33",
+      "license": {
+        "bytes": 1508,
+        "path": "LICENSE.md",
+        "sha256": "4ec59d544f12b5f539a3a716fd321ac58ccd8030b465221f2c880200cdf28d8d",
+        "spdx": "BSD-3-Clause"
+      },
+      "observed_origin": "https://github.com/encode/httpx.git",
+      "official_remote": "https://github.com/encode/httpx.git",
+      "pin": "b5addb64f0161ff6bfe94c124ef76f6a1fba5254",
+      "resolved_pin": "b5addb64f0161ff6bfe94c124ef76f6a1fba5254",
+      "stratum": "httpx",
+      "traversed_commits": 500
+    }
+  ],
+  "samples": [
+    {
+      "blobs": {
+        "after": {
+          "bytes": 31170,
+          "mode": "100644",
+          "oid": "dec9b77126f21f2a044ea503f6f09149e09898b7",
+          "sha256": "9a1c4a6c97f6db1a9d2574f8264758230b558629b1b0dd9a27d69b3f3c5d1b4e"
+        },
+        "before": {
+          "bytes": 31046,
+          "mode": "100644",
+          "oid": "070a4dafd5c26c8ec07c1ca01c7a263a6c4699b8",
+          "sha256": "33764b449850de1e3f1c0d02a523713e4e108280d53dcde999201f266d1787a4"
+        }
+      },
+      "candidate_record_sha256": "d8820c91a0e278fc09de17bf7939a890ab0583be2a14f5c140c1ba91e6e3bb2f",
+      "case_id": "flask-00-1c9064a152ea",
+      "checks": {
+        "at_least_eight_B_tokens_overlap_new_hunk": true,
+        "copied_span_equal": true,
+        "copied_span_occurrences_in_prefix": 1,
+        "copied_span_unique_in_prefix": true,
+        "edit_boundary_is_first_token_divergence": true,
+        "first_divergent_token_overlaps_new_hunk": true,
+        "full_file_fast_offset_mappings_valid": true,
+        "no_special_tokens": true,
+        "source_prefix_tokens_inside_window": 512,
+        "source_span_wholly_inside_old_window": true
+      },
+      "commit_timestamp_unix": 1652398420,
+      "global_index": 0,
+      "hunk": {
+        "hunk_ordinal": 1,
+        "new_edit_end_char": 13228,
+        "new_edit_end_utf8_byte": 13228,
+        "new_edit_start_char": 13100,
+        "new_edit_start_utf8_byte": 13100,
+        "new_line_count": 2,
+        "new_start_line": 352,
+        "old_edit_end_char": 13221,
+        "old_edit_end_utf8_byte": 13221,
+        "old_edit_start_char": 13100,
+        "old_edit_start_utf8_byte": 13100,
+        "old_line_count": 2,
+        "old_start_line": 352
+      },
+      "identity": {
+        "child": "fac630379d31baaa1667894c2b5613304285a4bb",
+        "hunk_ordinal": 1,
+        "parent": "5512a6688193758a24ef0b6825217030da9fed21",
+        "path": "src/flask/helpers.py",
+        "repo": "flask"
+      },
+      "path": "src/flask/helpers.py",
+      "repository_rank": 0,
+      "selection_checks": {
+        "A_hash_globally_unique": true,
+        "B_hash_globally_unique": true,
+        "at_most_three_cases_per_path": true,
+        "one_case_per_commit": true
+      },
+      "selection_score": "1c9064a152ea68d65f2590a353b25d6950b710262ef4c4f4eaa25ff52dbb7f7f",
+      "token_geometry": {
+        "b": 64,
+        "l": 512,
+        "maximum_model_input_position_id": 2622,
+        "maximum_predicted_position_id": 2623,
+        "n": 2048,
+        "new_edit_start_token": 3153,
+        "new_hunk_overlap_token_count": 38,
+        "new_hunk_overlap_tokens_in_first_b": 20,
+        "new_token_count": 7772,
+        "old_edit_start_token": 3153,
+        "old_token_count": 7745,
+        "old_window_start_token": 2129,
+        "old_window_tokens": 2027,
+        "source_start": 523,
+        "target_start": 2048
+      },
+      "token_hashes": {
+        "A": "cb535b88357ecd381da628b281955022b058f21a4ab325785bc2f24fd42955fc",
+        "B": "a0b67616d785db46289dd2a6e483080d7aee01437395b4e5dd61dd7460fde964",
+        "new_full_file": "9526de1c22c2f24640ca84aaa610c8fb759aabc2ba396343127eaa26a00e9b99",
+        "new_full_file_offsets": "948c3e33796f03801076cd4e905432c18fc575ea84acdf253d950d07b4233909",
+        "new_hunk": "94c8b6a1072f6e0931cdc9eab7c56e03210f69940f3c86ade6723a61cd302216",
+        "old_full_file": "3e03213622ee2f3124fdd19ac51f8549b57b9c0bf2af7d30c23320e4feb7ccae",
+        "old_full_file_offsets": "ca2c88777614af40ba6687eb4e1a620c4e985e1cafe7c67bbda5929863c42bf0",
+        "old_hunk": "83764dae2854ed09650a7bf9e7c45a848f0b7a46478e63b9e60a689fa287accb",
+        "old_window": "6b06e78fbb538c5c0174dfc21e7a66f7129f7cc31dffa7601dc138a803f82952",
+        "prefix": "8d8ee0c2775ab15542cc3a3d1a23a16bf09333a9936dd5a0483b0977ed684d11",
+        "source_header": "5c441bdfa90770a7924dab475b7e4824c38ff700441f6f0d4c45fda7a96e5946",
+        "target_header": "e311ae1cc9cc259154487b6f3d01ea7eced39e73e086874e7dddea78d2936354"
+      }
+    },
+    {
+      "blobs": {
+        "after": {
+          "bytes": 87620,
+          "mode": "100644",
+          "oid": "3b6b38d8ad7f32af70edfead740af1aa313b76f3",
+          "sha256": "86ddd0c7d53dcf4235a947cba12edb62125cb9b76993e8b9e1e1eadfb2c394df"
+        },
+        "before": {
+          "bytes": 87594,
+          "mode": "100644",
+          "oid": "bd90a24bd239f513cb19049650e9f7de94a69409",
+          "sha256": "02abad6a44a302751bbc8ed878c5398cfef801c9c7971a0476c6d7cc0f7e9c5a"
+        }
+      },
+      "candidate_record_sha256": "15e076c54d76327795955058d2dcf097c0a2206f6d69bd1dc66ac32fdb01abe5",
+      "case_id": "flask-01-283b06b5b517",
+      "checks": {
+        "at_least_eight_B_tokens_overlap_new_hunk": true,
+        "copied_span_equal": true,
+        "copied_span_occurrences_in_prefix": 1,
+        "copied_span_unique_in_prefix": true,
+        "edit_boundary_is_first_token_divergence": true,
+        "first_divergent_token_overlaps_new_hunk": true,
+        "full_file_fast_offset_mappings_valid": true,
+        "no_special_tokens": true,
+        "source_prefix_tokens_inside_window": 512,
+        "source_span_wholly_inside_old_window": true
+      },
+      "commit_timestamp_unix": 1682953825,
+      "global_index": 1,
+      "hunk": {
+        "hunk_ordinal": 1,
+        "new_edit_end_char": 73492,
+        "new_edit_end_utf8_byte": 73492,
+        "new_edit_start_char": 73427,
+        "new_edit_start_utf8_byte": 73427,
+        "new_line_count": 1,
+        "new_start_line": 1855,
+        "old_edit_end_char": 73466,
+        "old_edit_end_utf8_byte": 73466,
+        "old_edit_start_char": 73427,
+        "old_edit_start_utf8_byte": 73427,
+        "old_line_count": 1,
+        "old_start_line": 1855
+      },
+      "identity": {
+        "child": "9532cba45d2339e90ebf04f178b1e4f2064e7328",
+        "hunk_ordinal": 1,
+        "parent": "0bc7356ce1ae11e633426902aba76d525f4523da",
+        "path": "src/flask/app.py",
+        "repo": "flask"
+      },
+      "path": "src/flask/app.py",
+      "repository_rank": 1,
+      "selection_checks": {
+        "A_hash_globally_unique": true,
+        "B_hash_globally_unique": true,
+        "at_most_three_cases_per_path": true,
+        "one_case_per_commit": true
+      },
+      "selection_score": "283b06b5b51790949308daf9b8e7c13492ef98e103599b741ee77f1edd21b69b",
+      "token_geometry": {
+        "b": 64,
+        "l": 512,
+        "maximum_model_input_position_id": 2622,
+        "maximum_predicted_position_id": 2623,
+        "n": 2048,
+        "new_edit_start_token": 16951,
+        "new_hunk_overlap_token_count": 20,
+        "new_hunk_overlap_tokens_in_first_b": 11,
+        "new_token_count": 20221,
+        "old_edit_start_token": 16951,
+        "old_token_count": 20211,
+        "old_window_start_token": 15927,
+        "old_window_tokens": 2027,
+        "source_start": 523,
+        "target_start": 2048
+      },
+      "token_hashes": {
+        "A": "f662a10794dcf13f44ce194e8c3d46c3689d1615abc4d0e42f9b65c6aedd31ae",
+        "B": "3220d0a4c4e57d4bcea070a5a0ac92ecfc51b72c7d5c2b574b3feb09591708f8",
+        "new_full_file": "b0beb0e5ef6ab6c0d2be012841123e43c1c40b419057710f6989ac7614f3c026",
+        "new_full_file_offsets": "48c7bdc0e64f2e5166905e9734c89250182e7a81c80b848a96158682c043c83a",
+        "new_hunk": "588473d939dfc67cfd80d366450d0e0f6339de28f70b225a6c00755c72e966be",
+        "old_full_file": "f21327abdec0e5c7cf3d497f5ff663d534537190088c3e9eac225dc98e8a2b11",
+        "old_full_file_offsets": "b6609526c419b820925d079392a36e30837b22a89ef8d80d10809e9fb811e382",
+        "old_hunk": "193acb39b84a635b91b1c04ce5b382cc9b72617b7982fc75688df800ddeb1ab4",
+        "old_window": "9a1dd3848edbb29566e3e86841e2a9c2e1694187afcff71cbede162ec8995ecd",
+        "prefix": "e4c3b8bacedfb2aaf965686d6048c29e03df1a99ffdb90166782a42b9fa8814c",
+        "source_header": "5c441bdfa90770a7924dab475b7e4824c38ff700441f6f0d4c45fda7a96e5946",
+        "target_header": "e311ae1cc9cc259154487b6f3d01ea7eced39e73e086874e7dddea78d2936354"
+      }
+    },
+    {
+      "blobs": {
+        "after": {
+          "bytes": 41818,
+          "mode": "100644",
+          "oid": "42c9e0dc20001125fbc132b844f60acbc6ccb987",
+          "sha256": "9f31c92de25a892dd975de0545665155b37a40d75f6569ecf864f5d8d072f0c7"
+        },
+        "before": {
+          "bytes": 41932,
+          "mode": "100644",
+          "oid": "07c59b28e1ee08ab39d6a84a7dd2c331351107db",
+          "sha256": "3a8c74a14639e0a9d7eada718f88b142518f6905249fd631f8f1efe397c2b883"
+        }
+      },
+      "candidate_record_sha256": "0c6735de5d7c87acda3d0284dd2fe508a1c643233e212ed4e8f3b2b040cdf7fa",
+      "case_id": "flask-02-289c2e16ee67",
+      "checks": {
+        "at_least_eight_B_tokens_overlap_new_hunk": true,
+        "copied_span_equal": true,
+        "copied_span_occurrences_in_prefix": 1,
+        "copied_span_unique_in_prefix": true,
+        "edit_boundary_is_first_token_divergence": true,
+        "first_divergent_token_overlaps_new_hunk": true,
+        "full_file_fast_offset_mappings_valid": true,
+        "no_special_tokens": true,
+        "source_prefix_tokens_inside_window": 512,
+        "source_span_wholly_inside_old_window": true
+      },
+      "commit_timestamp_unix": 1586030234,
+      "global_index": 2,
+      "hunk": {
+        "hunk_ordinal": 1,
+        "new_edit_end_char": 7521,
+        "new_edit_end_utf8_byte": 7521,
+        "new_edit_start_char": 7492,
+        "new_edit_start_utf8_byte": 7492,
+        "new_line_count": 1,
+        "new_start_line": 224,
+        "old_edit_end_char": 7569,
+        "old_edit_end_utf8_byte": 7569,
+        "old_edit_start_char": 7492,
+        "old_edit_start_utf8_byte": 7492,
+        "old_line_count": 1,
+        "old_start_line": 224
+      },
+      "identity": {
+        "child": "171aabc87dd8bff0367d0555c8be6105b00c22ce",
+        "hunk_ordinal": 1,
+        "parent": "f2f027d1fbc12f3ff24f3e471e11ac56e1a5d869",
+        "path": "src/flask/helpers.py",
+        "repo": "flask"
+      },
+      "path": "src/flask/helpers.py",
+      "repository_rank": 2,
+      "selection_checks": {
+        "A_hash_globally_unique": true,
+        "B_hash_globally_unique": true,
+        "at_most_three_cases_per_path": true,
+        "one_case_per_commit": true
+      },
+      "selection_score": "289c2e16ee67b1fe11e8acaaff361de003e8aa678258765ac7a38dd4d6ab0782",
+      "token_geometry": {
+        "b": 64,
+        "l": 512,
+        "maximum_model_input_position_id": 2622,
+        "maximum_predicted_position_id": 2623,
+        "n": 2048,
+        "new_edit_start_token": 1766,
+        "new_hunk_overlap_token_count": 10,
+        "new_hunk_overlap_tokens_in_first_b": 9,
+        "new_token_count": 9974,
+        "old_edit_start_token": 1766,
+        "old_token_count": 10006,
+        "old_window_start_token": 742,
+        "old_window_tokens": 2027,
+        "source_start": 523,
+        "target_start": 2048
+      },
+      "token_hashes": {
+        "A": "2d16667a1217ff9fdd0a772bea431390f5f614b53bcc137848afd913cdb8e251",
+        "B": "3ccdaca76d7a2d5ac26d5aee32d40869047625d4e6d17241ac2212a731ba5836",
+        "new_full_file": "fe08f65ddeb9334207d6df448e770430c674d888549345ebb545f6dda24f695b",
+        "new_full_file_offsets": "8c3d405a3c6170fd1862a37b3d82a7f8401a96a11523b51b30401161e7bc01b5",
+        "new_hunk": "b776f114c5a70f54aacd80c329c53141e3c81629784433e6863b3bf51bf281f3",
+        "old_full_file": "c18b5c0b1cb73555b865a8b59e1b85451d0529998c3070d63f1faccb83b9ab0e",
+        "old_full_file_offsets": "ec62a519b81efb85aac73cbf69f6d9a8ebe62ca43e17d4a379fb98eae90b9e8f",
+        "old_hunk": "8a74cbb446c124dbcc3015ea11ae45faf0fa9baaf919d556fe567f89a3bed765",
+        "old_window": "c9020f137a13dc09e893fda8f072c302fe0711daf73dc56c0f2762528f18c41b",
+        "prefix": "a27c5d2b5d039c0a574ee431624536a80c3361c33bf3e63718232b9ab2591d1b",
+        "source_header": "5c441bdfa90770a7924dab475b7e4824c38ff700441f6f0d4c45fda7a96e5946",
+        "target_header": "e311ae1cc9cc259154487b6f3d01ea7eced39e73e086874e7dddea78d2936354"
+      }
+    },
+    {
+      "blobs": {
+        "after": {
+          "bytes": 41634,
+          "mode": "100644",
+          "oid": "7da5b458aa7ff525600ec84d2b214cc2577910f7",
+          "sha256": "577a06952a68719c4a326faa389afaa6da14c7292a1fedcef485e9215fbcbe1a"
+        },
+        "before": {
+          "bytes": 41619,
+          "mode": "100644",
+          "oid": "ede2dc446cf42e6fa44b4e210bc242301ee9f4b9",
+          "sha256": "39a2bcaf634944d56467f8f20564ee60b99e4509cdd64cd5ee00af849fb7a42d"
+        }
+      },
+      "candidate_record_sha256": "dcec072504e95dac85878c59157d96838974f443e8c160a43976d321a8a879fc",
+      "case_id": "flask-03-2a73985ef2d7",
+      "checks": {
+        "at_least_eight_B_tokens_overlap_new_hunk": true,
+        "copied_span_equal": true,
+        "copied_span_occurrences_in_prefix": 1,
+        "copied_span_unique_in_prefix": true,
+        "edit_boundary_is_first_token_divergence": true,
+        "first_divergent_token_overlaps_new_hunk": true,
+        "full_file_fast_offset_mappings_valid": true,
+        "no_special_tokens": true,
+        "source_prefix_tokens_inside_window": 512,
+        "source_span_wholly_inside_old_window": true
+      },
+      "commit_timestamp_unix": 1603989200,
+      "global_index": 3,
+      "hunk": {
+        "hunk_ordinal": 1,
+        "new_edit_end_char": 8716,
+        "new_edit_end_utf8_byte": 8716,
+        "new_edit_start_char": 8651,
+        "new_edit_start_utf8_byte": 8651,
+        "new_line_count": 1,
+        "new_start_line": 242,
+        "old_edit_end_char": 8701,
+        "old_edit_end_utf8_byte": 8701,
+        "old_edit_start_char": 8651,
+        "old_edit_start_utf8_byte": 8651,
+        "old_line_count": 1,
+        "old_start_line": 242
+      },
+      "identity": {
+        "child": "5d60cce2429e2c7e11e9acc5ea030464bf169f84",
+        "hunk_ordinal": 1,
+        "parent": "070a0c1c759e686ac03e9cdfca64b116665df6d4",
+        "path": "src/flask/helpers.py",
+        "repo": "flask"
+      },
+      "path": "src/flask/helpers.py",
+      "repository_rank": 3,
+      "selection_checks": {
+        "A_hash_globally_unique": true,
+        "B_hash_globally_unique": true,
+        "at_most_three_cases_per_path": true,
+        "one_case_per_commit": true
+      },
+      "selection_score": "2a73985ef2d7ad98d1d7cff031b381568d4fde3854bf4ee7b348526318ced29f",
+      "token_geometry": {
+        "b": 64,
+        "l": 512,
+        "maximum_model_input_position_id": 2622,
+        "maximum_predicted_position_id": 2623,
+        "n": 2048,
+        "new_edit_start_token": 2061,
+        "new_hunk_overlap_token_count": 18,
+        "new_hunk_overlap_tokens_in_first_b": 13,
+        "new_token_count": 9930,
+        "old_edit_start_token": 2061,
+        "old_token_count": 9924,
+        "old_window_start_token": 1037,
+        "old_window_tokens": 2027,
+        "source_start": 523,
+        "target_start": 2048
+      },
+      "token_hashes": {
+        "A": "b38b7b28c220f6107222cdcd81b77c62104c44e4b4e8547a1cf335374bd98966",
+        "B": "9a1f0adde162f0ae6ee6cbab3d1bd78623411a0423a116775a873c3d8420fd9b",
+        "new_full_file": "b622f29eaf7922e970ff3ebbf57efde63697f54ea01aa80354f434e417bc7bed",
+        "new_full_file_offsets": "305baaf21d5a71c08e9e19935b2681020bf5f350e9dc65544450e0f6e6d55cc2",
+        "new_hunk": "35fb75c1b88aaea7119433b2f83a3ea6815832316fc25104a15c320260159ed6",
+        "old_full_file": "56997d6db6221e1a24b2335cf548dc95814c67b27037844e77114059e6f65c10",
+        "old_full_file_offsets": "2f2bc25afdd75e384866bfa2a1e9e300ed04deb57671ea17cc75bde8a3d2927a",
+        "old_hunk": "4827c5378a2261a0721a1c8106e0da5bf17118fab73d0d5038fd683f7e03976d",
+        "old_window": "1e755336f1a2c265342f75d696798596deab3ae6d6d95042ff02ac7db0f601f6",
+        "prefix": "0bbbb96ff1ee061a01e5fee6bfb1153b48a57ae6db7d8875d144d249dba566bf",
+        "source_header": "5c441bdfa90770a7924dab475b7e4824c38ff700441f6f0d4c45fda7a96e5946",
+        "target_header": "e311ae1cc9cc259154487b6f3d01ea7eced39e73e086874e7dddea78d2936354"
+      }
+    },
+    {
+      "blobs": {
+        "after": {
+          "bytes": 91644,
+          "mode": "100644",
+          "oid": "736061b94434aed4df21aeadc08a276359448cc1",
+          "sha256": "94eac56acba8e18afc79310946136ca34ac968e24cb0c38d32f33726e40e4b1d"
+        },
+        "before": {
+          "bytes": 91215,
+          "mode": "100644",
+          "oid": "8726a6e8144ceffb986c3b7c1da76bda30d0aef6",
+          "sha256": "6a22715ce3e54db51c837b9dcb7b18c429e2fb5fc406c311205f57bf546eb859"
+        }
+      },
+      "candidate_record_sha256": "d51dc45cf57d56af9bfefdeeeef7e92c34682cf56eed228a8b74ae9105f13565",
+      "case_id": "flask-04-2a862997946b",
+      "checks": {
+        "at_least_eight_B_tokens_overlap_new_hunk": true,
+        "copied_span_equal": true,
+        "copied_span_occurrences_in_prefix": 1,
+        "copied_span_unique_in_prefix": true,
+        "edit_boundary_is_first_token_divergence": true,
+        "first_divergent_token_overlaps_new_hunk": true,
+        "full_file_fast_offset_mappings_valid": true,
+        "no_special_tokens": true,
+        "source_prefix_tokens_inside_window": 142,
+        "source_span_wholly_inside_old_window": true
+      },
+      "commit_timestamp_unix": 1657141520,
+      "global_index": 4,
+      "hunk": {
+        "hunk_ordinal": 1,
+        "new_edit_end_char": 3056,
+        "new_edit_end_utf8_byte": 3056,
+        "new_edit_start_char": 2528,
+        "new_edit_start_utf8_byte": 2528,
+        "new_line_count": 11,
+        "new_start_line": 77,
+        "old_edit_end_char": 2528,
+        "old_edit_end_utf8_byte": 2528,
+        "old_edit_start_char": 2528,
+        "old_edit_start_utf8_byte": 2528,
+        "old_line_count": 0,
+        "old_start_line": 76
+      },
+      "identity": {
+        "child": "9b44bf2818d8e3cde422ad7f43fb33dfc6737289",
+        "hunk_ordinal": 1,
+        "parent": "d7482cd765351e7495bfce45f9fb55732e91ab3a",
+        "path": "src/flask/app.py",
+        "repo": "flask"
+      },
+      "path": "src/flask/app.py",
+      "repository_rank": 4,
+      "selection_checks": {
+        "A_hash_globally_unique": true,
+        "B_hash_globally_unique": true,
+        "at_most_three_cases_per_path": true,
+        "one_case_per_commit": true
+      },
+      "selection_score": "2a862997946b2f4529f2306e9a450a781f18b91b6264d7ab55485f78be77b11f",
+      "token_geometry": {
+        "b": 64,
+        "l": 512,
+        "maximum_model_input_position_id": 2622,
+        "maximum_predicted_position_id": 2623,
+        "n": 2048,
+        "new_edit_start_token": 654,
+        "new_hunk_overlap_token_count": 180,
+        "new_hunk_overlap_tokens_in_first_b": 64,
+        "new_token_count": 21313,
+        "old_edit_start_token": 654,
+        "old_token_count": 21151,
+        "old_window_start_token": 0,
+        "old_window_tokens": 2027,
+        "source_start": 153,
+        "target_start": 2048
+      },
+      "token_hashes": {
+        "A": "b660162cede0e79e520a76b2d66a8893b56f89800d79effd04db42eea0b7734b",
+        "B": "147e6112c3396318790f3a365f0b04905c4bd42637c75111da4c584ff175bba1",
+        "new_full_file": "de4bd14786c9474777e82f830f2cff95b325ddc9b93a1a79fedb1d95a8572411",
+        "new_full_file_offsets": "4610f07193ba87f5701ac62f9ecd719620fabfebab6f6837688a891f5b6ad04e",
+        "new_hunk": "e84a36b00233564778730240c11dc3ad19833b39faad320c7206041dcdcccdf7",
+        "old_full_file": "46bd491cc90263c7f2ea55dce2b2247d4cea2875e185201eff208bae2d4d90a5",
+        "old_full_file_offsets": "a1de243c70355932a5685eae62eed4d1a9f3302d8b7cd27e4ff50d47af422487",
+        "old_hunk": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "old_window": "72de1c66c4f4d222bf2af781938b78df07e2e596e773a64a38c2c830e5a40b75",
+        "prefix": "f4a5c274ef719b9b6c5a6d5a815abd64ab725bd5783cba268d22fe934c1286df",
+        "source_header": "5c441bdfa90770a7924dab475b7e4824c38ff700441f6f0d4c45fda7a96e5946",
+        "target_header": "e311ae1cc9cc259154487b6f3d01ea7eced39e73e086874e7dddea78d2936354"
+      }
+    },
+    {
+      "blobs": {
+        "after": {
+          "bytes": 99029,
+          "mode": "100644",
+          "oid": "ce4dcf6a7d83b9c858e5b2268897149e53489f78",
+          "sha256": "8be6a978102d12d701e970684aa6f6e4449cc42277ad9919a258e72f3c0aefe4"
+        },
+        "before": {
+          "bytes": 99025,
+          "mode": "100644",
+          "oid": "db442c9edfec4a02fafbd2f3751dba5f0fde1971",
+          "sha256": "55f05c1a6115bde31c49a8e45260d70843af01dfb6988049df9e4a89cbd0e201"
+        }
+      },
+      "candidate_record_sha256": "b8cb65fc939ffa1a2eeed8080f8f02fab778204ca0aa17d4e0e633f255e179f0",
+      "case_id": "flask-05-30282e6771fb",
+      "checks": {
+        "at_least_eight_B_tokens_overlap_new_hunk": true,
+        "copied_span_equal": true,
+        "copied_span_occurrences_in_prefix": 1,
+        "copied_span_unique_in_prefix": true,
+        "edit_boundary_is_first_token_divergence": true,
+        "first_divergent_token_overlaps_new_hunk": true,
+        "full_file_fast_offset_mappings_valid": true,
+        "no_special_tokens": true,
+        "source_prefix_tokens_inside_window": 604,
+        "source_span_wholly_inside_old_window": true
+      },
+      "commit_timestamp_unix": 1663502027,
+      "global_index": 5,
+      "hunk": {
+        "hunk_ordinal": 1,
+        "new_edit_end_char": 95107,
+        "new_edit_end_utf8_byte": 95107,
+        "new_edit_start_char": 95059,
+        "new_edit_start_utf8_byte": 95059,
+        "new_line_count": 1,
+        "new_start_line": 2451,
+        "old_edit_end_char": 95103,
+        "old_edit_end_utf8_byte": 95103,
+        "old_edit_start_char": 95059,
+        "old_edit_start_utf8_byte": 95059,
+        "old_line_count": 1,
+        "old_start_line": 2451
+      },
+      "identity": {
+        "child": "0d8c8ba71bc6362e6ea9af08146dc97e1a0a8abc",
+        "hunk_ordinal": 1,
+        "parent": "9c3deeee963e62dfb60c9343fad4ec2ec752fdba",
+        "path": "src/flask/app.py",
+        "repo": "flask"
+      },
+      "path": "src/flask/app.py",
+      "repository_rank": 5,
+      "selection_checks": {
+        "A_hash_globally_unique": true,
+        "B_hash_globally_unique": true,
+        "at_most_three_cases_per_path": true,
+        "one_case_per_commit": true
+      },
+      "selection_score": "30282e6771fb8f265602429d1f3c03d2a37f7b6652ddd5510d4599a6edb89bf0",
+      "token_geometry": {
+        "b": 64,
+        "l": 512,
+        "maximum_model_input_position_id": 2622,
+        "maximum_predicted_position_id": 2623,
+        "n": 2048,
+        "new_edit_start_token": 22261,
+        "new_hunk_overlap_token_count": 13,
+        "new_hunk_overlap_tokens_in_first_b": 11,
+        "new_token_count": 23174,
+        "old_edit_start_token": 22261,
+        "old_token_count": 23172,
+        "old_window_start_token": 21145,
+        "old_window_tokens": 2027,
+        "source_start": 615,
+        "target_start": 2048
+      },
+      "token_hashes": {
+        "A": "2e39e0b8b2d8712fc0bc080e1204834731cd096afed9cf6a85c0c204fd614196",
+        "B": "a0abb31d0ada73a8f8a9c5ccf00ccf1b0165f9512da864929eddd77678de242b",
+        "new_full_file": "6dfa571d8164689153644bdcba2bfa1e982991e6dd1ded268e3545510652deb4",
+        "new_full_file_offsets": "ba7410a61866871883fa5533e7864aba826ca6fbd965ef19ec31ba13bf3049db",
+        "new_hunk": "6ac76e99f44d48eb51d9de7d42820026013e1b6fce244d15b544b39c77f5540a",
+        "old_full_file": "5f7813cf7329e31b69765fcf276f19587360eb500c73ed20888ce995944ffe6a",
+        "old_full_file_offsets": "6f8f5042b468db2a8e1fb2ea5fcdb0515d14c88d8f9f0174d92b92dbab066d64",
+        "old_hunk": "6bff050a32ee6697e7bbe81d0a25b3603820c1bfd17d85c565a84f3d82dd7103",
+        "old_window": "9d0db54b2a24c2dfcf0837335b247345704baa33bbf9b1915cf081f39f1a5d34",
+        "prefix": "854b60968ac2fe86f56a00eb554b0d14ebfff13f092995a1eeafc9ce9de4c3c0",
+        "source_header": "5c441bdfa90770a7924dab475b7e4824c38ff700441f6f0d4c45fda7a96e5946",
+        "target_header": "e311ae1cc9cc259154487b6f3d01ea7eced39e73e086874e7dddea78d2936354"
+      }
+    },
+    {
+      "blobs": {
+        "after": {
+          "bytes": 17871,
+          "mode": "100644",
+          "oid": "8876efd04f0552fb5db315701abfcbcedcfeb447",
+          "sha256": "f5dc68b770d053d093f0871157121e1551aa1a13e02426a6ce79988a1994ff9b"
+        },
+        "before": {
+          "bytes": 17336,
+          "mode": "100644",
+          "oid": "ac1422c738f15b40d7bf0c12e67c3ee35d428863",
+          "sha256": "71236ca2b016d09a009b535c85b5e84e5ba58a155175fb4f3c8b2edfb24ea705"
+        }
+      },
+      "candidate_record_sha256": "dfbc4b4dea58fa8a4d69e36b483a0b1f0a5e74fb376a5975a0035df63b853260",
+      "case_id": "flask-06-49194df6b8b0",
+      "checks": {
+        "at_least_eight_B_tokens_overlap_new_hunk": true,
+        "copied_span_equal": true,
+        "copied_span_occurrences_in_prefix": 1,
+        "copied_span_unique_in_prefix": true,
+        "edit_boundary_is_first_token_divergence": true,
+        "first_divergent_token_overlaps_new_hunk": true,
+        "full_file_fast_offset_mappings_valid": true,
+        "no_special_tokens": true,
+        "source_prefix_tokens_inside_window": 512,
+        "source_span_wholly_inside_old_window": true
+      },
+      "commit_timestamp_unix": 1771518948,
+      "global_index": 6,
+      "hunk": {
+        "hunk_ordinal": 1,
+        "new_edit_end_char": 12567,
+        "new_edit_end_utf8_byte": 12567,
+        "new_edit_start_char": 12440,
+        "new_edit_start_utf8_byte": 12440,
+        "new_line_count": 2,
+        "new_start_line": 380,
+        "old_edit_end_char": 12742,
+        "old_edit_end_utf8_byte": 12742,
+        "old_edit_start_char": 12440,
+        "old_edit_start_utf8_byte": 12440,
+        "old_line_count": 6,
+        "old_start_line": 380
+      },
+      "identity": {
+        "child": "a411a2434b09d9cbaa4074232b2c247d591bb655",
+        "hunk_ordinal": 1,
+        "parent": "daca74d93a0edc458e618136de7d14803f06bc28",
+        "path": "src/flask/ctx.py",
+        "repo": "flask"
+      },
+      "path": "src/flask/ctx.py",
+      "repository_rank": 6,
+      "selection_checks": {
+        "A_hash_globally_unique": true,
+        "B_hash_globally_unique": true,
+        "at_most_three_cases_per_path": true,
+        "one_case_per_commit": true
+      },
+      "selection_score": "49194df6b8b0a43e2bfd3f83040ebfe0dff4093526933e3d1f9c1b359b97e3f8",
+      "token_geometry": {
+        "b": 64,
+        "l": 512,
+        "maximum_model_input_position_id": 2622,
+        "maximum_predicted_position_id": 2623,
+        "n": 2048,
+        "new_edit_start_token": 2980,
+        "new_hunk_overlap_token_count": 30,
+        "new_hunk_overlap_tokens_in_first_b": 29,
+        "new_token_count": 4254,
+        "old_edit_start_token": 2980,
+        "old_token_count": 4151,
+        "old_window_start_token": 1956,
+        "old_window_tokens": 2027,
+        "source_start": 523,
+        "target_start": 2048
+      },
+      "token_hashes": {
+        "A": "d1790814d97ca10b476fe9d08555329b7624863d13ffa11206d55fd769679dd5",
+        "B": "bec6988cc9117d82711dcb5ad4b05e28d22da984db2c37a021512d1fda9951cd",
+        "new_full_file": "f4fb46afe8f38d7f1f735da52e57d2811f3c69fab4d2cb17c7be890590994cee",
+        "new_full_file_offsets": "e22c08a83717a326bb9c5635ea184204008114e4b7583c0ad107ff51f313415b",
+        "new_hunk": "dd9faf254c3ca55fa2aa12ceac00be6c1c179750584fb8016e5edc09b784b77d",
+        "old_full_file": "9b175538d4da0f5152dbeb40ea3685c1d538f28cce625f8c03be6b81d73ad614",
+        "old_full_file_offsets": "82fb5d54648e2fe773a7c7f06de6b32aff93f3001bc4dd147902c2df33036515",
+        "old_hunk": "2413e88d3b04ee38f20b7663b0954761fe133bbd516a35416a4295e97dca127c",
+        "old_window": "bc52a1dcbf1608e58f7e7a99dd6415666a8dfa7dac3b0c18173efc4d59dcf75c",
+        "prefix": "31582060380fb3b98667035fa9b8f48665fffba877c9cb9d953148a4e3a53cc1",
+        "source_header": "5c441bdfa90770a7924dab475b7e4824c38ff700441f6f0d4c45fda7a96e5946",
+        "target_header": "e311ae1cc9cc259154487b6f3d01ea7eced39e73e086874e7dddea78d2936354"
+      }
+    },
+    {
+      "blobs": {
+        "after": {
+          "bytes": 32768,
+          "mode": "100644",
+          "oid": "76966521fe85b98cc8a24b5faaea2e9425293af2",
+          "sha256": "f0ebc5722bc4df0a185e89c7ff22152aac8b97dc0f50085e09a3fc0fc03f8e7c"
+        },
+        "before": {
+          "bytes": 32786,
+          "mode": "100644",
+          "oid": "42eabcfc10ca7be3a6541c6353ba64a5a66ea481",
+          "sha256": "f931aa0f114f32001bc7368fcc72e61da85b116a19cc9a189d7f7f4c80fbded7"
+        }
+      },
+      "candidate_record_sha256": "4b0d5ac1d6c7d643c5c7eb292ac738ca3a1aeef55e04e807c3a9c8b995be605b",
+      "case_id": "flask-07-783b482854a5",
+      "checks": {
+        "at_least_eight_B_tokens_overlap_new_hunk": true,
+        "copied_span_equal": true,
+        "copied_span_occurrences_in_prefix": 1,
+        "copied_span_unique_in_prefix": true,
+        "edit_boundary_is_first_token_divergence": true,
+        "first_divergent_token_overlaps_new_hunk": true,
+        "full_file_fast_offset_mappings_valid": true,
+        "no_special_tokens": true,
+        "source_prefix_tokens_inside_window": 512,
+        "source_span_wholly_inside_old_window": true
+      },
+      "commit_timestamp_unix": 1632330756,
+      "global_index": 7,
+      "hunk": {
+        "hunk_ordinal": 1,
+        "new_edit_end_char": 22456,
+        "new_edit_end_utf8_byte": 22456,
+        "new_edit_start_char": 22236,
+        "new_edit_start_utf8_byte": 22236,
+        "new_line_count": 4,
+        "new_start_line": 592,
+        "old_edit_end_char": 22474,
+        "old_edit_end_utf8_byte": 22474,
+        "old_edit_start_char": 22236,
+        "old_edit_start_utf8_byte": 22236,
+        "old_line_count": 4,
+        "old_start_line": 592
+      },
+      "identity": {
+        "child": "aa1d34dc51fc63dabc46f388822ba73b15d3ef97",
+        "hunk_ordinal": 1,
+        "parent": "24aab7a08d0b3f40d9fc9e49706854ef8be7a05f",
+        "path": "src/flask/scaffold.py",
+        "repo": "flask"
+      },
+      "path": "src/flask/scaffold.py",
+      "repository_rank": 7,
+      "selection_checks": {
+        "A_hash_globally_unique": true,
+        "B_hash_globally_unique": true,
+        "at_most_three_cases_per_path": true,
+        "one_case_per_commit": true
+      },
+      "selection_score": "783b482854a5562cd5fa88da3ec462f7866575f4c2f56ca0b6d88c8daaea422c",
+      "token_geometry": {
+        "b": 64,
+        "l": 512,
+        "maximum_model_input_position_id": 2622,
+        "maximum_predicted_position_id": 2623,
+        "n": 2048,
+        "new_edit_start_token": 5292,
+        "new_hunk_overlap_token_count": 41,
+        "new_hunk_overlap_tokens_in_first_b": 32,
+        "new_token_count": 7763,
+        "old_edit_start_token": 5292,
+        "old_token_count": 7766,
+        "old_window_start_token": 4268,
+        "old_window_tokens": 2027,
+        "source_start": 523,
+        "target_start": 2048
+      },
+      "token_hashes": {
+        "A": "088a19e7f6db3e2d9ae6e3e17f1782342b6a31b5664b39d4533b8571d50fff24",
+        "B": "8f46aad551cbab5d14800589ef0211f699112af9012b46c17b512ec03f11b44a",
+        "new_full_file": "a27e79d97cca69c0a68cbc3b79dfdebbe98ee1bafb4357a2cbe78cf373e96a96",
+        "new_full_file_offsets": "ba83f02276ccd577b4c9644f8cc77232d3bcdbfb16a3d8a5e57964c8de126f8c",
+        "new_hunk": "683f55bc9805ffc5e00a4491327d17028d5afdc48664f2c3081cf95f70c89ca3",
+        "old_full_file": "69bac8ed6eee5e698c85305302e43b27b9feb81d62c6eb04482d694bb1cf4dfc",
+        "old_full_file_offsets": "808d0280627a65fb74ff0ac5d6a94164f32071aab869dacb45f9a22f57f50c9a",
+        "old_hunk": "3ed01a4ee4f7a1f99d110488c296fabf47e4c69d363c2cc59ebddc906d003487",
+        "old_window": "52666dfb472d92c17199ba37b4de833a617a3744a0be0ef14cae8b41520b6137",
+        "prefix": "dcd69be85668746d535a6935cf7578dddfa214e5aed7fa0b02a5affc14c3038e",
+        "source_header": "5c441bdfa90770a7924dab475b7e4824c38ff700441f6f0d4c45fda7a96e5946",
+        "target_header": "e311ae1cc9cc259154487b6f3d01ea7eced39e73e086874e7dddea78d2936354"
+      }
+    },
+    {
+      "blobs": {
+        "after": {
+          "bytes": 14851,
+          "mode": "100644",
+          "oid": "ca2844944cbfaec5a19757cb50f80da3098a796f",
+          "sha256": "64e1845ae163b02224def9be0bda4b304d1ee2c69e064786a6bdad4d2bde9923"
+        },
+        "before": {
+          "bytes": 14851,
+          "mode": "100644",
+          "oid": "84d739eca883e6b0c7f796a83fee7a05d9ac0994",
+          "sha256": "757d602cd9230251a7c8a229ad07b85a48da6101ca91b48423768a4c7ead43e7"
+        }
+      },
+      "candidate_record_sha256": "ba088968e822bae883d7979ebe7f47478ef13ae3bc93d8656a00d7f4472f633a",
+      "case_id": "flask-08-83e261b3758b",
+      "checks": {
+        "at_least_eight_B_tokens_overlap_new_hunk": true,
+        "copied_span_equal": true,
+        "copied_span_occurrences_in_prefix": 1,
+        "copied_span_unique_in_prefix": true,
+        "edit_boundary_is_first_token_divergence": true,
+        "first_divergent_token_overlaps_new_hunk": true,
+        "full_file_fast_offset_mappings_valid": true,
+        "no_special_tokens": true,
+        "source_prefix_tokens_inside_window": 512,
+        "source_span_wholly_inside_old_window": true
+      },
+      "commit_timestamp_unix": 1658759717,
+      "global_index": 8,
+      "hunk": {
+        "hunk_ordinal": 1,
+        "new_edit_end_char": 6703,
+        "new_edit_end_utf8_byte": 6703,
+        "new_edit_start_char": 6658,
+        "new_edit_start_utf8_byte": 6658,
+        "new_line_count": 1,
+        "new_start_line": 216,
+        "old_edit_end_char": 6699,
+        "old_edit_end_utf8_byte": 6699,
+        "old_edit_start_char": 6658,
+        "old_edit_start_utf8_byte": 6658,
+        "old_line_count": 1,
+        "old_start_line": 216
+      },
+      "identity": {
+        "child": "095651be9eec58ddb0c2eb6158318b1c703c67c5",
+        "hunk_ordinal": 1,
+        "parent": "02a08512527f997e43d1c01d03d4d473cab3b239",
+        "path": "src/flask/ctx.py",
+        "repo": "flask"
+      },
+      "path": "src/flask/ctx.py",
+      "repository_rank": 8,
+      "selection_checks": {
+        "A_hash_globally_unique": true,
+        "B_hash_globally_unique": true,
+        "at_most_three_cases_per_path": true,
+        "one_case_per_commit": true
+      },
+      "selection_score": "83e261b3758bf794872913742d2c98a52a6d77f23ada58c6001eb3566075f187",
+      "token_geometry": {
+        "b": 64,
+        "l": 512,
+        "maximum_model_input_position_id": 2622,
+        "maximum_predicted_position_id": 2623,
+        "n": 2048,
+        "new_edit_start_token": 1594,
+        "new_hunk_overlap_token_count": 15,
+        "new_hunk_overlap_tokens_in_first_b": 10,
+        "new_token_count": 3615,
+        "old_edit_start_token": 1594,
+        "old_token_count": 3615,
+        "old_window_start_token": 570,
+        "old_window_tokens": 2027,
+        "source_start": 523,
+        "target_start": 2048
+      },
+      "token_hashes": {
+        "A": "67d6101f9ec8f42f30621c92ce10dee56b449234a99af744cbc1e85f93918bd1",
+        "B": "571ac6c73173e5d77713dd8086d9b98a5bd6045aa58c1ebb48b98f523ebf78c5",
+        "new_full_file": "3a3c6e74d027e763fc84870a51a1cf12120fb49d6b6c1e79fdde56dc3716c380",
+        "new_full_file_offsets": "3d9118393ec003103abdc0b55886621fa83e547a34c10ddd0fd73d4c2d0c5a0a",
+        "new_hunk": "760cc6b8f663fe8372440ed7dc6a398ed0ebd33c8545ee623a96342602c1e8a3",
+        "old_full_file": "b0d1215d96cb2963030ad02ce535bee8a87823f1bc9c86588520ebc9ff6cb230",
+        "old_full_file_offsets": "64ae4ab433ab2916567d1a76fc827c2ebff887918d397f10d38341eb249b3ce7",
+        "old_hunk": "f349d3ead81b918666022f9cca6c0701789e8c72c0e3cc5eae75eff83f53d81c",
+        "old_window": "e63497617959785dc2af6aa62612288e33fe97d899a6d4ab4440a5d4c6ab0a56",
+        "prefix": "efb5c96d676dcc2ba3ab28e92836defa1f99f156c5230869271746f3be77948f",
+        "source_header": "5c441bdfa90770a7924dab475b7e4824c38ff700441f6f0d4c45fda7a96e5946",
+        "target_header": "e311ae1cc9cc259154487b6f3d01ea7eced39e73e086874e7dddea78d2936354"
+      }
+    },
+    {
+      "blobs": {
+        "after": {
+          "bytes": 14305,
+          "mode": "100644",
+          "oid": "3d653956ed6a82ae19645f63ffc846953eae1046",
+          "sha256": "5790eaabe4b2ff9aae3584894b08df6a3e2560de81dde4eb106ce4f4e35e7497"
+        },
+        "before": {
+          "bytes": 14233,
+          "mode": "100644",
+          "oid": "c00ba38545ef2b59913074d6224da6c4c585dd35",
+          "sha256": "ce022d59b39ffe399434de2dacdde2c2f8d44e1020cf544c1be5ab5c54a374af"
+        }
+      },
+      "candidate_record_sha256": "ea8d20c21495b3b71a6b47a0d9dd042260f5b51d6ea045a3da72238103e77180",
+      "case_id": "flask-09-903c16c650f6",
+      "checks": {
+        "at_least_eight_B_tokens_overlap_new_hunk": true,
+        "copied_span_equal": true,
+        "copied_span_occurrences_in_prefix": 1,
+        "copied_span_unique_in_prefix": true,
+        "edit_boundary_is_first_token_divergence": true,
+        "first_divergent_token_overlaps_new_hunk": true,
+        "full_file_fast_offset_mappings_valid": true,
+        "no_special_tokens": true,
+        "source_prefix_tokens_inside_window": 1269,
+        "source_span_wholly_inside_old_window": true
+      },
+      "commit_timestamp_unix": 1604542565,
+      "global_index": 9,
+      "hunk": {
+        "hunk_ordinal": 1,
+        "new_edit_end_char": 13311,
+        "new_edit_end_utf8_byte": 13311,
+        "new_edit_start_char": 13217,
+        "new_edit_start_utf8_byte": 13217,
+        "new_line_count": 2,
+        "new_start_line": 354,
+        "old_edit_end_char": 13217,
+        "old_edit_end_utf8_byte": 13217,
+        "old_edit_start_char": 13217,
+        "old_edit_start_utf8_byte": 13217,
+        "old_line_count": 0,
+        "old_start_line": 353
+      },
+      "identity": {
+        "child": "22987b68173e9bf56cc450cb7aeb93f5480a2660",
+        "hunk_ordinal": 1,
+        "parent": "7a444c5dab97d640282ec8fc4838bef2c128273f",
+        "path": "src/flask/sessions.py",
+        "repo": "flask"
+      },
+      "path": "src/flask/sessions.py",
+      "repository_rank": 9,
+      "selection_checks": {
+        "A_hash_globally_unique": true,
+        "B_hash_globally_unique": true,
+        "at_most_three_cases_per_path": true,
+        "one_case_per_commit": true
+      },
+      "selection_score": "903c16c650f622d45975ddd38bfad8b0029883185b1daa55da5bed98a7a3a2fb",
+      "token_geometry": {
+        "b": 64,
+        "l": 512,
+        "maximum_model_input_position_id": 2622,
+        "maximum_predicted_position_id": 2623,
+        "n": 2048,
+        "new_edit_start_token": 3100,
+        "new_hunk_overlap_token_count": 31,
+        "new_hunk_overlap_tokens_in_first_b": 31,
+        "new_token_count": 3360,
+        "old_edit_start_token": 3100,
+        "old_token_count": 3346,
+        "old_window_start_token": 1319,
+        "old_window_tokens": 2027,
+        "source_start": 1280,
+        "target_start": 2048
+      },
+      "token_hashes": {
+        "A": "4c1be143f60bf2023071564858fad35fefb26c89572ac2ba689804c5c0a3e5ea",
+        "B": "333b12782449455838b77528484da976f9d9a19644c85ba6bb3bd550e06195d1",
+        "new_full_file": "e441a8350797631636e5a6ee3cc07c7cc00f66301187abaa661c2f3f6520f053",
+        "new_full_file_offsets": "897c697f8e316ca10a9c4cf8d778fb40c440a3084405536777c163eb323097db",
+        "new_hunk": "f0321b41c73c1cbb37eb724f36678661ebd8ee0d8d8334e5a2c69a47bdae6a31",
+        "old_full_file": "695a4094d4b43eeef4088848075d6882cff550fb289441ee6a75fae5157e0b70",
+        "old_full_file_offsets": "342f6491d1e28e3a67473cb3a0e4b433d2547ab4f7032ab2dd8998c7fdc7b25f",
+        "old_hunk": "bf622d97bfa897b35b2ed7ff5ca8f91b07cc4a52e64ec4d6f393a299519837ed",
+        "old_window": "23c960283a70cafb545a9f6ab22c0ff64c5e8b25d0046240a234701e4459999d",
+        "prefix": "18e8d484717966afcdce50a5a3732c2ba5385b8ee4f3bbe48427d2d56ff25d70",
+        "source_header": "5c441bdfa90770a7924dab475b7e4824c38ff700441f6f0d4c45fda7a96e5946",
+        "target_header": "e311ae1cc9cc259154487b6f3d01ea7eced39e73e086874e7dddea78d2936354"
+      }
+    },
+    {
+      "blobs": {
+        "after": {
+          "bytes": 41710,
+          "mode": "100644",
+          "oid": "ebeba1e39fc549a1e6dafc2cf74f372dc01e819c",
+          "sha256": "557962f283e48bb20604129509979803687c9bf8b43e5d0f38e8d5037a5c2131"
+        },
+        "before": {
+          "bytes": 41597,
+          "mode": "100644",
+          "oid": "c4cc028e0d5499c0eab7962294e5ad436b7908c1",
+          "sha256": "b6944d9283b4baa57e7f3bae271cf6fb029c1b4e73047d9a2760d86b5237c591"
+        }
+      },
+      "candidate_record_sha256": "61764afc2cb9c7729b3487e90f426c6fb95ad41d458b0fd73ed85b6923802c2a",
+      "case_id": "requests-00-094d1173d6ce",
+      "checks": {
+        "at_least_eight_B_tokens_overlap_new_hunk": true,
+        "copied_span_equal": true,
+        "copied_span_occurrences_in_prefix": 1,
+        "copied_span_unique_in_prefix": true,
+        "edit_boundary_is_first_token_divergence": true,
+        "first_divergent_token_overlaps_new_hunk": true,
+        "full_file_fast_offset_mappings_valid": true,
+        "no_special_tokens": true,
+        "source_prefix_tokens_inside_window": 512,
+        "source_span_wholly_inside_old_window": true
+      },
+      "commit_timestamp_unix": 1780951971,
+      "global_index": 10,
+      "hunk": {
+        "hunk_ordinal": 1,
+        "new_edit_end_char": 7050,
+        "new_edit_end_utf8_byte": 7050,
+        "new_edit_start_char": 6850,
+        "new_edit_start_utf8_byte": 6850,
+        "new_line_count": 3,
+        "new_start_line": 239,
+        "old_edit_end_char": 6937,
+        "old_edit_end_utf8_byte": 6937,
+        "old_edit_start_char": 6850,
+        "old_edit_start_utf8_byte": 6850,
+        "old_line_count": 1,
+        "old_start_line": 239
+      },
+      "identity": {
+        "child": "6f205ff422bccd5e4c4fc0b64c5f3e7df5181db6",
+        "hunk_ordinal": 1,
+        "parent": "661970d171d9c3e12e4c789c4768db647d8c4da0",
+        "path": "src/requests/models.py",
+        "repo": "requests"
+      },
+      "path": "src/requests/models.py",
+      "repository_rank": 0,
+      "selection_checks": {
+        "A_hash_globally_unique": true,
+        "B_hash_globally_unique": true,
+        "at_most_three_cases_per_path": true,
+        "one_case_per_commit": true
+      },
+      "selection_score": "094d1173d6ceeb9749d288f91adda00a559307e99296c237a642df391b6c863c",
+      "token_geometry": {
+        "b": 64,
+        "l": 512,
+        "maximum_model_input_position_id": 2622,
+        "maximum_predicted_position_id": 2623,
+        "n": 2048,
+        "new_edit_start_token": 1771,
+        "new_hunk_overlap_token_count": 41,
+        "new_hunk_overlap_tokens_in_first_b": 40,
+        "new_token_count": 10078,
+        "old_edit_start_token": 1771,
+        "old_token_count": 10059,
+        "old_window_start_token": 747,
+        "old_window_tokens": 2027,
+        "source_start": 523,
+        "target_start": 2048
+      },
+      "token_hashes": {
+        "A": "8e8fcceae503ebae7d78f63d7a184d71c6e57b7589f25b6abc89de22a33138ec",
+        "B": "d690a54cb843963374ebd8593f766b0958e83b63b1461a934de47ee849bbb89f",
+        "new_full_file": "1d9a3ef5feea9a02001fabacc5cff2a2f9c7be00d71e65f9e5a22c0f31ff7adc",
+        "new_full_file_offsets": "de74330fc6c85ed24c6a17c2f3e21794d803abbbd0cd5e28d59a4edc57694edf",
+        "new_hunk": "61a1b5a1da3f1d5abc9feec98f859ba69f76ad9c8d047415f45d0119a5777c32",
+        "old_full_file": "adda83d6d4bf6e5864ca97b3f0a8274bf6feb4caf78d01e86d02f5947f60a6ac",
+        "old_full_file_offsets": "bedbbab00925cf7d79fd4ec36c7e9af2b0ff9d6aa7fa3d07ef14413b9982f4d7",
+        "old_hunk": "d335b8653ab990b7a61331ebb4ce79e2e7f277bc46ffad936a3b5d68ed286588",
+        "old_window": "6b14f6f3e016917d6d86959afecb3abf9eee1520dfe35596bdea3b1b87133a6d",
+        "prefix": "a691b72926fe9102ad234d8fd4ff0a7ab9b5d85e6f9f28a3d9b7e5695fa336d9",
+        "source_header": "5c441bdfa90770a7924dab475b7e4824c38ff700441f6f0d4c45fda7a96e5946",
+        "target_header": "e311ae1cc9cc259154487b6f3d01ea7eced39e73e086874e7dddea78d2936354"
+      }
+    },
+    {
+      "blobs": {
+        "after": {
+          "bytes": 34050,
+          "mode": "100644",
+          "oid": "87c87a290a04cf294beae4187bebbf88be24ebd5",
+          "sha256": "5940d0a9967e5247ccb4b0a706264fc2c12041f14fa63a3067681521be3e2d30"
+        },
+        "before": {
+          "bytes": 34038,
+          "mode": "100644",
+          "oid": "74029c8f24e304343222a3de09ad2ca157dc2dfd",
+          "sha256": "71e70083f193973946e71633e242861dc9e4c589883f0684948c678290b846f7"
+        }
+      },
+      "candidate_record_sha256": "641e18546b21a70b3fc29e1a4e72b5182abe22a332e0bd392e77cc1fea3e6210",
+      "case_id": "requests-01-0e585556f488",
+      "checks": {
+        "at_least_eight_B_tokens_overlap_new_hunk": true,
+        "copied_span_equal": true,
+        "copied_span_occurrences_in_prefix": 1,
+        "copied_span_unique_in_prefix": true,
+        "edit_boundary_is_first_token_divergence": true,
+        "first_divergent_token_overlaps_new_hunk": true,
+        "full_file_fast_offset_mappings_valid": true,
+        "no_special_tokens": true,
+        "source_prefix_tokens_inside_window": 512,
+        "source_span_wholly_inside_old_window": true
+      },
+      "commit_timestamp_unix": 1778516053,
+      "global_index": 11,
+      "hunk": {
+        "hunk_ordinal": 1,
+        "new_edit_end_char": 20877,
+        "new_edit_end_utf8_byte": 20877,
+        "new_edit_start_char": 20829,
+        "new_edit_start_utf8_byte": 20829,
+        "new_line_count": 1,
+        "new_start_line": 570,
+        "old_edit_end_char": 20865,
+        "old_edit_end_utf8_byte": 20865,
+        "old_edit_start_char": 20829,
+        "old_edit_start_utf8_byte": 20829,
+        "old_line_count": 1,
+        "old_start_line": 570
+      },
+      "identity": {
+        "child": "b684dcb9bbf3aa557d1238e72062c4a29737dd1c",
+        "hunk_ordinal": 1,
+        "parent": "dc9dbdfb3434c6e58d48fd102f93e5342308817e",
+        "path": "src/requests/sessions.py",
+        "repo": "requests"
+      },
+      "path": "src/requests/sessions.py",
+      "repository_rank": 1,
+      "selection_checks": {
+        "A_hash_globally_unique": true,
+        "B_hash_globally_unique": true,
+        "at_most_three_cases_per_path": true,
+        "one_case_per_commit": true
+      },
+      "selection_score": "0e585556f4883523e14078b98aa658ef292ce624da5749e4139a666ff093aa3d",
+      "token_geometry": {
+        "b": 64,
+        "l": 512,
+        "maximum_model_input_position_id": 2622,
+        "maximum_predicted_position_id": 2623,
+        "n": 2048,
+        "new_edit_start_token": 5051,
+        "new_hunk_overlap_token_count": 16,
+        "new_hunk_overlap_tokens_in_first_b": 8,
+        "new_token_count": 8193,
+        "old_edit_start_token": 5051,
+        "old_token_count": 8190,
+        "old_window_start_token": 4027,
+        "old_window_tokens": 2027,
+        "source_start": 523,
+        "target_start": 2048
+      },
+      "token_hashes": {
+        "A": "7bfd2c9ea2ea6a607a2b8e039232fff19afd5087a7d47315381a186749ec7edb",
+        "B": "72d14ecfe6a586fb25e80479db2e9a6eba9cc133a72dea25c3b08c62ad7f49e2",
+        "new_full_file": "6237429f32cc181dafa3ce38e9c6d1589d080a4b870e7bd3879857ed7fa3fedb",
+        "new_full_file_offsets": "99e430bc9eba9999ac55a55bf6bba67d0fc652a0ad710ed37b1196830548cca6",
+        "new_hunk": "06a9fb45bfbac5cba4b57d24b2019b047a2c8ff8200f0b80d49f07ef267a2438",
+        "old_full_file": "5878aa3bc4c9590a2a1f97cf266bbfb107ba971f2530901fa67970c6229f7ffe",
+        "old_full_file_offsets": "d08f00fea28659ffdfe6d174e0cd30e0a33937ab7db4a2675faa009a5992514c",
+        "old_hunk": "19342efdc35e539456d57ed1b31fe746bf54e8b2ee35d0c1ad1bbcbb505ea0e5",
+        "old_window": "292396f0e209eb19f4fc4bed62c743f74badf043431a3f4f48fcecc5e277ca8d",
+        "prefix": "80831616eeed0b11f83eb3c594fbc9901f1fd5acb4f9b2c66573ba73f6a49de0",
+        "source_header": "5c441bdfa90770a7924dab475b7e4824c38ff700441f6f0d4c45fda7a96e5946",
+        "target_header": "e311ae1cc9cc259154487b6f3d01ea7eced39e73e086874e7dddea78d2936354"
+      }
+    },
+    {
+      "blobs": {
+        "after": {
+          "bytes": 33213,
+          "mode": "100644",
+          "oid": "8ab55852cc2188c53f08462ec4319c97fa49f04b",
+          "sha256": "5aa53ceab677c2f842fad42359c8ed1ff1c4299c1607789609957a496e4311d4"
+        },
+        "before": {
+          "bytes": 33498,
+          "mode": "100644",
+          "oid": "8a307ca8a090f4fc55ef32809338042e4c667fd8",
+          "sha256": "0bb8547d40a06946e8bc7845cee17e80c72123c08ae8f4343f5929baeb4c81a1"
+        }
+      },
+      "candidate_record_sha256": "66396223e50782ce488fa4cc36aeb36cb01527acf868b370dec8bddeaacb2921",
+      "case_id": "requests-02-185eb1a973e4",
+      "checks": {
+        "at_least_eight_B_tokens_overlap_new_hunk": true,
+        "copied_span_equal": true,
+        "copied_span_occurrences_in_prefix": 1,
+        "copied_span_unique_in_prefix": true,
+        "edit_boundary_is_first_token_divergence": true,
+        "first_divergent_token_overlaps_new_hunk": true,
+        "full_file_fast_offset_mappings_valid": true,
+        "no_special_tokens": true,
+        "source_prefix_tokens_inside_window": 512,
+        "source_span_wholly_inside_old_window": true
+      },
+      "commit_timestamp_unix": 1749135333,
+      "global_index": 12,
+      "hunk": {
+        "hunk_ordinal": 1,
+        "new_edit_end_char": 6857,
+        "new_edit_end_utf8_byte": 6857,
+        "new_edit_start_char": 6817,
+        "new_edit_start_utf8_byte": 6817,
+        "new_line_count": 1,
+        "new_start_line": 222,
+        "old_edit_end_char": 7142,
+        "old_edit_end_utf8_byte": 7142,
+        "old_edit_start_char": 6817,
+        "old_edit_start_utf8_byte": 6817,
+        "old_line_count": 8,
+        "old_start_line": 222
+      },
+      "identity": {
+        "child": "5b4b64c3467fd7a3c03f91ee641aaa348b6bed3b",
+        "hunk_ordinal": 1,
+        "parent": "7bc45877a86192af77645e156eb3744f95b47dae",
+        "path": "src/requests/utils.py",
+        "repo": "requests"
+      },
+      "path": "src/requests/utils.py",
+      "repository_rank": 2,
+      "selection_checks": {
+        "A_hash_globally_unique": true,
+        "B_hash_globally_unique": true,
+        "at_most_three_cases_per_path": true,
+        "one_case_per_commit": true
+      },
+      "selection_score": "185eb1a973e43705486b09e4d04ed24666028f08b747941a1ae8aa409490ef2b",
+      "token_geometry": {
+        "b": 64,
+        "l": 512,
+        "maximum_model_input_position_id": 2622,
+        "maximum_predicted_position_id": 2623,
+        "n": 2048,
+        "new_edit_start_token": 1685,
+        "new_hunk_overlap_token_count": 13,
+        "new_hunk_overlap_tokens_in_first_b": 12,
+        "new_token_count": 8809,
+        "old_edit_start_token": 1685,
+        "old_token_count": 8876,
+        "old_window_start_token": 661,
+        "old_window_tokens": 2027,
+        "source_start": 523,
+        "target_start": 2048
+      },
+      "token_hashes": {
+        "A": "556150b89cd2a254780798516700fa47313312b84b91dc75756211320205c161",
+        "B": "6815afa2cec91abd2c8d9d304fbedc0badeb6727b49ec4a6cf02595bac2425d3",
+        "new_full_file": "74756314790fe5f07c077d64f9bf012c72fbca611583e35189d9c2c8b23aa096",
+        "new_full_file_offsets": "001a119419566ac5e4318944fb13aa8cecc80e617b73c9aa9d848c214f6e7ec5",
+        "new_hunk": "049e079e88bc4cb91d2bdd1fc5d7055c36bdfc098602698aefce08f5901f9020",
+        "old_full_file": "ddfb4f42b1ea4542d6dae95fde400a1785d499822f62abc6824daf653c1da29d",
+        "old_full_file_offsets": "d874dd22e4dd3815bef2dbf8c130bd4bf83b537fca141ab888a2290005d7d0c0",
+        "old_hunk": "220afe0a013e4e7ea56e14bc33046503f14394fcc868e43a4c901cfc23305fed",
+        "old_window": "a20a8926dd2dc371b867f7d2d48c93e19a31868de27c6b75c7a00e2f937017d9",
+        "prefix": "0845a9d44e03a9c600cee9d49baf197b696c462b55f39f66ed2783a70bdf5337",
+        "source_header": "5c441bdfa90770a7924dab475b7e4824c38ff700441f6f0d4c45fda7a96e5946",
+        "target_header": "e311ae1cc9cc259154487b6f3d01ea7eced39e73e086874e7dddea78d2936354"
+      }
+    },
+    {
+      "blobs": {
+        "after": {
+          "bytes": 41712,
+          "mode": "100644",
+          "oid": "7aae7a0e691950b4f617302c36f866d7322721c1",
+          "sha256": "5bc9bddffa8a11df22c086640426d76a4011a2322d766e265bf9d2b819830975"
+        },
+        "before": {
+          "bytes": 41783,
+          "mode": "100644",
+          "oid": "59b5615960d19849d2dd4a85de4fdc079969ddae",
+          "sha256": "d1bc0d990abf5d5ebee05f890911b4363fadf2d5264b686a963df47c529b6ace"
+        }
+      },
+      "candidate_record_sha256": "4fa89461ad4472607361be66518122dcdc41b39fd439be5c16fa68de52b723de",
+      "case_id": "requests-03-18b8e5338722",
+      "checks": {
+        "at_least_eight_B_tokens_overlap_new_hunk": true,
+        "copied_span_equal": true,
+        "copied_span_occurrences_in_prefix": 1,
+        "copied_span_unique_in_prefix": true,
+        "edit_boundary_is_first_token_divergence": true,
+        "first_divergent_token_overlaps_new_hunk": true,
+        "full_file_fast_offset_mappings_valid": true,
+        "no_special_tokens": true,
+        "source_prefix_tokens_inside_window": 512,
+        "source_span_wholly_inside_old_window": true
+      },
+      "commit_timestamp_unix": 1780593633,
+      "global_index": 13,
+      "hunk": {
+        "hunk_ordinal": 1,
+        "new_edit_end_char": 7156,
+        "new_edit_end_utf8_byte": 7156,
+        "new_edit_start_char": 7088,
+        "new_edit_start_utf8_byte": 7088,
+        "new_line_count": 1,
+        "new_start_line": 241,
+        "old_edit_end_char": 7201,
+        "old_edit_end_utf8_byte": 7201,
+        "old_edit_start_char": 7088,
+        "old_edit_start_utf8_byte": 7088,
+        "old_line_count": 1,
+        "old_start_line": 241
+      },
+      "identity": {
+        "child": "e50e5945294f79ee9ab4ec69de24d14f9b26a7ae",
+        "hunk_ordinal": 1,
+        "parent": "3be097d450ee4ca8a2f9c1a3a58eb61ed19936b0",
+        "path": "src/requests/models.py",
+        "repo": "requests"
+      },
+      "path": "src/requests/models.py",
+      "repository_rank": 3,
+      "selection_checks": {
+        "A_hash_globally_unique": true,
+        "B_hash_globally_unique": true,
+        "at_most_three_cases_per_path": true,
+        "one_case_per_commit": true
+      },
+      "selection_score": "18b8e5338722e7d434b182eff5d84feb4753cf170869c8cf12f435b67d5534fd",
+      "token_geometry": {
+        "b": 64,
+        "l": 512,
+        "maximum_model_input_position_id": 2622,
+        "maximum_predicted_position_id": 2623,
+        "n": 2048,
+        "new_edit_start_token": 1840,
+        "new_hunk_overlap_token_count": 17,
+        "new_hunk_overlap_tokens_in_first_b": 9,
+        "new_token_count": 10095,
+        "old_edit_start_token": 1840,
+        "old_token_count": 10114,
+        "old_window_start_token": 816,
+        "old_window_tokens": 2027,
+        "source_start": 523,
+        "target_start": 2048
+      },
+      "token_hashes": {
+        "A": "b5c5301a7e74bab775d3acdf47e841897b4f1a2daa66b8e2adc0bb62244cb68b",
+        "B": "7f397b493cdecb7cc6b1dcbf664dc22223e668a08545061cac9a2a7ab3538ef1",
+        "new_full_file": "1051c737bb0be60e503ed3281106a95af07901deb9e69df05ece589c336a300c",
+        "new_full_file_offsets": "449d7e5f94f2f69ce1864c3647aadd8e8351a9bb5a2be8508d9ea704cd5c1414",
+        "new_hunk": "51a215f66b85b399078c31bc90c2bfb2ff1a7cc0c9f79421c434eec08772365b",
+        "old_full_file": "dc68d36a11666f8896e5e44c772ad1a33ced5eca4896b748dc9e4930bf5f8f8a",
+        "old_full_file_offsets": "808ad7372dab63958f7722888663dcbfc5a24b14d769358a64c820bfb5fabf8e",
+        "old_hunk": "f52cac112cd9d13c6fb247c5e29a2e6836ca0aab6dfd0b98aca9928a6a6714a1",
+        "old_window": "23c59f594565380c00158355982234c8947448a8ec9b1d253c657b6dd69400b5",
+        "prefix": "9a8dc00af38e576d07c7208734b783b944c39800d3bcd3607389bd58ab340182",
+        "source_header": "5c441bdfa90770a7924dab475b7e4824c38ff700441f6f0d4c45fda7a96e5946",
+        "target_header": "e311ae1cc9cc259154487b6f3d01ea7eced39e73e086874e7dddea78d2936354"
+      }
+    },
+    {
+      "blobs": {
+        "after": {
+          "bytes": 33091,
+          "mode": "100644",
+          "oid": "54959bb8aba33d35583b0ed34ae395a3eb1f3999",
+          "sha256": "c433154e14f78de6d50ea7fe753825b8bbb3c9459468dee052f8b68edc2572dc"
+        },
+        "before": {
+          "bytes": 33256,
+          "mode": "100644",
+          "oid": "d8803e6e91b627cb738ebc130948c8b6fef10935",
+          "sha256": "cec5300f875827b186f7b8beada50b8b82c073ab357dbc6bc836b2c849707922"
+        }
+      },
+      "candidate_record_sha256": "923607cfa907bd1ef081ccaf1534dd0b34ef492f2b75e4a8a22f0196a9c06dd9",
+      "case_id": "requests-04-252e56c6d8e9",
+      "checks": {
+        "at_least_eight_B_tokens_overlap_new_hunk": true,
+        "copied_span_equal": true,
+        "copied_span_occurrences_in_prefix": 1,
+        "copied_span_unique_in_prefix": true,
+        "edit_boundary_is_first_token_divergence": true,
+        "first_divergent_token_overlaps_new_hunk": true,
+        "full_file_fast_offset_mappings_valid": true,
+        "no_special_tokens": true,
+        "source_prefix_tokens_inside_window": 512,
+        "source_span_wholly_inside_old_window": true
+      },
+      "commit_timestamp_unix": 1774450676,
+      "global_index": 14,
+      "hunk": {
+        "hunk_ordinal": 1,
+        "new_edit_end_char": 9392,
+        "new_edit_end_utf8_byte": 9392,
+        "new_edit_start_char": 9190,
+        "new_edit_start_utf8_byte": 9190,
+        "new_line_count": 7,
+        "new_start_line": 285,
+        "old_edit_end_char": 9557,
+        "old_edit_end_utf8_byte": 9557,
+        "old_edit_start_char": 9190,
+        "old_edit_start_utf8_byte": 9190,
+        "old_line_count": 6,
+        "old_start_line": 285
+      },
+      "identity": {
+        "child": "66d21cb07bd6255b1280291c4fafb71803cdb3b7",
+        "hunk_ordinal": 1,
+        "parent": "8b9bc8fc0f63be84602387913c4b689f19efd028",
+        "path": "src/requests/utils.py",
+        "repo": "requests"
+      },
+      "path": "src/requests/utils.py",
+      "repository_rank": 4,
+      "selection_checks": {
+        "A_hash_globally_unique": true,
+        "B_hash_globally_unique": true,
+        "at_most_three_cases_per_path": true,
+        "one_case_per_commit": true
+      },
+      "selection_score": "252e56c6d8e907715450b37e2cd3f1e03ceb25b0422f0b467fa32582614aa0ae",
+      "token_geometry": {
+        "b": 64,
+        "l": 512,
+        "maximum_model_input_position_id": 2622,
+        "maximum_predicted_position_id": 2623,
+        "n": 2048,
+        "new_edit_start_token": 2254,
+        "new_hunk_overlap_token_count": 66,
+        "new_hunk_overlap_tokens_in_first_b": 64,
+        "new_token_count": 8783,
+        "old_edit_start_token": 2254,
+        "old_token_count": 8817,
+        "old_window_start_token": 1230,
+        "old_window_tokens": 2027,
+        "source_start": 523,
+        "target_start": 2048
+      },
+      "token_hashes": {
+        "A": "611589faffb59b9e23da83e8bec6a6cfb700eed5c378508ee39e94c18232e7bc",
+        "B": "335e05f639334307238e6fd5b5a36cb75daee032d09fbf36f79c111a12360785",
+        "new_full_file": "56a4bfb20e29a30e3ed1f05f32df473d30964408f7a9aa040d0b83874757d3f0",
+        "new_full_file_offsets": "fd3a5c688a810fed32e1146d23e1db063f39130f18ad9537d2cdf751dd462303",
+        "new_hunk": "00e9d925eef859705546cb1a54f0d2c254b45becdc87675f55bab54f614b9228",
+        "old_full_file": "be6ec9fc60ca70cca378194ed960f7fe440a66a87adebc733c2a14993cc71f1e",
+        "old_full_file_offsets": "a459fc10f33e0e53a4cce18a3a2d777fb25f8f5af8d9ca1de8a73f4d14a33c0e",
+        "old_hunk": "2f8a42044756d6188aede3574a60e4233e69aa287c5fbd866479142cb690c896",
+        "old_window": "559b368d8e7682ff260c3ed404f5845d82c10e8d75515a6ae99c2621e4feee49",
+        "prefix": "2320f9889683588a56770c6292e1742ce5a4075cad8bfa81b51927f9b9fb4f8e",
+        "source_header": "5c441bdfa90770a7924dab475b7e4824c38ff700441f6f0d4c45fda7a96e5946",
+        "target_header": "e311ae1cc9cc259154487b6f3d01ea7eced39e73e086874e7dddea78d2936354"
+      }
+    },
+    {
+      "blobs": {
+        "after": {
+          "bytes": 30503,
+          "mode": "100644",
+          "oid": "731550de88aceb59747460faf519c2277e300e87",
+          "sha256": "0a5d5da449ce7f0af3ccf6e4bbe7a67a935e37846dff4ff9f08cb6c7e2464e6f"
+        },
+        "before": {
+          "bytes": 30495,
+          "mode": "100644",
+          "oid": "b387bc36df7bc064b502adcb3c1a4527dd401fda",
+          "sha256": "ca44c8f145864a5b4e7c7d3b1caa25947ee44c11b0e168620556901a67244f0e"
+        }
+      },
+      "candidate_record_sha256": "2dd3e2a1f404e021278346514f689b6956f125f329358549353ad3983db6b504",
+      "case_id": "requests-05-35d4a6a870ed",
+      "checks": {
+        "at_least_eight_B_tokens_overlap_new_hunk": true,
+        "copied_span_equal": true,
+        "copied_span_occurrences_in_prefix": 1,
+        "copied_span_unique_in_prefix": true,
+        "edit_boundary_is_first_token_divergence": true,
+        "first_divergent_token_overlaps_new_hunk": true,
+        "full_file_fast_offset_mappings_valid": true,
+        "no_special_tokens": true,
+        "source_prefix_tokens_inside_window": 512,
+        "source_span_wholly_inside_old_window": true
+      },
+      "commit_timestamp_unix": 1752804559,
+      "global_index": 15,
+      "hunk": {
+        "hunk_ordinal": 1,
+        "new_edit_end_char": 19678,
+        "new_edit_end_utf8_byte": 19678,
+        "new_edit_start_char": 19595,
+        "new_edit_start_utf8_byte": 19595,
+        "new_line_count": 1,
+        "new_start_line": 538,
+        "old_edit_end_char": 19670,
+        "old_edit_end_utf8_byte": 19670,
+        "old_edit_start_char": 19595,
+        "old_edit_start_utf8_byte": 19595,
+        "old_line_count": 1,
+        "old_start_line": 538
+      },
+      "identity": {
+        "child": "d58d8aa2f45c3575268d6d5250745ef69f9cf8b7",
+        "hunk_ordinal": 1,
+        "parent": "91a3eabd3dcc4d7f36dd8249e4777a90ef9b4305",
+        "path": "src/requests/sessions.py",
+        "repo": "requests"
+      },
+      "path": "src/requests/sessions.py",
+      "repository_rank": 5,
+      "selection_checks": {
+        "A_hash_globally_unique": true,
+        "B_hash_globally_unique": true,
+        "at_most_three_cases_per_path": true,
+        "one_case_per_commit": true
+      },
+      "selection_score": "35d4a6a870ed32c9052f61b0e65257a20fbbbd983ab9039ed9533bbbdb1a3174",
+      "token_geometry": {
+        "b": 64,
+        "l": 512,
+        "maximum_model_input_position_id": 2622,
+        "maximum_predicted_position_id": 2623,
+        "n": 2048,
+        "new_edit_start_token": 4619,
+        "new_hunk_overlap_token_count": 19,
+        "new_hunk_overlap_tokens_in_first_b": 10,
+        "new_token_count": 7120,
+        "old_edit_start_token": 4619,
+        "old_token_count": 7119,
+        "old_window_start_token": 3595,
+        "old_window_tokens": 2027,
+        "source_start": 523,
+        "target_start": 2048
+      },
+      "token_hashes": {
+        "A": "466dc1e9a2317724a8299ee36e79ee1874a579de3475bff65594bb61303d23f0",
+        "B": "e7c73402bddfa1ea40d33356120f993a479b8bf1b038915b62807a3bf5d7d8a2",
+        "new_full_file": "b57301558d5d31b1d06f093ecf13180576cf62f3f495fac820aec168601136d2",
+        "new_full_file_offsets": "30213f13f9af4d0017f04f68810dee189907010c3e29ace2ad8ff3ddb8d7b578",
+        "new_hunk": "5e414f2e804c115e6bbb93b81f90a5aecb1dd3c022fe8430a07bc18588caa24b",
+        "old_full_file": "fe170b6e7534b896cdc134e5f56935a5c0916bcbb229c242d2143cd4c55217b9",
+        "old_full_file_offsets": "4a3dde7a5f8c284e948e4b7fc81a28f1147732cc051ff4fa6333491c10264908",
+        "old_hunk": "1a46d5f9b4176b95f5703a5f1fd5e1da35da154079a2ea1010b36a5cf20b759e",
+        "old_window": "9ee719528194d9fa8790b8b7b81cc1a87675ada631bcdb35dedcc522cfc1914e",
+        "prefix": "beea031d5154019dcb683be56d8f8844b0f4c77a18686bcd1e49c83073a22423",
+        "source_header": "5c441bdfa90770a7924dab475b7e4824c38ff700441f6f0d4c45fda7a96e5946",
+        "target_header": "e311ae1cc9cc259154487b6f3d01ea7eced39e73e086874e7dddea78d2936354"
+      }
+    },
+    {
+      "blobs": {
+        "after": {
+          "bytes": 30645,
+          "mode": "100644",
+          "oid": "578cc44d5c17a81982c28308b6396760ab9d5946",
+          "sha256": "81b9a5b0d4a2f7ab088a0d26aed1f3640653fdf388593a1ef989d6eefe69b4a2"
+        },
+        "before": {
+          "bytes": 30504,
+          "mode": "100644",
+          "oid": "7d34b29f5a3b2362f3638fa578727aa753ee8ce5",
+          "sha256": "67c41c8ede35808a73349fb33410e4837c6419661e500b5eee2d6389e1ee21ad"
+        }
+      },
+      "candidate_record_sha256": "e120ae0cb7e9f214d559638cce9f3fb66f71202d4bf0ea2cf74f26d351dfdc4a",
+      "case_id": "requests-06-38843418f203",
+      "checks": {
+        "at_least_eight_B_tokens_overlap_new_hunk": true,
+        "copied_span_equal": true,
+        "copied_span_occurrences_in_prefix": 1,
+        "copied_span_unique_in_prefix": true,
+        "edit_boundary_is_first_token_divergence": true,
+        "first_divergent_token_overlaps_new_hunk": true,
+        "full_file_fast_offset_mappings_valid": true,
+        "no_special_tokens": true,
+        "source_prefix_tokens_inside_window": 512,
+        "source_span_wholly_inside_old_window": true
+      },
+      "commit_timestamp_unix": 1770951124,
+      "global_index": 16,
+      "hunk": {
+        "hunk_ordinal": 1,
+        "new_edit_end_char": 15528,
+        "new_edit_end_utf8_byte": 15528,
+        "new_edit_start_char": 15387,
+        "new_edit_start_utf8_byte": 15387,
+        "new_line_count": 2,
+        "new_start_line": 425,
+        "old_edit_end_char": 15387,
+        "old_edit_end_utf8_byte": 15387,
+        "old_edit_start_char": 15387,
+        "old_edit_start_utf8_byte": 15387,
+        "old_line_count": 0,
+        "old_start_line": 424
+      },
+      "identity": {
+        "child": "5f338446f9eabd956e7e132668f330d9de4fc368",
+        "hunk_ordinal": 1,
+        "parent": "47914226c2968802f2cdee3f6f0f6e06e4472f64",
+        "path": "src/requests/sessions.py",
+        "repo": "requests"
+      },
+      "path": "src/requests/sessions.py",
+      "repository_rank": 6,
+      "selection_checks": {
+        "A_hash_globally_unique": true,
+        "B_hash_globally_unique": true,
+        "at_most_three_cases_per_path": true,
+        "one_case_per_commit": true
+      },
+      "selection_score": "38843418f20308a14df2bd13ff921a18f33813c05ac438efb1a0d813ff7e384c",
+      "token_geometry": {
+        "b": 64,
+        "l": 512,
+        "maximum_model_input_position_id": 2622,
+        "maximum_predicted_position_id": 2623,
+        "n": 2048,
+        "new_edit_start_token": 3620,
+        "new_hunk_overlap_token_count": 33,
+        "new_hunk_overlap_tokens_in_first_b": 32,
+        "new_token_count": 7153,
+        "old_edit_start_token": 3620,
+        "old_token_count": 7121,
+        "old_window_start_token": 2596,
+        "old_window_tokens": 2027,
+        "source_start": 523,
+        "target_start": 2048
+      },
+      "token_hashes": {
+        "A": "0704cc404e788336877fd77f4c61691a8b8a294fdf5359a0a7a9f2821623a9f8",
+        "B": "1561eb570cb22c0f724fd6e88aa8ff39c8109df6331ba41d1044188f46832d3d",
+        "new_full_file": "35d5213bbb3f3b4507c0479ce521b4ce7149187708b8670b2f364ae1aeca13e2",
+        "new_full_file_offsets": "410c6c932606e16873293ba80cd18b91b77d69878e95835bfe00805afb1ab313",
+        "new_hunk": "f550c7bac7894e4f78d150d4afc161ee79ade5b6128a8ff519eef0a9b2cc3100",
+        "old_full_file": "d1f4a2930ab0e3ed8e355695f5cf25b0bc68dbc27bf358d96a892c369d82d530",
+        "old_full_file_offsets": "05a4b5c290983332909108f5972977e6e56fbd6ae7c92342d775a188dcac7aff",
+        "old_hunk": "7a1911e09cacdf0ea1b0a7e4a5719808d2bff6495683bf886a6ee95eb2c7a10b",
+        "old_window": "ae613fc0f4f2975010b5e3f2e97c3d345654c247587cbd39c6a6b993b168a99e",
+        "prefix": "09df698c102acf4c4b3691f404247675513b9367ff437ad30677256c0f4dcc4b",
+        "source_header": "5c441bdfa90770a7924dab475b7e4824c38ff700441f6f0d4c45fda7a96e5946",
+        "target_header": "e311ae1cc9cc259154487b6f3d01ea7eced39e73e086874e7dddea78d2936354"
+      }
+    },
+    {
+      "blobs": {
+        "after": {
+          "bytes": 33498,
+          "mode": "100644",
+          "oid": "8a307ca8a090f4fc55ef32809338042e4c667fd8",
+          "sha256": "0bb8547d40a06946e8bc7845cee17e80c72123c08ae8f4343f5929baeb4c81a1"
+        },
+        "before": {
+          "bytes": 33769,
+          "mode": "100644",
+          "oid": "699683e5d95b091185025354b683fb753855965c",
+          "sha256": "81456aebcc40479a6344c4d3d0845e1a7474b1be6d4e6d51a83b6fe274a30312"
+        }
+      },
+      "candidate_record_sha256": "08d72b76345fad51e22169c11640b16e99675fa487dae4c94521624308ce0b83",
+      "case_id": "requests-07-3b552d6af901",
+      "checks": {
+        "at_least_eight_B_tokens_overlap_new_hunk": true,
+        "copied_span_equal": true,
+        "copied_span_occurrences_in_prefix": 1,
+        "copied_span_unique_in_prefix": true,
+        "edit_boundary_is_first_token_divergence": true,
+        "first_divergent_token_overlaps_new_hunk": true,
+        "full_file_fast_offset_mappings_valid": true,
+        "no_special_tokens": true,
+        "source_prefix_tokens_inside_window": 512,
+        "source_span_wholly_inside_old_window": true
+      },
+      "commit_timestamp_unix": 1749051565,
+      "global_index": 17,
+      "hunk": {
+        "hunk_ordinal": 1,
+        "new_edit_end_char": 7381,
+        "new_edit_end_utf8_byte": 7381,
+        "new_edit_start_char": 7354,
+        "new_edit_start_utf8_byte": 7354,
+        "new_line_count": 1,
+        "new_start_line": 239,
+        "old_edit_end_char": 7652,
+        "old_edit_end_utf8_byte": 7652,
+        "old_edit_start_char": 7354,
+        "old_edit_start_utf8_byte": 7354,
+        "old_line_count": 7,
+        "old_start_line": 239
+      },
+      "identity": {
+        "child": "96ba401c1296ab1dda74a2365ef36d88f7d144ef",
+        "hunk_ordinal": 1,
+        "parent": "7341690e842a23cf18ded0abd9229765fa88c4e2",
+        "path": "src/requests/utils.py",
+        "repo": "requests"
+      },
+      "path": "src/requests/utils.py",
+      "repository_rank": 7,
+      "selection_checks": {
+        "A_hash_globally_unique": true,
+        "B_hash_globally_unique": true,
+        "at_most_three_cases_per_path": true,
+        "one_case_per_commit": true
+      },
+      "selection_score": "3b552d6af901f046a33b41f7a89d7a915cea21a34ecc737b7dac4966861cbb29",
+      "token_geometry": {
+        "b": 64,
+        "l": 512,
+        "maximum_model_input_position_id": 2622,
+        "maximum_predicted_position_id": 2623,
+        "n": 2048,
+        "new_edit_start_token": 1813,
+        "new_hunk_overlap_token_count": 8,
+        "new_hunk_overlap_tokens_in_first_b": 8,
+        "new_token_count": 8876,
+        "old_edit_start_token": 1813,
+        "old_token_count": 8946,
+        "old_window_start_token": 789,
+        "old_window_tokens": 2027,
+        "source_start": 523,
+        "target_start": 2048
+      },
+      "token_hashes": {
+        "A": "8ce372690cf58bcee3e45d34521e87f1acac6c6c36043d0b84f14e6bd4737900",
+        "B": "ad6b51b32d8a691d29b4604c575e3f16a7a3472f7b50f3ad6077de0e2acbb04a",
+        "new_full_file": "ddfb4f42b1ea4542d6dae95fde400a1785d499822f62abc6824daf653c1da29d",
+        "new_full_file_offsets": "d874dd22e4dd3815bef2dbf8c130bd4bf83b537fca141ab888a2290005d7d0c0",
+        "new_hunk": "7bba2060d13168192980c20c11a9f90901d7001492e1224f282e20a05250d920",
+        "old_full_file": "e9a186d446916b2d504a0f45cc0fcd7369315ecc7f7f7b87691243f086d141d8",
+        "old_full_file_offsets": "7f509f51e16aa541b0f880aa815687164e7abcb6d2ba29dbd1357aefa649708f",
+        "old_hunk": "94c9abb2031a884cdcc171374041f98b0b95fb10f444a4d24ee08481d57e0975",
+        "old_window": "b305d141bb4718d84ad03fe61f710e379221b0c973cc2d9582c08e373cf944ad",
+        "prefix": "f3441d3a1f9ae5aa0d9e0062502221c7d72d9cbe38a3b1dcb734b6534a35b146",
+        "source_header": "5c441bdfa90770a7924dab475b7e4824c38ff700441f6f0d4c45fda7a96e5946",
+        "target_header": "e311ae1cc9cc259154487b6f3d01ea7eced39e73e086874e7dddea78d2936354"
+      }
+    },
+    {
+      "blobs": {
+        "after": {
+          "bytes": 10285,
+          "mode": "100644",
+          "oid": "36082b5ed11de71bc00e9e0d09174a383a0c6322",
+          "sha256": "a5908dfae686ab9011ac12b8010969148a19eb9b90765ae2c478c01faf2ce0ea"
+        },
+        "before": {
+          "bytes": 10170,
+          "mode": "100644",
+          "oid": "c39b645189ddaf03a5700e62521f39dcc24ecb0a",
+          "sha256": "2875df9db347d857b8add1892b7ada2f83b79f1917c9494b8b324904482e8527"
+        }
+      },
+      "candidate_record_sha256": "078eb118eda4224858dd2df01e9f773fe50ee4521ae3c3580deeaf7bfc2cf1b1",
+      "case_id": "requests-08-706fbcbdb09f",
+      "checks": {
+        "at_least_eight_B_tokens_overlap_new_hunk": true,
+        "copied_span_equal": true,
+        "copied_span_occurrences_in_prefix": 1,
+        "copied_span_unique_in_prefix": true,
+        "edit_boundary_is_first_token_divergence": true,
+        "first_divergent_token_overlaps_new_hunk": true,
+        "full_file_fast_offset_mappings_valid": true,
+        "no_special_tokens": true,
+        "source_prefix_tokens_inside_window": 512,
+        "source_span_wholly_inside_old_window": true
+      },
+      "commit_timestamp_unix": 1776264998,
+      "global_index": 18,
+      "hunk": {
+        "hunk_ordinal": 1,
+        "new_edit_end_char": 4629,
+        "new_edit_end_utf8_byte": 4629,
+        "new_edit_start_char": 4556,
+        "new_edit_start_utf8_byte": 4556,
+        "new_line_count": 1,
+        "new_start_line": 148,
+        "old_edit_end_char": 4606,
+        "old_edit_end_utf8_byte": 4606,
+        "old_edit_start_char": 4556,
+        "old_edit_start_utf8_byte": 4556,
+        "old_line_count": 1,
+        "old_start_line": 148
+      },
+      "identity": {
+        "child": "a044b020dea43230585126901684a0f30ec635a8",
+        "hunk_ordinal": 1,
+        "parent": "16df2a09173b17a82d607c31a6826b7c5dd0fc57",
+        "path": "src/requests/auth.py",
+        "repo": "requests"
+      },
+      "path": "src/requests/auth.py",
+      "repository_rank": 8,
+      "selection_checks": {
+        "A_hash_globally_unique": true,
+        "B_hash_globally_unique": true,
+        "at_most_three_cases_per_path": true,
+        "one_case_per_commit": true
+      },
+      "selection_score": "706fbcbdb09fc26a13697d60504611bc8baa0ce5c5ab884d5d60b6a1890de2c7",
+      "token_geometry": {
+        "b": 64,
+        "l": 512,
+        "maximum_model_input_position_id": 2622,
+        "maximum_predicted_position_id": 2623,
+        "n": 2048,
+        "new_edit_start_token": 1144,
+        "new_hunk_overlap_token_count": 19,
+        "new_hunk_overlap_tokens_in_first_b": 11,
+        "new_token_count": 2761,
+        "old_edit_start_token": 1144,
+        "old_token_count": 2731,
+        "old_window_start_token": 120,
+        "old_window_tokens": 2027,
+        "source_start": 523,
+        "target_start": 2048
+      },
+      "token_hashes": {
+        "A": "ba7ce86435541273c69b5cfa3b3ace1294c9475245cb7861a7b22e53678d67dd",
+        "B": "d9e2c0bbbc05e5623f08e1b4b8172dd7395b0c832321c7bcf711cbb4c7e991f7",
+        "new_full_file": "932dce17016464d77de17960ca2356a2b360a009943c10ed9c7bb5a9fbb4c85e",
+        "new_full_file_offsets": "7a875668f906605d3ab2065babd8432f817b31f17623d2790aa0cf62991b473f",
+        "new_hunk": "824aafebf44778acdfce49b8d248f4cb85ea5e4ab80717cca85a32ce3a57e7a4",
+        "old_full_file": "487d11fd1bb5b07fb8f9cf565745bff39b9f08482d3ac9386e27ad2bbfdd1752",
+        "old_full_file_offsets": "0f20384e4b8a2d1f3f303b51ada8d4426c6127ba04646633b7471406fb5e2f5d",
+        "old_hunk": "e570cb92082db1ba9cdacf2be2d31dd993f04ca24fb1113fae4ffd9c4634bde4",
+        "old_window": "dfb825fee611322d3acf7ae563b4ed66124e6423efffd380e3441b0f8982c679",
+        "prefix": "5fc73f0a84e065749fb1e12da45ef7562c5bc63b464280f39b244a3be720262d",
+        "source_header": "5c441bdfa90770a7924dab475b7e4824c38ff700441f6f0d4c45fda7a96e5946",
+        "target_header": "e311ae1cc9cc259154487b6f3d01ea7eced39e73e086874e7dddea78d2936354"
+      }
+    },
+    {
+      "blobs": {
+        "after": {
+          "bytes": 41814,
+          "mode": "100644",
+          "oid": "57e114866da042a866dced7a2f55a8a7da597878",
+          "sha256": "ce783f956d1e23573807d2379067c871a8adda9fa1f2b3a5bc3c9d35319273b1"
+        },
+        "before": {
+          "bytes": 41698,
+          "mode": "100644",
+          "oid": "4142f2a4bbf39820b46b414a15af805a34b1a013",
+          "sha256": "3e1a988ed7be0506d463f28918c1f88585ed666d50d256e85848349301cbefec"
+        }
+      },
+      "candidate_record_sha256": "6379df6f47d0d42ce4a202ccba7d2c273a54bfe5f2597c59c66f9d616d724027",
+      "case_id": "requests-09-95f7f4f1f8b7",
+      "checks": {
+        "at_least_eight_B_tokens_overlap_new_hunk": true,
+        "copied_span_equal": true,
+        "copied_span_occurrences_in_prefix": 1,
+        "copied_span_unique_in_prefix": true,
+        "edit_boundary_is_first_token_divergence": true,
+        "first_divergent_token_overlaps_new_hunk": true,
+        "full_file_fast_offset_mappings_valid": true,
+        "no_special_tokens": true,
+        "source_prefix_tokens_inside_window": 512,
+        "source_span_wholly_inside_old_window": true
+      },
+      "commit_timestamp_unix": 1778608261,
+      "global_index": 19,
+      "hunk": {
+        "hunk_ordinal": 1,
+        "new_edit_end_char": 19664,
+        "new_edit_end_utf8_byte": 19664,
+        "new_edit_start_char": 19426,
+        "new_edit_start_utf8_byte": 19426,
+        "new_line_count": 3,
+        "new_start_line": 599,
+        "old_edit_end_char": 19548,
+        "old_edit_end_utf8_byte": 19548,
+        "old_edit_start_char": 19426,
+        "old_edit_start_utf8_byte": 19426,
+        "old_line_count": 3,
+        "old_start_line": 599
+      },
+      "identity": {
+        "child": "6404f345e562d962abe6700a1c357ec1e7e18232",
+        "hunk_ordinal": 1,
+        "parent": "0b401c76b6e80a4eecf3c690085b2553f6e261ca",
+        "path": "src/requests/models.py",
+        "repo": "requests"
+      },
+      "path": "src/requests/models.py",
+      "repository_rank": 9,
+      "selection_checks": {
+        "A_hash_globally_unique": true,
+        "B_hash_globally_unique": true,
+        "at_most_three_cases_per_path": true,
+        "one_case_per_commit": true
+      },
+      "selection_score": "95f7f4f1f8b71ad44003522db8f2173e16d20e2e8adc9dfb3cb335fff4998a55",
+      "token_geometry": {
+        "b": 64,
+        "l": 512,
+        "maximum_model_input_position_id": 2622,
+        "maximum_predicted_position_id": 2623,
+        "n": 2048,
+        "new_edit_start_token": 4910,
+        "new_hunk_overlap_token_count": 56,
+        "new_hunk_overlap_tokens_in_first_b": 55,
+        "new_token_count": 10122,
+        "old_edit_start_token": 4910,
+        "old_token_count": 10095,
+        "old_window_start_token": 3886,
+        "old_window_tokens": 2027,
+        "source_start": 523,
+        "target_start": 2048
+      },
+      "token_hashes": {
+        "A": "55af8b586fb6197788e056a0b0c9c09337c0ab1f70c5322d6cfa762afdfceebb",
+        "B": "f1aeb4b457c14c6762aada5c89824a0bffe45bd2625ecf34c33ea6641cd0e4f0",
+        "new_full_file": "b22251a82e590ac33ab9b3b01acd091272ece9da97de96a4b63676be4e1edc11",
+        "new_full_file_offsets": "833f2e99dca7530b189cf8e915d63170fe4cc0983859a26229f4ef4cfc7e85d1",
+        "new_hunk": "d906c29f0263574e3fbd9c96a9fb3729a19739ed348137d0fd14cc756c9eb067",
+        "old_full_file": "70b2609dbaff6f9b1a4f0812bcdbe6470841c2770710b273ff66e6e1b97d8508",
+        "old_full_file_offsets": "64dfdfaf17f10bc7bb8dabbc44b2b551962458395dce54317c0537836fe007b1",
+        "old_hunk": "98528f536e0a1fdb0c3bd4d5acadc5554b6f941146ff2d1d5eebafa5c770f1ef",
+        "old_window": "f6bf62015c1d41e1fd7dfe7725d881e25fd350aedbe3027be9ce941955355a23",
+        "prefix": "5415bada8c3e65d534d612466451306c35d8ff11eebac9b78fb2b38a06484c1f",
+        "source_header": "5c441bdfa90770a7924dab475b7e4824c38ff700441f6f0d4c45fda7a96e5946",
+        "target_header": "e311ae1cc9cc259154487b6f3d01ea7eced39e73e086874e7dddea78d2936354"
+      }
+    },
+    {
+      "blobs": {
+        "after": {
+          "bytes": 17141,
+          "mode": "100644",
+          "oid": "883f0895d3e8356b69edbd1bf4f463fb107da88d",
+          "sha256": "2a54e094eec72829d51b67a160005d0c6ddc0e2a28d4c49263e6cdb0047ccfc3"
+        },
+        "before": {
+          "bytes": 17721,
+          "mode": "100644",
+          "oid": "232269ee4dbffb94b54bdc59b4a0dee969f9f96a",
+          "sha256": "91bb5dc2817cc432ed17dc261b5eee80c2bc0cac5c2d6c120a9f27f2b9eca200"
+        }
+      },
+      "candidate_record_sha256": "c574a742ed7917f1b08548f63c245b92df82d01cd53c5dfc2bf3bcc5a06f93ee",
+      "case_id": "httpx-00-02c3d728ba1b",
+      "checks": {
+        "at_least_eight_B_tokens_overlap_new_hunk": true,
+        "copied_span_equal": true,
+        "copied_span_occurrences_in_prefix": 1,
+        "copied_span_unique_in_prefix": true,
+        "edit_boundary_is_first_token_divergence": true,
+        "first_divergent_token_overlaps_new_hunk": true,
+        "full_file_fast_offset_mappings_valid": true,
+        "no_special_tokens": true,
+        "source_prefix_tokens_inside_window": 591,
+        "source_span_wholly_inside_old_window": true
+      },
+      "commit_timestamp_unix": 1714694948,
+      "global_index": 20,
+      "hunk": {
+        "hunk_ordinal": 1,
+        "new_edit_end_char": 14608,
+        "new_edit_end_utf8_byte": 14608,
+        "new_edit_start_char": 14503,
+        "new_edit_start_utf8_byte": 14503,
+        "new_line_count": 2,
+        "new_start_line": 409,
+        "old_edit_end_char": 15246,
+        "old_edit_end_utf8_byte": 15246,
+        "old_edit_start_char": 14503,
+        "old_edit_start_utf8_byte": 14503,
+        "old_line_count": 26,
+        "old_start_line": 409
+      },
+      "identity": {
+        "child": "a7092af2fda78d92daaad7627e4cf0cf5e94b019",
+        "hunk_ordinal": 1,
+        "parent": "be56b747350008b7b0456242691919f9086c0f32",
+        "path": "httpx/_urlparse.py",
+        "repo": "httpx"
+      },
+      "path": "httpx/_urlparse.py",
+      "repository_rank": 0,
+      "selection_checks": {
+        "A_hash_globally_unique": true,
+        "B_hash_globally_unique": true,
+        "at_most_three_cases_per_path": true,
+        "one_case_per_commit": true
+      },
+      "selection_score": "02c3d728ba1b826178c31e5fd874ff47c5ec0d6a0972547c5cde070ac7b8b784",
+      "token_geometry": {
+        "b": 64,
+        "l": 512,
+        "maximum_model_input_position_id": 2622,
+        "maximum_predicted_position_id": 2623,
+        "n": 2048,
+        "new_edit_start_token": 4083,
+        "new_hunk_overlap_token_count": 40,
+        "new_hunk_overlap_tokens_in_first_b": 39,
+        "new_token_count": 4866,
+        "old_edit_start_token": 4083,
+        "old_token_count": 5007,
+        "old_window_start_token": 2980,
+        "old_window_tokens": 2027,
+        "source_start": 602,
+        "target_start": 2048
+      },
+      "token_hashes": {
+        "A": "40263fa004bfb86d554c81c7b696c5d978ba3897bfb2c8369905e176bbb4e9c3",
+        "B": "965f82e9268a31caad6db4109168c2bcbe04be0b0d88f5b5ee3daab21f918c50",
+        "new_full_file": "2f0b3fc44e1db0a4e1088096ecc06e07fb6eb1658afe5bf6b4e18e6c6a49922d",
+        "new_full_file_offsets": "3de2c4978b0a27ac51ce431fea09eab9badb417c604130d26018a0e9f130d03a",
+        "new_hunk": "703d03a4f017ede6b29374b76882b2eb3832dfb6c9589d5bfc6bc55f1acc7773",
+        "old_full_file": "4881867f5b3129e4195b44572721f8ed4eecf9243a9b6439a8a0ea034583d52b",
+        "old_full_file_offsets": "657c4c3834ed7abd5861b08895df1239ce804b13194bf8fe79ee7b96c3e6528a",
+        "old_hunk": "133de8499d9fb99c6da51b60f3d1d5501e280acafe09b1c99994b342eed6622b",
+        "old_window": "a1d92236cd324b54af3934b82118738ce631ac2ce45bdfb442e6b4ccf3a6cb15",
+        "prefix": "b0c55ff27db4a9f5843d170fac8127e20d7c8f97f06bd3d1859171922541e1a9",
+        "source_header": "5c441bdfa90770a7924dab475b7e4824c38ff700441f6f0d4c45fda7a96e5946",
+        "target_header": "e311ae1cc9cc259154487b6f3d01ea7eced39e73e086874e7dddea78d2936354"
+      }
+    },
+    {
+      "blobs": {
+        "after": {
+          "bytes": 9751,
+          "mode": "100644",
+          "oid": "57c649297af9984fe946cb77be7d3c73aab22e7a",
+          "sha256": "7afdfd1a423a82dec73689d1544600722b13394ccd492aecf95cf77002ac4c03"
+        },
+        "before": {
+          "bytes": 9747,
+          "mode": "100644",
+          "oid": "b4ac9a44af63cd5fb993144cf192a1c4a9991050",
+          "sha256": "908370fed816a6583073dc530ae6a8e636f9816a8c995384abdfe0772831c9d5"
+        }
+      },
+      "candidate_record_sha256": "16007c8cc3e0bd4afbac20bb3e66c4abcf03529dd4670be6156437af8af653b2",
+      "case_id": "httpx-01-02f5c41d77f9",
+      "checks": {
+        "at_least_eight_B_tokens_overlap_new_hunk": true,
+        "copied_span_equal": true,
+        "copied_span_occurrences_in_prefix": 1,
+        "copied_span_unique_in_prefix": true,
+        "edit_boundary_is_first_token_divergence": true,
+        "first_divergent_token_overlaps_new_hunk": true,
+        "full_file_fast_offset_mappings_valid": true,
+        "no_special_tokens": true,
+        "source_prefix_tokens_inside_window": 999,
+        "source_span_wholly_inside_old_window": true
+      },
+      "commit_timestamp_unix": 1701250111,
+      "global_index": 21,
+      "hunk": {
+        "hunk_ordinal": 1,
+        "new_edit_end_char": 7942,
+        "new_edit_end_utf8_byte": 7942,
+        "new_edit_start_char": 7848,
+        "new_edit_start_utf8_byte": 7848,
+        "new_line_count": 2,
+        "new_start_line": 262,
+        "old_edit_end_char": 7938,
+        "old_edit_end_utf8_byte": 7938,
+        "old_edit_start_char": 7848,
+        "old_edit_start_utf8_byte": 7848,
+        "old_line_count": 1,
+        "old_start_line": 262
+      },
+      "identity": {
+        "child": "fd60b1815cf92354d097ac46aea63ebc0f34fd21",
+        "hunk_ordinal": 1,
+        "parent": "90d71e63e017fb5535a97c3c880d1373ae8918f4",
+        "path": "httpx/_decoders.py",
+        "repo": "httpx"
+      },
+      "path": "httpx/_decoders.py",
+      "repository_rank": 1,
+      "selection_checks": {
+        "A_hash_globally_unique": true,
+        "B_hash_globally_unique": true,
+        "at_most_three_cases_per_path": true,
+        "one_case_per_commit": true
+      },
+      "selection_score": "02f5c41d77f9b9594b8b7d03ee658c49888691d47e25e9ac4107df366be89096",
+      "token_geometry": {
+        "b": 64,
+        "l": 512,
+        "maximum_model_input_position_id": 2622,
+        "maximum_predicted_position_id": 2623,
+        "n": 2048,
+        "new_edit_start_token": 2033,
+        "new_hunk_overlap_token_count": 21,
+        "new_hunk_overlap_tokens_in_first_b": 9,
+        "new_token_count": 2550,
+        "old_edit_start_token": 2033,
+        "old_token_count": 2549,
+        "old_window_start_token": 522,
+        "old_window_tokens": 2027,
+        "source_start": 1010,
+        "target_start": 2048
+      },
+      "token_hashes": {
+        "A": "28f88603d2f4633d723fe285c814c07fd02af3df24a64b15d4901e99d4419361",
+        "B": "701171c516dfc0b8f8d581f7e2d403a5e35a0dc3e1a9fef8b0f86e77761a118c",
+        "new_full_file": "6c0a4c220fa21f427a072c85337073a126aa515c334c7ea3e91bfcb054146421",
+        "new_full_file_offsets": "1ec20bfc983c810006fbb834441b3681ffa354733435a6c668450567be76e0c3",
+        "new_hunk": "deb0576857c56093ce9cae80f84b0e36acef0565ac9a974cfbb227dc557cb3db",
+        "old_full_file": "2c8d67460dc4ef5bc61b6c08131cb2380d7cab677c82bba700b8a3f3ae915062",
+        "old_full_file_offsets": "6cdcfafe0b90b43fdb348cebee4c3eb358cea7433eba21b2fda91fb1b23f3e5a",
+        "old_hunk": "571cfa4782ee2059522694de223e35a629b8827ab3ac2fe44f7d1f872405ce7e",
+        "old_window": "6f46150dd355d9812bc98ead7c675515ea1dc97bb3e04c3227ced5c9ac71f711",
+        "prefix": "db1f5af0a6036fd7e31eeded7adc19b96f3c939ffa54ec96d3b06771f618c6f6",
+        "source_header": "5c441bdfa90770a7924dab475b7e4824c38ff700441f6f0d4c45fda7a96e5946",
+        "target_header": "e311ae1cc9cc259154487b6f3d01ea7eced39e73e086874e7dddea78d2936354"
+      }
+    },
+    {
+      "blobs": {
+        "after": {
+          "bytes": 68294,
+          "mode": "100644",
+          "oid": "6479ea712f5315984d396d3c6e1cc1006c576e6a",
+          "sha256": "66d580a2ac4bff28112089f619efc0fdf280d7a994a7a5adcf84374b2a240033"
+        },
+        "before": {
+          "bytes": 68255,
+          "mode": "100644",
+          "oid": "722735c195221f257b6d81cec52f11d274df71fe",
+          "sha256": "49a198ea2faa96310987f97835424434e6044a63c3be4c652e0ccdb1366c82f1"
+        }
+      },
+      "candidate_record_sha256": "e86fad26223f6b4a51df279abd063918aec837cd650037c38a72ec9efffda5b3",
+      "case_id": "httpx-02-05dcf182f3da",
+      "checks": {
+        "at_least_eight_B_tokens_overlap_new_hunk": true,
+        "copied_span_equal": true,
+        "copied_span_occurrences_in_prefix": 1,
+        "copied_span_unique_in_prefix": true,
+        "edit_boundary_is_first_token_divergence": true,
+        "first_divergent_token_overlaps_new_hunk": true,
+        "full_file_fast_offset_mappings_valid": true,
+        "no_special_tokens": true,
+        "source_prefix_tokens_inside_window": 512,
+        "source_span_wholly_inside_old_window": true
+      },
+      "commit_timestamp_unix": 1664446151,
+      "global_index": 22,
+      "hunk": {
+        "hunk_ordinal": 1,
+        "new_edit_end_char": 19364,
+        "new_edit_end_utf8_byte": 19364,
+        "new_edit_start_char": 19325,
+        "new_edit_start_utf8_byte": 19325,
+        "new_line_count": 2,
+        "new_start_line": 577,
+        "old_edit_end_char": 19325,
+        "old_edit_end_utf8_byte": 19325,
+        "old_edit_start_char": 19325,
+        "old_edit_start_utf8_byte": 19325,
+        "old_line_count": 0,
+        "old_start_line": 576
+      },
+      "identity": {
+        "child": "cdde07f2aa3db1e0eab6d421e829529c272135d5",
+        "hunk_ordinal": 1,
+        "parent": "8152c4facd0f71e0f376287e41a0810a60fec9c6",
+        "path": "httpx/_client.py",
+        "repo": "httpx"
+      },
+      "path": "httpx/_client.py",
+      "repository_rank": 2,
+      "selection_checks": {
+        "A_hash_globally_unique": true,
+        "B_hash_globally_unique": true,
+        "at_most_three_cases_per_path": true,
+        "one_case_per_commit": true
+      },
+      "selection_score": "05dcf182f3dac5ec78d4e091e26a536e8930eaec4a107d21098ae41f9717156e",
+      "token_geometry": {
+        "b": 64,
+        "l": 512,
+        "maximum_model_input_position_id": 2622,
+        "maximum_predicted_position_id": 2623,
+        "n": 2048,
+        "new_edit_start_token": 4799,
+        "new_hunk_overlap_token_count": 9,
+        "new_hunk_overlap_tokens_in_first_b": 8,
+        "new_token_count": 16020,
+        "old_edit_start_token": 4799,
+        "old_token_count": 16012,
+        "old_window_start_token": 3775,
+        "old_window_tokens": 2027,
+        "source_start": 523,
+        "target_start": 2048
+      },
+      "token_hashes": {
+        "A": "194906c0fe6f1ec29f3e11b9c2e1652cab806d7d1a8375466a86c47dea63aebb",
+        "B": "8b3da19dff198f07bc4f54984a70fc2c71e5e76998459b1140ae92564265cbc4",
+        "new_full_file": "1df17d65cecde2f7d865706b599ca38e4f59c0d8e216fec046c8cab731e56a8e",
+        "new_full_file_offsets": "a1b8a99680d182d24b3ea01ea8bc714d50d35f82f488dcd51130c151c16f2b11",
+        "new_hunk": "689aae089e0a128889261a48a706930f4b91103488da5c5c2b3041a0f660e574",
+        "old_full_file": "e5cbcac2408df028c34adedcaebbf83051a878e6e3f3b19cd5bfe0c7ea31c12e",
+        "old_full_file_offsets": "488118ff7b9cfc4c4cd7b113d733d09c237bfa62bcd8ef429219b4e6fb9ea9da",
+        "old_hunk": "4a73eb3cc8b9cc87fd66f50f2bbde4b0ac5d3de7b1e7e9c360df69b5d1937e09",
+        "old_window": "6718204d6a2df614200dc06aba5d2b7660e4af7e8cfc4019b0d5d92873cf7d57",
+        "prefix": "6a547ca7cfcf65eb9e7e51415062e5fb395eeee1d2f0660cd2ea4c2990ebfb24",
+        "source_header": "5c441bdfa90770a7924dab475b7e4824c38ff700441f6f0d4c45fda7a96e5946",
+        "target_header": "e311ae1cc9cc259154487b6f3d01ea7eced39e73e086874e7dddea78d2936354"
+      }
+    },
+    {
+      "blobs": {
+        "after": {
+          "bytes": 16867,
+          "mode": "100644",
+          "oid": "3632783b9a758cd101aef882f8af9ea35e42e064",
+          "sha256": "70e7ac0b3871693414958db19762fb36e83ce1523988dfe907d8c01c3035e1ce"
+        },
+        "before": {
+          "bytes": 16927,
+          "mode": "100644",
+          "oid": "4d791b0825ec121abed00d826207b8abc83419a4",
+          "sha256": "755ed125e998b068a0d276a164ada4bdb6958c5780d1b8de2571d8c8dea5231f"
+        }
+      },
+      "candidate_record_sha256": "21db3be4d12db9792b24c21f26948f21b178fce5c4a5d3b16845abf6b4e4cb92",
+      "case_id": "httpx-03-07930d970f0b",
+      "checks": {
+        "at_least_eight_B_tokens_overlap_new_hunk": true,
+        "copied_span_equal": true,
+        "copied_span_occurrences_in_prefix": 1,
+        "copied_span_unique_in_prefix": true,
+        "edit_boundary_is_first_token_divergence": true,
+        "first_divergent_token_overlaps_new_hunk": true,
+        "full_file_fast_offset_mappings_valid": true,
+        "no_special_tokens": true,
+        "source_prefix_tokens_inside_window": 1027,
+        "source_span_wholly_inside_old_window": true
+      },
+      "commit_timestamp_unix": 1644408729,
+      "global_index": 23,
+      "hunk": {
+        "hunk_ordinal": 1,
+        "new_edit_end_char": 15406,
+        "new_edit_end_utf8_byte": 15406,
+        "new_edit_start_char": 14954,
+        "new_edit_start_utf8_byte": 14954,
+        "new_line_count": 8,
+        "new_start_line": 475,
+        "old_edit_end_char": 14954,
+        "old_edit_end_utf8_byte": 14954,
+        "old_edit_start_char": 14954,
+        "old_edit_start_utf8_byte": 14954,
+        "old_line_count": 0,
+        "old_start_line": 474
+      },
+      "identity": {
+        "child": "a4161062501a32ce258e9f990737d494bfe419aa",
+        "hunk_ordinal": 1,
+        "parent": "7d3a5347a9717169c00c73b71ba7c560e9a04443",
+        "path": "httpx/_utils.py",
+        "repo": "httpx"
+      },
+      "path": "httpx/_utils.py",
+      "repository_rank": 3,
+      "selection_checks": {
+        "A_hash_globally_unique": true,
+        "B_hash_globally_unique": true,
+        "at_most_three_cases_per_path": true,
+        "one_case_per_commit": true
+      },
+      "selection_score": "07930d970f0bd3f32691f8016e97955528f780f29bddef3e99aad427d8dafb67",
+      "token_geometry": {
+        "b": 64,
+        "l": 512,
+        "maximum_model_input_position_id": 2622,
+        "maximum_predicted_position_id": 2623,
+        "n": 2048,
+        "new_edit_start_token": 4289,
+        "new_hunk_overlap_token_count": 138,
+        "new_hunk_overlap_tokens_in_first_b": 64,
+        "new_token_count": 4774,
+        "old_edit_start_token": 4289,
+        "old_token_count": 4777,
+        "old_window_start_token": 2750,
+        "old_window_tokens": 2027,
+        "source_start": 1038,
+        "target_start": 2048
+      },
+      "token_hashes": {
+        "A": "63beb6138b6cf838930ddb350a0a0570b19e53e6a000562fda2a581af6c2515f",
+        "B": "d5db8cd9b168b41612e4b3d9591879e13f7c20f1d504e05b46ab27ea71948163",
+        "new_full_file": "49ddd2f4f835081c95c0a618abf59ddbfd4415cf9dbbf9e35b3c4bd1a4050da0",
+        "new_full_file_offsets": "61c6ed743153f05faf7d2782c8011c026b2846bd53986771361f000d3a0039c8",
+        "new_hunk": "acad502e8913e24c73aac42ad22e058a17b51b4fb250d31bda512c12520c635b",
+        "old_full_file": "91b6fbb850bb83ba0b6aa16358df62314acce18d61c7884c78abae33fbba0235",
+        "old_full_file_offsets": "be1407254d2387d89e6d03c47fe5fa338f273038ef9623c970d50c95b4c43732",
+        "old_hunk": "7a1911e09cacdf0ea1b0a7e4a5719808d2bff6495683bf886a6ee95eb2c7a10b",
+        "old_window": "4e634e2118f6481d1970843277aa9290c17b362be5eb787cd738cc2882694df9",
+        "prefix": "011c962e17f9c50b4fa9c5fb91539b60cc11dd8d0d4f233b3c72541564da0e04",
+        "source_header": "5c441bdfa90770a7924dab475b7e4824c38ff700441f6f0d4c45fda7a96e5946",
+        "target_header": "e311ae1cc9cc259154487b6f3d01ea7eced39e73e086874e7dddea78d2936354"
+      }
+    },
+    {
+      "blobs": {
+        "after": {
+          "bytes": 42791,
+          "mode": "100644",
+          "oid": "e1e45cf06b25a0bc9751d5e5ae22f85f304e2b4d",
+          "sha256": "81fad9bf1dc1d11d94edb2d3ec97cd2ade033275284fc95e1ce8a28fa4ded770"
+        },
+        "before": {
+          "bytes": 42771,
+          "mode": "100644",
+          "oid": "5af5c5d23c4d9cd27c62edee5d0eee7283872f5c",
+          "sha256": "e28b96c34ca6c98554620d790eef67c7344c9c72b313e31e1c8eecf2c1700ed3"
+        }
+      },
+      "candidate_record_sha256": "cd6afdbbb7ce0883121e99a91c2fd0c6816367017088c461f7a26396ae79eadd",
+      "case_id": "httpx-04-13c6fd3ff37b",
+      "checks": {
+        "at_least_eight_B_tokens_overlap_new_hunk": true,
+        "copied_span_equal": true,
+        "copied_span_occurrences_in_prefix": 1,
+        "copied_span_unique_in_prefix": true,
+        "edit_boundary_is_first_token_divergence": true,
+        "first_divergent_token_overlaps_new_hunk": true,
+        "full_file_fast_offset_mappings_valid": true,
+        "no_special_tokens": true,
+        "source_prefix_tokens_inside_window": 512,
+        "source_span_wholly_inside_old_window": true
+      },
+      "commit_timestamp_unix": 1694078689,
+      "global_index": 24,
+      "hunk": {
+        "hunk_ordinal": 1,
+        "new_edit_end_char": 16333,
+        "new_edit_end_utf8_byte": 16333,
+        "new_edit_start_char": 16246,
+        "new_edit_start_utf8_byte": 16246,
+        "new_line_count": 1,
+        "new_start_line": 470,
+        "old_edit_end_char": 16313,
+        "old_edit_end_utf8_byte": 16313,
+        "old_edit_start_char": 16246,
+        "old_edit_start_utf8_byte": 16246,
+        "old_line_count": 1,
+        "old_start_line": 470
+      },
+      "identity": {
+        "child": "e874351f04471029b2c5dcb2d0b50baccc7b9bc0",
+        "hunk_ordinal": 1,
+        "parent": "7ecd828237cc33f80bef657e33af368e94b8546c",
+        "path": "httpx/_models.py",
+        "repo": "httpx"
+      },
+      "path": "httpx/_models.py",
+      "repository_rank": 4,
+      "selection_checks": {
+        "A_hash_globally_unique": true,
+        "B_hash_globally_unique": true,
+        "at_most_three_cases_per_path": true,
+        "one_case_per_commit": true
+      },
+      "selection_score": "13c6fd3ff37bf963b4ddcf05f01220daa978fcadabb8ce15a5af6950c6023497",
+      "token_geometry": {
+        "b": 64,
+        "l": 512,
+        "maximum_model_input_position_id": 2622,
+        "maximum_predicted_position_id": 2623,
+        "n": 2048,
+        "new_edit_start_token": 3974,
+        "new_hunk_overlap_token_count": 17,
+        "new_hunk_overlap_tokens_in_first_b": 13,
+        "new_token_count": 10147,
+        "old_edit_start_token": 3974,
+        "old_token_count": 10143,
+        "old_window_start_token": 2950,
+        "old_window_tokens": 2027,
+        "source_start": 523,
+        "target_start": 2048
+      },
+      "token_hashes": {
+        "A": "535f5b476ca0d5c7922a480b2c3cf84f68ba1347442b96bd0e17f4c072b41e55",
+        "B": "6f398012bfaf2348484d3ec663d913c1d232b45c2bc57b4b9078fa031a6ecc44",
+        "new_full_file": "54901b13bf63dc056356b9096f13b934a025395e8f058bf03caeb60beefd15aa",
+        "new_full_file_offsets": "90ef2b592fceb6ac5434a7fa4252ef7841ab37447b2eaee4335c543c7d351065",
+        "new_hunk": "0f7266800a1c9a3172f66dce70fbeb98d94d8bc4cbfaaf53d2491f55dea2aca0",
+        "old_full_file": "eee9c27c77d748c741a71e0c7c6d6f19a49ebe30144cb8b4c8ee11792136c83e",
+        "old_full_file_offsets": "e9295bd44e429be2f7cbd7bef09bf63f60e7c0ae0328550215f178c32e9df817",
+        "old_hunk": "b6abfedfab90ba839498cebdc1bd0471693afeac044fd4c6d924c7ef15cc903a",
+        "old_window": "a957adbf597746cffda217085ea8d19e9a7744d85b0bf7fbd28077dff6390288",
+        "prefix": "c6d787146d6f62bc78e77c91ceecdab2dd6a1f0c6cb7121b62bc9218e59b5c52",
+        "source_header": "5c441bdfa90770a7924dab475b7e4824c38ff700441f6f0d4c45fda7a96e5946",
+        "target_header": "e311ae1cc9cc259154487b6f3d01ea7eced39e73e086874e7dddea78d2936354"
+      }
+    },
+    {
+      "blobs": {
+        "after": {
+          "bytes": 16735,
+          "mode": "100644",
+          "oid": "c44e3519a032d96ad2abf086a214e79027a329cf",
+          "sha256": "7fa1b6014527f567954ea5cc87770d90516b031513cd09e066d7c0b58e154575"
+        },
+        "before": {
+          "bytes": 16752,
+          "mode": "100644",
+          "oid": "a9a0aecd9b3e4e80d3e09a8899854c4eeef4424f",
+          "sha256": "4e094a9e831650b1cee72ef028039b7ec116fd220ef7a81aead4638a094b9ae0"
+        }
+      },
+      "candidate_record_sha256": "02cdc35aaeae3988db8d29810909a330914c8c9aac1196583296aa562460ede4",
+      "case_id": "httpx-05-188165ef6527",
+      "checks": {
+        "at_least_eight_B_tokens_overlap_new_hunk": true,
+        "copied_span_equal": true,
+        "copied_span_occurrences_in_prefix": 1,
+        "copied_span_unique_in_prefix": true,
+        "edit_boundary_is_first_token_divergence": true,
+        "first_divergent_token_overlaps_new_hunk": true,
+        "full_file_fast_offset_mappings_valid": true,
+        "no_special_tokens": true,
+        "source_prefix_tokens_inside_window": 137,
+        "source_span_wholly_inside_old_window": true
+      },
+      "commit_timestamp_unix": 1701943694,
+      "global_index": 25,
+      "hunk": {
+        "hunk_ordinal": 1,
+        "new_edit_end_char": 1970,
+        "new_edit_end_utf8_byte": 1970,
+        "new_edit_start_char": 1831,
+        "new_edit_start_utf8_byte": 1831,
+        "new_line_count": 2,
+        "new_start_line": 65,
+        "old_edit_end_char": 1987,
+        "old_edit_end_utf8_byte": 1987,
+        "old_edit_start_char": 1831,
+        "old_edit_start_utf8_byte": 1831,
+        "old_line_count": 2,
+        "old_start_line": 65
+      },
+      "identity": {
+        "child": "b471f01d668b9ef730e8843531b07b1c21b74c47",
+        "hunk_ordinal": 1,
+        "parent": "5b5f6d8e172910371b5901f6e21717097274c513",
+        "path": "httpx/_urlparse.py",
+        "repo": "httpx"
+      },
+      "path": "httpx/_urlparse.py",
+      "repository_rank": 5,
+      "selection_checks": {
+        "A_hash_globally_unique": true,
+        "B_hash_globally_unique": true,
+        "at_most_three_cases_per_path": true,
+        "one_case_per_commit": true
+      },
+      "selection_score": "188165ef65275f128feb94353ca5a9ceae86099bff7452bdd94e9d60d4c2a607",
+      "token_geometry": {
+        "b": 64,
+        "l": 512,
+        "maximum_model_input_position_id": 2622,
+        "maximum_predicted_position_id": 2623,
+        "n": 2048,
+        "new_edit_start_token": 649,
+        "new_hunk_overlap_token_count": 41,
+        "new_hunk_overlap_tokens_in_first_b": 38,
+        "new_token_count": 4742,
+        "old_edit_start_token": 649,
+        "old_token_count": 4744,
+        "old_window_start_token": 0,
+        "old_window_tokens": 2027,
+        "source_start": 148,
+        "target_start": 2048
+      },
+      "token_hashes": {
+        "A": "4b3afefee14a7c57e08073331d144d9b40e492513022c7ca089371dff2aefc7c",
+        "B": "df83fae084c04111f031af9913c4d9b6aa3fe39dc532886eb11b756d6caeb736",
+        "new_full_file": "da71596dcd0528ad8791a771023afdc017da827e846c74c0198d0dbce9d671a8",
+        "new_full_file_offsets": "f8319562d882185acfa0d1345c3eab6f3e102cce61173e0a912ad82c991f2c8a",
+        "new_hunk": "b6250b77c5d826f12bb20be37476052df47a6ecd3da8bf53bebc88f1380caf62",
+        "old_full_file": "a3ac9174113f07d60f474ba067f055eb254c286e45c880821d808b2bf9c32e31",
+        "old_full_file_offsets": "916c093cc83f763ce8933cd46788a9c640455b821784967527525fef06686dd3",
+        "old_hunk": "d0f5f614e3d59c46c9b8e781abeb632fc460c967e7b646d08831629e41eaae6a",
+        "old_window": "a9d58e450df0219d4ac536cbefdeaad9d8ed8974359f3bd3955e655b0e7e766e",
+        "prefix": "bae386a21b1509a8b32d66dc1c9d2b976d11d0b8775433fce1fe042dbe7b1948",
+        "source_header": "5c441bdfa90770a7924dab475b7e4824c38ff700441f6f0d4c45fda7a96e5946",
+        "target_header": "e311ae1cc9cc259154487b6f3d01ea7eced39e73e086874e7dddea78d2936354"
+      }
+    },
+    {
+      "blobs": {
+        "after": {
+          "bytes": 9812,
+          "mode": "100644",
+          "oid": "50e6798e9e13f3a44ef8b3a381006a00f3b798b4",
+          "sha256": "6cb64c4679e3ba10dbb7abce962b2cdc9cca7fc9c9fbec7971d958f45f26ee47"
+        },
+        "before": {
+          "bytes": 11705,
+          "mode": "100644",
+          "oid": "2230b77a9f1ff90d1e8a974e9412f56920275ad0",
+          "sha256": "6f0e561b73eb6b551bcdea2a50c9cc3680bf97f509792ce2d66b52963c89c0ac"
+        }
+      },
+      "candidate_record_sha256": "d0c3e39a664be99efc2b811c4ee6ff1d0b5056255153d12db66891ff9173fef7",
+      "case_id": "httpx-06-22b2e1fbb3b5",
+      "checks": {
+        "at_least_eight_B_tokens_overlap_new_hunk": true,
+        "copied_span_equal": true,
+        "copied_span_occurrences_in_prefix": 1,
+        "copied_span_unique_in_prefix": true,
+        "edit_boundary_is_first_token_divergence": true,
+        "first_divergent_token_overlaps_new_hunk": true,
+        "full_file_fast_offset_mappings_valid": true,
+        "no_special_tokens": true,
+        "source_prefix_tokens_inside_window": 512,
+        "source_span_wholly_inside_old_window": true
+      },
+      "commit_timestamp_unix": 1628851133,
+      "global_index": 26,
+      "hunk": {
+        "hunk_ordinal": 1,
+        "new_edit_end_char": 7133,
+        "new_edit_end_utf8_byte": 7133,
+        "new_edit_start_char": 7004,
+        "new_edit_start_utf8_byte": 7004,
+        "new_line_count": 2,
+        "new_start_line": 244,
+        "old_edit_end_char": 7255,
+        "old_edit_end_utf8_byte": 7255,
+        "old_edit_start_char": 7004,
+        "old_edit_start_utf8_byte": 7004,
+        "old_line_count": 4,
+        "old_start_line": 244
+      },
+      "identity": {
+        "child": "acb5e6ac500fbe172f5958f480866da719aeb858",
+        "hunk_ordinal": 1,
+        "parent": "77246617ca6b5d282f3c3191a8532e5158005077",
+        "path": "httpx/_decoders.py",
+        "repo": "httpx"
+      },
+      "path": "httpx/_decoders.py",
+      "repository_rank": 6,
+      "selection_checks": {
+        "A_hash_globally_unique": true,
+        "B_hash_globally_unique": true,
+        "at_most_three_cases_per_path": true,
+        "one_case_per_commit": true
+      },
+      "selection_score": "22b2e1fbb3b548491154dd93a4081f398be63da37f945f2af4f3eeb9f42b7c2a",
+      "token_geometry": {
+        "b": 64,
+        "l": 512,
+        "maximum_model_input_position_id": 2622,
+        "maximum_predicted_position_id": 2623,
+        "n": 2048,
+        "new_edit_start_token": 1838,
+        "new_hunk_overlap_token_count": 36,
+        "new_hunk_overlap_tokens_in_first_b": 27,
+        "new_token_count": 2526,
+        "old_edit_start_token": 1838,
+        "old_token_count": 3004,
+        "old_window_start_token": 814,
+        "old_window_tokens": 2027,
+        "source_start": 523,
+        "target_start": 2048
+      },
+      "token_hashes": {
+        "A": "5b70d9f0d64610c27d514794d4ee4f06a35cc2e193f3320ebdf0a99d4d060766",
+        "B": "193b2b118d9937ea754c02f3feef824a7bd95eedd87e804186e7bfd368296363",
+        "new_full_file": "bf71a9070d5e8a63a4b7e1eed3f2b14adce4608ff767aab098e2e70d9808acb0",
+        "new_full_file_offsets": "5649c59524d0f72b3fae7d8f5737283c41fa62bb048df2f44bff59948fd5853a",
+        "new_hunk": "8344a590bfa6757d9abec4c2960ff3eda4e113e588e4d14fcaf7094f10a3d978",
+        "old_full_file": "5528242a7ee47de4cbbb6ec1899ff70584b3526ff229e2b826e2f7ba07490963",
+        "old_full_file_offsets": "d4300ea32b079d569def3d4318dbc309dcefb3a133a18e0925d5677d91417fbf",
+        "old_hunk": "924ce00e8d7af3ffce8559bb9225664c343d699f16be4e70b97b066128ee911a",
+        "old_window": "b25ee41b68360c82efdc57ade9c67b45365e5f8c0eac90cbdbbefb3e19ce985a",
+        "prefix": "1f304c2031fba3eddce43c3c461a13ee82fe50df2c27947b3d44cf36bd0fc28a",
+        "source_header": "5c441bdfa90770a7924dab475b7e4824c38ff700441f6f0d4c45fda7a96e5946",
+        "target_header": "e311ae1cc9cc259154487b6f3d01ea7eced39e73e086874e7dddea78d2936354"
+      }
+    },
+    {
+      "blobs": {
+        "after": {
+          "bytes": 15783,
+          "mode": "100644",
+          "oid": "adb57d5fc0a14b79d501a1ecf47ccff047ea01db",
+          "sha256": "f57f425c8d7a0a1b1e75e3c1c239bb047ccb5a9ab54cf06e22ce7406c417cacb"
+        },
+        "before": {
+          "bytes": 15795,
+          "mode": "100644",
+          "oid": "98e12e23c75296be01554286f8edb23b8bc6975b",
+          "sha256": "9dac8cfcdcfdd4020c5a9c6f3b613f819b3871fe95a6f557327ab9a6c5b96c71"
+        }
+      },
+      "candidate_record_sha256": "39a19942233ffa118dec8ba93de6a169d908849f7350d7b364f409dfe98dc434",
+      "case_id": "httpx-07-24c71de7fb96",
+      "checks": {
+        "at_least_eight_B_tokens_overlap_new_hunk": true,
+        "copied_span_equal": true,
+        "copied_span_occurrences_in_prefix": 1,
+        "copied_span_unique_in_prefix": true,
+        "edit_boundary_is_first_token_divergence": true,
+        "first_divergent_token_overlaps_new_hunk": true,
+        "full_file_fast_offset_mappings_valid": true,
+        "no_special_tokens": true,
+        "source_prefix_tokens_inside_window": 129,
+        "source_span_wholly_inside_old_window": true
+      },
+      "commit_timestamp_unix": 1702302952,
+      "global_index": 27,
+      "hunk": {
+        "hunk_ordinal": 1,
+        "new_edit_end_char": 2303,
+        "new_edit_end_utf8_byte": 2303,
+        "new_edit_start_char": 2274,
+        "new_edit_start_utf8_byte": 2274,
+        "new_line_count": 1,
+        "new_start_line": 73,
+        "old_edit_end_char": 2305,
+        "old_edit_end_utf8_byte": 2305,
+        "old_edit_start_char": 2274,
+        "old_edit_start_utf8_byte": 2274,
+        "old_line_count": 1,
+        "old_start_line": 73
+      },
+      "identity": {
+        "child": "f8981f3d124f9b8db9073fd5c8afa11acb55a738",
+        "hunk_ordinal": 1,
+        "parent": "b471f01d668b9ef730e8843531b07b1c21b74c47",
+        "path": "httpx/_main.py",
+        "repo": "httpx"
+      },
+      "path": "httpx/_main.py",
+      "repository_rank": 7,
+      "selection_checks": {
+        "A_hash_globally_unique": true,
+        "B_hash_globally_unique": true,
+        "at_most_three_cases_per_path": true,
+        "one_case_per_commit": true
+      },
+      "selection_score": "24c71de7fb969ad3b0d72acf20bdfa77f01ed72331b1aa3a6fc62b1f2cce3ae5",
+      "token_geometry": {
+        "b": 64,
+        "l": 512,
+        "maximum_model_input_position_id": 2622,
+        "maximum_predicted_position_id": 2623,
+        "n": 2048,
+        "new_edit_start_token": 641,
+        "new_hunk_overlap_token_count": 10,
+        "new_hunk_overlap_tokens_in_first_b": 8,
+        "new_token_count": 4385,
+        "old_edit_start_token": 641,
+        "old_token_count": 4389,
+        "old_window_start_token": 0,
+        "old_window_tokens": 2027,
+        "source_start": 140,
+        "target_start": 2048
+      },
+      "token_hashes": {
+        "A": "c02a397fed0e9890ebc13f4e5886793adf4abf5509e18e6b86c8a29f30661e95",
+        "B": "be1d658745e5f630e7bac6237ecef1416ef8ecdf412dcc16cea12b13a10efafb",
+        "new_full_file": "f035c26d4b77ac7070b2a5ff6a94b6dba9ffb31d3db073bb638aa2ad8f6e566e",
+        "new_full_file_offsets": "3e5f1670e5b59ca04dda32a16cf3fe6190e8821dd7af3ba33d28e7f31ed1272c",
+        "new_hunk": "60299665d8e41016231151ccde17f2f3613dac7fb8327e756f94bb32f97b98f0",
+        "old_full_file": "8f21add892ae613e8fc0659a240addd783859515976aeaa73ca30af7f36b232e",
+        "old_full_file_offsets": "32d091df432150aa886fe7b0ad015a4059fd2136acc7c80af22ea11c5a66c514",
+        "old_hunk": "ecdf1a868f158296e37a71fd3023a6425923f668eb5db442edb688d28a386bab",
+        "old_window": "f81b3237d844265ff9c5c467b47d4d1ec3e415fe2a43c7c32f2a5ad973ab2893",
+        "prefix": "680d2545a9ebda2fb7c797075dfab24f00b63fac7c5f85915a665c12203cc034",
+        "source_header": "5c441bdfa90770a7924dab475b7e4824c38ff700441f6f0d4c45fda7a96e5946",
+        "target_header": "e311ae1cc9cc259154487b6f3d01ea7eced39e73e086874e7dddea78d2936354"
+      }
+    },
+    {
+      "blobs": {
+        "after": {
+          "bytes": 68142,
+          "mode": "100644",
+          "oid": "9a759deaee566499a3ed2aaf06b78b99cf3f3e8b",
+          "sha256": "25000fee4ee1509b254e369df5b2b596ba702696106bfe3a2211e0ec2e49e1ee"
+        },
+        "before": {
+          "bytes": 68106,
+          "mode": "100644",
+          "oid": "1f9f3beb56aae687a9c2fd6d70f450fc6483bb99",
+          "sha256": "ab294fe28fd9c5052b14573076bbd43eaf92f10ccb799f958c3eede4879cc422"
+        }
+      },
+      "candidate_record_sha256": "e61316c817f2a43959977a909b5f0d455e58a43bf8909e1ef43136d9bd28bd0c",
+      "case_id": "httpx-08-26d57090bba9",
+      "checks": {
+        "at_least_eight_B_tokens_overlap_new_hunk": true,
+        "copied_span_equal": true,
+        "copied_span_occurrences_in_prefix": 1,
+        "copied_span_unique_in_prefix": true,
+        "edit_boundary_is_first_token_divergence": true,
+        "first_divergent_token_overlaps_new_hunk": true,
+        "full_file_fast_offset_mappings_valid": true,
+        "no_special_tokens": true,
+        "source_prefix_tokens_inside_window": 512,
+        "source_span_wholly_inside_old_window": true
+      },
+      "commit_timestamp_unix": 1678709181,
+      "global_index": 28,
+      "hunk": {
+        "hunk_ordinal": 1,
+        "new_edit_end_char": 44455,
+        "new_edit_end_utf8_byte": 44455,
+        "new_edit_start_char": 44345,
+        "new_edit_start_utf8_byte": 44345,
+        "new_line_count": 2,
+        "new_start_line": 1314,
+        "old_edit_end_char": 44419,
+        "old_edit_end_utf8_byte": 44419,
+        "old_edit_start_char": 44345,
+        "old_edit_start_utf8_byte": 44345,
+        "old_line_count": 1,
+        "old_start_line": 1314
+      },
+      "identity": {
+        "child": "c5e9c82c909d14884e1616a7a25ec44cf0694e98",
+        "hunk_ordinal": 1,
+        "parent": "ead8010a5782baf57517fb1a50b2b855d41f5161",
+        "path": "httpx/_client.py",
+        "repo": "httpx"
+      },
+      "path": "httpx/_client.py",
+      "repository_rank": 8,
+      "selection_checks": {
+        "A_hash_globally_unique": true,
+        "B_hash_globally_unique": true,
+        "at_most_three_cases_per_path": true,
+        "one_case_per_commit": true
+      },
+      "selection_score": "26d57090bba9bd6a4f20659294bf56e6c1e27c91b19b5b62fbf4e59a5b095d8d",
+      "token_geometry": {
+        "b": 64,
+        "l": 512,
+        "maximum_model_input_position_id": 2622,
+        "maximum_predicted_position_id": 2623,
+        "n": 2048,
+        "new_edit_start_token": 10529,
+        "new_hunk_overlap_token_count": 28,
+        "new_hunk_overlap_tokens_in_first_b": 19,
+        "new_token_count": 15984,
+        "old_edit_start_token": 10529,
+        "old_token_count": 15974,
+        "old_window_start_token": 9505,
+        "old_window_tokens": 2027,
+        "source_start": 523,
+        "target_start": 2048
+      },
+      "token_hashes": {
+        "A": "aa86b028db1b2098cf226723ba48c3ce26fa94f6b5bf5e94c570289adda32789",
+        "B": "8e01362854f2829c6e3ca31b3fd5083194badb046afda778fc18782d94e84ba0",
+        "new_full_file": "dd6b6fb119744aa69d7bbcbf152298a1c6794f7931c51a0da61d59f7c8073db5",
+        "new_full_file_offsets": "a3ee2ef5ef15d5680ca81417b4ac8b18d2de70a3174cad0de2725b78b830389d",
+        "new_hunk": "5500360deed9f06c195a7dea3542efd27103ebdfecd2ee6109f6d47b655c88a0",
+        "old_full_file": "86383d5ed1140895421d4855891a9da0d85457c1e9d1a4fbddb83dc16c562d69",
+        "old_full_file_offsets": "7066d1c40341a04e0ee0397780a65d2a84e6dc6267af7f9ee7ae0863dc506f43",
+        "old_hunk": "c24071eec2cc2b9624d44f8fccf7bef431c2b031f4e2a391dcc9169d6fbd9d09",
+        "old_window": "216ff2537532d3a4f7570eca7a40e0c3a70545e5fac255c479d8ca411f846212",
+        "prefix": "a6b286e4c66a65d9671e95fc29eb752cf1f7d307fbe4d69e25fc40188a420a13",
+        "source_header": "5c441bdfa90770a7924dab475b7e4824c38ff700441f6f0d4c45fda7a96e5946",
+        "target_header": "e311ae1cc9cc259154487b6f3d01ea7eced39e73e086874e7dddea78d2936354"
+      }
+    },
+    {
+      "blobs": {
+        "after": {
+          "bytes": 16774,
+          "mode": "100644",
+          "oid": "e1ba8dcdb76f3d304992b4265ec826d0bf24dac7",
+          "sha256": "5106c8d25dfdb26421e54a65c4502d2d87eec52c75702fc93e2be104f0525a09"
+        },
+        "before": {
+          "bytes": 16669,
+          "mode": "100644",
+          "oid": "69ff0b4b02eaa6ddfb1c1948d553244ac6e3099e",
+          "sha256": "26f163ae8eec747a21cd7c326f06002d34c6cb631a911a5f16b7814d0bbd038c"
+        }
+      },
+      "candidate_record_sha256": "4ed1484ab5286f1f621ad077434e4f29eecb9f6ab4cac08b2eb55b81d6cc78c4",
+      "case_id": "httpx-09-29727f0b7b38",
+      "checks": {
+        "at_least_eight_B_tokens_overlap_new_hunk": true,
+        "copied_span_equal": true,
+        "copied_span_occurrences_in_prefix": 1,
+        "copied_span_unique_in_prefix": true,
+        "edit_boundary_is_first_token_divergence": true,
+        "first_divergent_token_overlaps_new_hunk": true,
+        "full_file_fast_offset_mappings_valid": true,
+        "no_special_tokens": true,
+        "source_prefix_tokens_inside_window": 512,
+        "source_span_wholly_inside_old_window": true
+      },
+      "commit_timestamp_unix": 1686301616,
+      "global_index": 29,
+      "hunk": {
+        "hunk_ordinal": 1,
+        "new_edit_end_char": 9614,
+        "new_edit_end_utf8_byte": 9614,
+        "new_edit_start_char": 9470,
+        "new_edit_start_utf8_byte": 9470,
+        "new_line_count": 2,
+        "new_start_line": 263,
+        "old_edit_end_char": 9470,
+        "old_edit_end_utf8_byte": 9470,
+        "old_edit_start_char": 9470,
+        "old_edit_start_utf8_byte": 9470,
+        "old_line_count": 0,
+        "old_start_line": 262
+      },
+      "identity": {
+        "child": "920333ea98118e9cf617f246905d7b202510941c",
+        "hunk_ordinal": 1,
+        "parent": "301b8fb03a81447c5b5ab1ca991202e10826fbda",
+        "path": "httpx/_urlparse.py",
+        "repo": "httpx"
+      },
+      "path": "httpx/_urlparse.py",
+      "repository_rank": 9,
+      "selection_checks": {
+        "A_hash_globally_unique": true,
+        "B_hash_globally_unique": true,
+        "at_most_three_cases_per_path": true,
+        "one_case_per_commit": true
+      },
+      "selection_score": "29727f0b7b381547ab357a081700a96379bfdddb49ae730fdb358bbb2b0dd185",
+      "token_geometry": {
+        "b": 64,
+        "l": 512,
+        "maximum_model_input_position_id": 2622,
+        "maximum_predicted_position_id": 2623,
+        "n": 2048,
+        "new_edit_start_token": 2694,
+        "new_hunk_overlap_token_count": 31,
+        "new_hunk_overlap_tokens_in_first_b": 30,
+        "new_token_count": 4757,
+        "old_edit_start_token": 2694,
+        "old_token_count": 4719,
+        "old_window_start_token": 1670,
+        "old_window_tokens": 2027,
+        "source_start": 523,
+        "target_start": 2048
+      },
+      "token_hashes": {
+        "A": "04039f0e121fd8b0d2acc2d26b50c49cedc870f89baaa047642e0885d3f02cdc",
+        "B": "738e8ec2500f6c124a816beafa0afba3d43e2294bdac388f84dee07fa3421230",
+        "new_full_file": "ad201deddb9e1f0b06157df8ef907ef69f372d5903779e8efc5b47d59373d15f",
+        "new_full_file_offsets": "8a0889780b657232495c089daeaa9547e61ab78e440cea75e02474eee202dcf3",
+        "new_hunk": "20c07f290480b1c53ec682eb9f3a2a2f9f2c60adeccbbc3440042bcff5b989d0",
+        "old_full_file": "ce71c5a53bb1fd0e8e6bf7157eb6bbc56f391cf76cf06c40f5f2cb56a433de55",
+        "old_full_file_offsets": "98137a523fd2716cbb25fe4869ef54f79239a4837ed0c218a636a751a817ceb2",
+        "old_hunk": "70d7be761f940e13353fe869b0ef04bcebca3770f8df25613b8545a411b27030",
+        "old_window": "36f1a13d1d9bc2a64f0ff1c12c4ffc0f526e6f9c28ea9afe929a33ad4e705e3e",
+        "prefix": "b3def3848817e69e907bdf9d62c72a996e11792ce40e27015df0552311929cc8",
+        "source_header": "5c441bdfa90770a7924dab475b7e4824c38ff700441f6f0d4c45fda7a96e5946",
+        "target_header": "e311ae1cc9cc259154487b6f3d01ea7eced39e73e086874e7dddea78d2936354"
+      }
+    }
+  ],
+  "schema_version": "e4e-code-diff-samples-v1",
+  "selection": {
+    "cases_per_repository": 10,
+    "global_A_hashes_unique": true,
+    "global_B_hashes_unique": true,
+    "maximum_cases_per_commit": 1,
+    "maximum_cases_per_path": 3,
+    "pre_freeze_eligible_pool_counts": {
+      "flask": 23,
+      "httpx": 88,
+      "requests": 18
+    },
+    "score_domain": "e4e-code-diff-replay-v1\\0",
+    "selected_identity_sha256": "0e1684df882fe9abc544d66f34f19ec743306410cf18165b4e9b915ca15c126c",
+    "sort": "selection_score ascending, then displayed identity tuple"
+  },
+  "status": "frozen_before_e4e_model_forward",
+  "tokenizer": {
+    "add_special_tokens": false,
+    "all_special_id_count": 17,
+    "all_special_ids_sha256": "82af92f300e56704ff3cc9fb24ef3eb9de2bdd54e2cb0f519b5a55dce37cda91",
+    "boundary_mapping": "full-file fast-tokenizer character offsets",
+    "class": "GPT2Tokenizer",
+    "files": [
+      {
+        "bytes": 2104556,
+        "path": "tokenizer.json",
+        "sha256": "9ca9acddb6525a194ec8ac7a87f24fbba7232a9a15ffa1af0c1224fcd888e47c"
+      },
+      {
+        "bytes": 3658,
+        "path": "tokenizer_config.json",
+        "sha256": "4bb9af56a342753d39374f4016a16574cab299fe088e896f425ce3c433f61424"
+      },
+      {
+        "bytes": 831,
+        "path": "special_tokens_map.json",
+        "sha256": "e786b595b9a23148bf1630df78d9037a048ea671e48bfd3549a1e3c233742bb3"
+      },
+      {
+        "bytes": 466391,
+        "path": "merges.txt",
+        "sha256": "0b54e8aa4e53d5383e2e4bc635a56b43f9647f7b13832d5d9ecd8f82dac4f510"
+      },
+      {
+        "bytes": 800662,
+        "path": "vocab.json",
+        "sha256": "82b84012e3add4d01d12ba14442026e49b8cbbaead1f79ecf3d919784f82dc79"
+      }
+    ],
+    "is_fast": true,
+    "model_id": "HuggingFaceTB/SmolLM2-1.7B",
+    "revision": "effd688a12921b4cc83e3312b6feb579f70f9c71",
+    "source_header_token_count": 11,
+    "source_header_utf8_sha256": "95a89131b9bed1e37a90c5d255b34eabea6b8f83c27e5d9605add64a1cf9cedd",
+    "target_header_token_count": 10,
+    "target_header_utf8_sha256": "6267ea9784f9875a7247964bd9b0bb9db35d4eb03fbd3c34f5d862beaebe29bd"
+  }
+}

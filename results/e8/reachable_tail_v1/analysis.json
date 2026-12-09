@@ -1,0 +1,676 @@
+{
+  "claim_scope": {
+    "generalization_beyond_frozen_cell_allowed": false,
+    "input_prefill_not_improved": true,
+    "oracle_address": true,
+    "oracle_state_fraction_not_recomputation_cost": true,
+    "reachable_suffix_forward": true
+  },
+  "protocol_sha256": "5fcafb5f22f0b94252e53e1c5664e9f4b10d4be06bba64524ae885a9641c54ed",
+  "results": {
+    "bootstrap": {
+      "confidence": 0.95,
+      "loss_max_t_critical": 2.442572349925636,
+      "pairing": "all paths within case",
+      "resamples": 10000,
+      "seed": 20260728,
+      "stratification": "content_seed",
+      "task_difference_max_t_critical": 2.407601015342378,
+      "unit": "case"
+    },
+    "decision": {
+      "reachable_quality_speed_interval_present": false,
+      "scope": "frozen SmolLM2 E8 primary cell only",
+      "surviving_non_pf_paths": [],
+      "verdict": "NO-GO"
+    },
+    "pareto_path_ids": [
+      "tail_k027",
+      "tail_k078",
+      "tail_k155",
+      "tail_k512"
+    ],
+    "path_statistics": [
+      {
+        "accuracy": 0.7112847222222223,
+        "accuracy_ci95_high": 0.7289930555555556,
+        "accuracy_ci95_low": 0.6932291666666667,
+        "greedy_pf_relative_em64": 0.0,
+        "greedy_pf_relative_token_agreement": 0.034895833333333334,
+        "joint_gate_pass": false,
+        "k": 1,
+        "loss_pointwise_ci95_high": 30.60807291666666,
+        "loss_pointwise_ci95_low": 26.99652777777778,
+        "loss_simultaneous_ci95_high": 31.0403996799705,
+        "loss_simultaneous_ci95_low": 26.529044764473944,
+        "mapped_tokens": 511,
+        "paired_pf_minus_candidate_task_ms": 8.349587673611111,
+        "paired_task_difference_pointwise_ci95_high": 14.385344814724391,
+        "paired_task_difference_pointwise_ci95_low": 2.3442067972819016,
+        "paired_task_difference_simultaneous_ci95_high": 15.757423710139552,
+        "paired_task_difference_simultaneous_ci95_low": 0.9417516370826711,
+        "pareto_nondominated": false,
+        "path_id": "tail_k001",
+        "peak_incremental_allocated_bytes_max": 1308622848,
+        "pf_over_candidate_task_ratio": 1.0129922500056456,
+        "pf_relative_accuracy_loss_pp": 28.78472222222222,
+        "quality_gate_pass": false,
+        "replay_median_ci95_high": 26.09100341796875,
+        "replay_median_ci95_low": 25.8831787109375,
+        "replay_median_cuda_ms": 25.97662353515625,
+        "speed_gate_pass": true,
+        "task_mean_cuda_ms": 642.6590983072916,
+        "task_median_ci95_high": 655.6672973632812,
+        "task_median_ci95_low": 650.2122802734375,
+        "task_median_cuda_ms": 652.8800354003906,
+        "task_ratio_ci95_high": 1.022504041246262,
+        "task_ratio_ci95_low": 1.0036305411956508
+      },
+      {
+        "accuracy": 0.7951388888888888,
+        "accuracy_ci95_high": 0.8161458333333333,
+        "accuracy_ci95_low": 0.7737847222222223,
+        "greedy_pf_relative_em64": 0.06666666666666667,
+        "greedy_pf_relative_token_agreement": 0.14270833333333333,
+        "joint_gate_pass": false,
+        "k": 27,
+        "loss_pointwise_ci95_high": 22.552083333333332,
+        "loss_pointwise_ci95_low": 18.28125,
+        "loss_simultaneous_ci95_high": 23.030652998503164,
+        "loss_simultaneous_ci95_low": 17.76795811260795,
+        "mapped_tokens": 485,
+        "paired_pf_minus_candidate_task_ms": 8.695746527777779,
+        "paired_task_difference_pointwise_ci95_high": 13.720363074408635,
+        "paired_task_difference_pointwise_ci95_low": 3.739032118055556,
+        "paired_task_difference_simultaneous_ci95_high": 14.837686292860242,
+        "paired_task_difference_simultaneous_ci95_low": 2.5538067626953147,
+        "pareto_nondominated": true,
+        "path_id": "tail_k027",
+        "peak_incremental_allocated_bytes_max": 1308622848,
+        "pf_over_candidate_task_ratio": 1.0135381774111254,
+        "pf_relative_accuracy_loss_pp": 20.399305555555557,
+        "quality_gate_pass": false,
+        "replay_median_ci95_high": 26.695343017578125,
+        "replay_median_ci95_low": 26.479217529296875,
+        "replay_median_cuda_ms": 26.59344482421875,
+        "speed_gate_pass": true,
+        "task_mean_cuda_ms": 642.312939453125,
+        "task_median_ci95_high": 656.3490600585938,
+        "task_median_ci95_low": 651.4487915039062,
+        "task_median_cuda_ms": 652.93359375,
+        "task_ratio_ci95_high": 1.0214543686647186,
+        "task_ratio_ci95_low": 1.0057933053058459
+      },
+      {
+        "accuracy": 0.9029513888888889,
+        "accuracy_ci95_high": 0.9189236111111111,
+        "accuracy_ci95_low": 0.8855902777777778,
+        "greedy_pf_relative_em64": 0.06666666666666667,
+        "greedy_pf_relative_token_agreement": 0.2786458333333333,
+        "joint_gate_pass": false,
+        "k": 78,
+        "loss_pointwise_ci95_high": 11.337239583333327,
+        "loss_pointwise_ci95_low": 8.020833333333334,
+        "loss_simultaneous_ci95_high": 11.684027777777779,
+        "loss_simultaneous_ci95_low": 7.552083333333333,
+        "mapped_tokens": 434,
+        "paired_pf_minus_candidate_task_ms": 8.364077419704861,
+        "paired_task_difference_pointwise_ci95_high": 12.722171444363063,
+        "paired_task_difference_pointwise_ci95_low": 3.8063138665093317,
+        "paired_task_difference_simultaneous_ci95_high": 13.870136618039052,
+        "paired_task_difference_simultaneous_ci95_low": 2.8580182213706715,
+        "pareto_nondominated": true,
+        "path_id": "tail_k078",
+        "peak_incremental_allocated_bytes_max": 1308622848,
+        "pf_over_candidate_task_ratio": 1.01301509000197,
+        "pf_relative_accuracy_loss_pp": 9.618055555555555,
+        "quality_gate_pass": false,
+        "replay_median_ci95_high": 27.0374755859375,
+        "replay_median_ci95_low": 26.8975830078125,
+        "replay_median_cuda_ms": 26.950592041015625,
+        "speed_gate_pass": true,
+        "task_mean_cuda_ms": 642.644608561198,
+        "task_median_ci95_high": 655.5379943847656,
+        "task_median_ci95_low": 651.0460205078125,
+        "task_median_cuda_ms": 652.4683532714844,
+        "task_ratio_ci95_high": 1.0198673409748724,
+        "task_ratio_ci95_low": 1.0059052370792891
+      },
+      {
+        "accuracy": 0.9625,
+        "accuracy_ci95_high": 0.9717013888888889,
+        "accuracy_ci95_low": 0.9520833333333333,
+        "greedy_pf_relative_em64": 0.36666666666666664,
+        "greedy_pf_relative_token_agreement": 0.5833333333333334,
+        "joint_gate_pass": false,
+        "k": 155,
+        "loss_pointwise_ci95_high": 4.704861111111111,
+        "loss_pointwise_ci95_low": 2.7430555555555554,
+        "loss_simultaneous_ci95_high": 4.876892226531474,
+        "loss_simultaneous_ci95_low": 2.4494966623574146,
+        "mapped_tokens": 357,
+        "paired_pf_minus_candidate_task_ms": 6.857047526041667,
+        "paired_task_difference_pointwise_ci95_high": 12.941729125976561,
+        "paired_task_difference_pointwise_ci95_low": 0.9712585449218755,
+        "paired_task_difference_simultaneous_ci95_high": 14.276094875107455,
+        "paired_task_difference_simultaneous_ci95_low": -0.5619998230241219,
+        "pareto_nondominated": true,
+        "path_id": "tail_k155",
+        "peak_incremental_allocated_bytes_max": 1278148608,
+        "pf_over_candidate_task_ratio": 1.010645082798345,
+        "pf_relative_accuracy_loss_pp": 3.6631944444444446,
+        "quality_gate_pass": false,
+        "replay_median_ci95_high": 29.596710205078125,
+        "replay_median_ci95_low": 29.51312255859375,
+        "replay_median_cuda_ms": 29.54534912109375,
+        "speed_gate_pass": false,
+        "task_mean_cuda_ms": 644.1516384548611,
+        "task_median_ci95_high": 659.6233215332031,
+        "task_median_ci95_low": 652.6713256835938,
+        "task_median_cuda_ms": 655.1186218261719,
+        "task_ratio_ci95_high": 1.0201746104044305,
+        "task_ratio_ci95_low": 1.0015013114120723
+      },
+      {
+        "accuracy": 0.9991319444444444,
+        "accuracy_ci95_high": 0.9998263888888889,
+        "accuracy_ci95_low": 0.9982638888888888,
+        "greedy_pf_relative_em64": 1.0,
+        "greedy_pf_relative_token_agreement": 1.0,
+        "joint_gate_pass": false,
+        "k": 512,
+        "loss_pointwise_ci95_high": 0.0,
+        "loss_pointwise_ci95_low": 0.0,
+        "loss_simultaneous_ci95_high": 0.0,
+        "loss_simultaneous_ci95_low": 0.0,
+        "mapped_tokens": 0,
+        "paired_pf_minus_candidate_task_ms": 0.0,
+        "paired_task_difference_pointwise_ci95_high": 0.0,
+        "paired_task_difference_pointwise_ci95_low": 0.0,
+        "paired_task_difference_simultaneous_ci95_high": 0.0,
+        "paired_task_difference_simultaneous_ci95_low": 0.0,
+        "pareto_nondominated": true,
+        "path_id": "tail_k512",
+        "peak_incremental_allocated_bytes_max": 1207959552,
+        "pf_over_candidate_task_ratio": 1.0,
+        "pf_relative_accuracy_loss_pp": 0.0,
+        "quality_gate_pass": false,
+        "replay_median_ci95_high": 34.20147705078125,
+        "replay_median_ci95_low": 34.163055419921875,
+        "replay_median_cuda_ms": 34.184661865234375,
+        "speed_gate_pass": false,
+        "task_mean_cuda_ms": 651.0086859809028,
+        "task_median_ci95_high": 665.7485961914062,
+        "task_median_ci95_low": 658.4923095703125,
+        "task_median_cuda_ms": 661.0761108398438,
+        "task_ratio_ci95_high": 1.0,
+        "task_ratio_ci95_low": 1.0
+      }
+    ]
+  },
+  "run_fingerprint": "942087debc260ac27d2770a64bca0296657753df74a44444acd140741552a4a9",
+  "schema_version": "e8-reachable-tail-analysis-v1",
+  "sources": {
+    "cases": [
+      {
+        "case_id": "e8--wt2-s11-r00-g000",
+        "path": "results/raw/remote/e8/reachable_tail_v1/shard_000_of_002/cases/e8--wt2-s11-r00-g000.json",
+        "sha256": "02db9366484191c9a18a99c3b281a934f622e665f7fdba0a4155a17d54232784"
+      },
+      {
+        "case_id": "e8--wt2-s11-r01-g001",
+        "path": "results/raw/remote/e8/reachable_tail_v1/shard_001_of_002/cases/e8--wt2-s11-r01-g001.json",
+        "sha256": "de2bb17610e50463549e10c2dcafa8c0a9df5cee3412d27ec973f7ec7b94e6b6"
+      },
+      {
+        "case_id": "e8--wt2-s11-r02-g002",
+        "path": "results/raw/remote/e8/reachable_tail_v1/shard_000_of_002/cases/e8--wt2-s11-r02-g002.json",
+        "sha256": "9b34ea850b67d610d37bd1aedb2040d93d7bf562f5c78d093f267cc6d34003e2"
+      },
+      {
+        "case_id": "e8--wt2-s11-r03-g003",
+        "path": "results/raw/remote/e8/reachable_tail_v1/shard_001_of_002/cases/e8--wt2-s11-r03-g003.json",
+        "sha256": "57ff9c2b6bf5871ca86fe127cd3fa21d01fec1c1f5b49126c139c0daa8a0081c"
+      },
+      {
+        "case_id": "e8--wt2-s11-r04-g004",
+        "path": "results/raw/remote/e8/reachable_tail_v1/shard_000_of_002/cases/e8--wt2-s11-r04-g004.json",
+        "sha256": "e79b52839d4505a9357085df038d476a404a786e061f066bf31a587da335dbf3"
+      },
+      {
+        "case_id": "e8--wt2-s11-r05-g005",
+        "path": "results/raw/remote/e8/reachable_tail_v1/shard_001_of_002/cases/e8--wt2-s11-r05-g005.json",
+        "sha256": "bbde61d8511cdd7592c387017f6f9784818aa997fdc2cdd0a32a7bcd146658ba"
+      },
+      {
+        "case_id": "e8--wt2-s11-r06-g006",
+        "path": "results/raw/remote/e8/reachable_tail_v1/shard_000_of_002/cases/e8--wt2-s11-r06-g006.json",
+        "sha256": "e94354d0a3063a542c5db087633baf2356ff117b3579dda6181c19d8c8c744bd"
+      },
+      {
+        "case_id": "e8--wt2-s11-r07-g007",
+        "path": "results/raw/remote/e8/reachable_tail_v1/shard_001_of_002/cases/e8--wt2-s11-r07-g007.json",
+        "sha256": "d28d0336914164045b13013a0143bb47d0047f22f76ba29649b38c74cb3410fe"
+      },
+      {
+        "case_id": "e8--wt2-s11-r08-g008",
+        "path": "results/raw/remote/e8/reachable_tail_v1/shard_000_of_002/cases/e8--wt2-s11-r08-g008.json",
+        "sha256": "92eebf6728e0c3009bd8719a1ff1ff01a8a1843b3115905450eba2eb4b32d10a"
+      },
+      {
+        "case_id": "e8--wt2-s11-r09-g009",
+        "path": "results/raw/remote/e8/reachable_tail_v1/shard_001_of_002/cases/e8--wt2-s11-r09-g009.json",
+        "sha256": "e6e9e345ad8b11f069a4d55b936ea12ee9e34bc5b3550b854873f75ce59346d4"
+      },
+      {
+        "case_id": "e8--wt2-s11-r10-g010",
+        "path": "results/raw/remote/e8/reachable_tail_v1/shard_000_of_002/cases/e8--wt2-s11-r10-g010.json",
+        "sha256": "6bfb2cf6608561595dc9878d50fb1714e6bcfd188c634a035c1e9816808c7bce"
+      },
+      {
+        "case_id": "e8--wt2-s11-r11-g011",
+        "path": "results/raw/remote/e8/reachable_tail_v1/shard_001_of_002/cases/e8--wt2-s11-r11-g011.json",
+        "sha256": "d2bb2139dc0106bf3b428fee98aab3c282e5800f2c81e0a7a4539761066d5f58"
+      },
+      {
+        "case_id": "e8--wt2-s11-r12-g012",
+        "path": "results/raw/remote/e8/reachable_tail_v1/shard_000_of_002/cases/e8--wt2-s11-r12-g012.json",
+        "sha256": "abb4008c358bcc651c3f592f24ad7579cd0c73d806f712b908aa3d2760f6f164"
+      },
+      {
+        "case_id": "e8--wt2-s11-r13-g013",
+        "path": "results/raw/remote/e8/reachable_tail_v1/shard_001_of_002/cases/e8--wt2-s11-r13-g013.json",
+        "sha256": "7ee4229e4608d9fa1f39b0001fc66e9ea0d93764395a0b9e28ceea8e4d48ea41"
+      },
+      {
+        "case_id": "e8--wt2-s11-r14-g014",
+        "path": "results/raw/remote/e8/reachable_tail_v1/shard_000_of_002/cases/e8--wt2-s11-r14-g014.json",
+        "sha256": "e2bf3dad2bd2a56c7d2329055599711530efb47c9cdfd9e1f49a65a9893d8879"
+      },
+      {
+        "case_id": "e8--wt2-s11-r15-g015",
+        "path": "results/raw/remote/e8/reachable_tail_v1/shard_001_of_002/cases/e8--wt2-s11-r15-g015.json",
+        "sha256": "73ed02a6e5cccf3439b5f49baedeee5e4b8c95e0c644db78a04700acf6d68fc3"
+      },
+      {
+        "case_id": "e8--wt2-s11-r16-g016",
+        "path": "results/raw/remote/e8/reachable_tail_v1/shard_000_of_002/cases/e8--wt2-s11-r16-g016.json",
+        "sha256": "f74d33aac00af603378af367694ffe3be0195e0460e96ac54bcb2f04c99e4910"
+      },
+      {
+        "case_id": "e8--wt2-s11-r17-g017",
+        "path": "results/raw/remote/e8/reachable_tail_v1/shard_001_of_002/cases/e8--wt2-s11-r17-g017.json",
+        "sha256": "bd6a00a665bacc1d8fb5a426d5689ca7a11bf825dbd52b16d575ed84d71d96b4"
+      },
+      {
+        "case_id": "e8--wt2-s11-r18-g018",
+        "path": "results/raw/remote/e8/reachable_tail_v1/shard_000_of_002/cases/e8--wt2-s11-r18-g018.json",
+        "sha256": "566c03ff55f69728051a4b7dbb764166b26a38236635efda48dd66907a55a652"
+      },
+      {
+        "case_id": "e8--wt2-s11-r19-g019",
+        "path": "results/raw/remote/e8/reachable_tail_v1/shard_001_of_002/cases/e8--wt2-s11-r19-g019.json",
+        "sha256": "86b4b0489b2bea6df0fba265abbd91693a927df605ec9a0f2dfd9a06ea92cec0"
+      },
+      {
+        "case_id": "e8--wt2-s11-r20-g020",
+        "path": "results/raw/remote/e8/reachable_tail_v1/shard_000_of_002/cases/e8--wt2-s11-r20-g020.json",
+        "sha256": "9d13924d9d66988fa759340ef9c5a300c4350f47b29e5d3877f86bef44753454"
+      },
+      {
+        "case_id": "e8--wt2-s11-r21-g021",
+        "path": "results/raw/remote/e8/reachable_tail_v1/shard_001_of_002/cases/e8--wt2-s11-r21-g021.json",
+        "sha256": "d20dcc5e2b499a4760eab54639362e1ad03600be2bc8c8beaa3369b89410440d"
+      },
+      {
+        "case_id": "e8--wt2-s11-r22-g022",
+        "path": "results/raw/remote/e8/reachable_tail_v1/shard_000_of_002/cases/e8--wt2-s11-r22-g022.json",
+        "sha256": "b0a59559469826c9e306ae8efd5a6b320707e76f0966fbdb7d45da08f32916ba"
+      },
+      {
+        "case_id": "e8--wt2-s11-r23-g023",
+        "path": "results/raw/remote/e8/reachable_tail_v1/shard_001_of_002/cases/e8--wt2-s11-r23-g023.json",
+        "sha256": "b12669a16769ca7c91c8c1d89efbec02daaf9b91609978158a4cc08350279fb7"
+      },
+      {
+        "case_id": "e8--wt2-s11-r24-g024",
+        "path": "results/raw/remote/e8/reachable_tail_v1/shard_000_of_002/cases/e8--wt2-s11-r24-g024.json",
+        "sha256": "2dcb2d5c287b88293a259120ef59f6392cc67c4ae5c466de31b8e4018563d582"
+      },
+      {
+        "case_id": "e8--wt2-s11-r25-g025",
+        "path": "results/raw/remote/e8/reachable_tail_v1/shard_001_of_002/cases/e8--wt2-s11-r25-g025.json",
+        "sha256": "a234817478e9e254535bfe8ffa5edf2bddf6316a1565d03485154789f7462965"
+      },
+      {
+        "case_id": "e8--wt2-s11-r26-g026",
+        "path": "results/raw/remote/e8/reachable_tail_v1/shard_000_of_002/cases/e8--wt2-s11-r26-g026.json",
+        "sha256": "58bf6bb83e418f7568fc519e3e5dc4f16f879b4de46d6b681ae99b468d1fdc5a"
+      },
+      {
+        "case_id": "e8--wt2-s11-r27-g027",
+        "path": "results/raw/remote/e8/reachable_tail_v1/shard_001_of_002/cases/e8--wt2-s11-r27-g027.json",
+        "sha256": "e089c2bfbb67d75563e2b6515cf0dd33a6eb1ae7fe96a25cef761254cbe08646"
+      },
+      {
+        "case_id": "e8--wt2-s11-r28-g028",
+        "path": "results/raw/remote/e8/reachable_tail_v1/shard_000_of_002/cases/e8--wt2-s11-r28-g028.json",
+        "sha256": "3e7bc3c1860beabad95065c3f60e781110b50414516aa23785764048e40d2e59"
+      },
+      {
+        "case_id": "e8--wt2-s11-r29-g029",
+        "path": "results/raw/remote/e8/reachable_tail_v1/shard_001_of_002/cases/e8--wt2-s11-r29-g029.json",
+        "sha256": "5ecfde26e8dc0f9e0d4f7c41a2a1626fcb1cac102637306fe1083fb93c0bb4ef"
+      },
+      {
+        "case_id": "e8--wt2-s23-r00-g030",
+        "path": "results/raw/remote/e8/reachable_tail_v1/shard_000_of_002/cases/e8--wt2-s23-r00-g030.json",
+        "sha256": "61f0fd23bc5a92a7dddfb401b7c3c4eb723019b6993a73216a27add6e3dba8d9"
+      },
+      {
+        "case_id": "e8--wt2-s23-r01-g031",
+        "path": "results/raw/remote/e8/reachable_tail_v1/shard_001_of_002/cases/e8--wt2-s23-r01-g031.json",
+        "sha256": "6df4e9bfa6e6c63c85c5ec5790df0270d7afd4c48d93e805f3ccdedb0bd1a59a"
+      },
+      {
+        "case_id": "e8--wt2-s23-r02-g032",
+        "path": "results/raw/remote/e8/reachable_tail_v1/shard_000_of_002/cases/e8--wt2-s23-r02-g032.json",
+        "sha256": "13b914db3dc372541783b01135a3881092595ffb8b2451d90c49c22a58a9f101"
+      },
+      {
+        "case_id": "e8--wt2-s23-r03-g033",
+        "path": "results/raw/remote/e8/reachable_tail_v1/shard_001_of_002/cases/e8--wt2-s23-r03-g033.json",
+        "sha256": "2442f698df1a364536cafcaaa30478e173752cda74499083d56d84fac99df870"
+      },
+      {
+        "case_id": "e8--wt2-s23-r04-g034",
+        "path": "results/raw/remote/e8/reachable_tail_v1/shard_000_of_002/cases/e8--wt2-s23-r04-g034.json",
+        "sha256": "7c1759e698966caa780d788b0930edea537b00f9b602a86412c7163b378ba12f"
+      },
+      {
+        "case_id": "e8--wt2-s23-r05-g035",
+        "path": "results/raw/remote/e8/reachable_tail_v1/shard_001_of_002/cases/e8--wt2-s23-r05-g035.json",
+        "sha256": "96ce50cb473a3cbf41d8479a0758bf0e4f13695ad7ca3ec6cfe4768d98c2a2cf"
+      },
+      {
+        "case_id": "e8--wt2-s23-r06-g036",
+        "path": "results/raw/remote/e8/reachable_tail_v1/shard_000_of_002/cases/e8--wt2-s23-r06-g036.json",
+        "sha256": "58476e2bd94eb48b9837ff229e86daa9ad5ea45600b5f20e89cd82654f693932"
+      },
+      {
+        "case_id": "e8--wt2-s23-r07-g037",
+        "path": "results/raw/remote/e8/reachable_tail_v1/shard_001_of_002/cases/e8--wt2-s23-r07-g037.json",
+        "sha256": "bc16aaeeecac39b684b3ad277b876d85694bb49521cf2b988ddfb61bff8f84b3"
+      },
+      {
+        "case_id": "e8--wt2-s23-r08-g038",
+        "path": "results/raw/remote/e8/reachable_tail_v1/shard_000_of_002/cases/e8--wt2-s23-r08-g038.json",
+        "sha256": "03b443394b33ebf9419137b61981a22e89548fe5ef13bff42f76f80024957b30"
+      },
+      {
+        "case_id": "e8--wt2-s23-r09-g039",
+        "path": "results/raw/remote/e8/reachable_tail_v1/shard_001_of_002/cases/e8--wt2-s23-r09-g039.json",
+        "sha256": "480b1b7d8efb8998f38b349b4b27e717b9eed5108f61aabf5a4143970bfff365"
+      },
+      {
+        "case_id": "e8--wt2-s23-r10-g040",
+        "path": "results/raw/remote/e8/reachable_tail_v1/shard_000_of_002/cases/e8--wt2-s23-r10-g040.json",
+        "sha256": "d42278fde23960529bf59400494d3cbda5e0d7f3f77bda06e44be1b4a154ae2d"
+      },
+      {
+        "case_id": "e8--wt2-s23-r11-g041",
+        "path": "results/raw/remote/e8/reachable_tail_v1/shard_001_of_002/cases/e8--wt2-s23-r11-g041.json",
+        "sha256": "244ebc78f3b34bea413e5398e8e2818280a2c1804f8254568b8052eb9aa2396e"
+      },
+      {
+        "case_id": "e8--wt2-s23-r12-g042",
+        "path": "results/raw/remote/e8/reachable_tail_v1/shard_000_of_002/cases/e8--wt2-s23-r12-g042.json",
+        "sha256": "1d3ec68901f1fe43f568a4bebe74411d62d049558dde5b0fc24585d788494e17"
+      },
+      {
+        "case_id": "e8--wt2-s23-r13-g043",
+        "path": "results/raw/remote/e8/reachable_tail_v1/shard_001_of_002/cases/e8--wt2-s23-r13-g043.json",
+        "sha256": "c586a9c58b0e3b2424acf4ff9d4ff839b03c97bbf361b8f927bb7962a6f6a470"
+      },
+      {
+        "case_id": "e8--wt2-s23-r14-g044",
+        "path": "results/raw/remote/e8/reachable_tail_v1/shard_000_of_002/cases/e8--wt2-s23-r14-g044.json",
+        "sha256": "8cd8871f60c40491d0be0deac903c52f504368db305332cf700d93fe5212a65d"
+      },
+      {
+        "case_id": "e8--wt2-s23-r15-g045",
+        "path": "results/raw/remote/e8/reachable_tail_v1/shard_001_of_002/cases/e8--wt2-s23-r15-g045.json",
+        "sha256": "ce0a5a097c46b69f2eff87a4f1de78a7774ab5d9a8808714c8ac33a8d50dec45"
+      },
+      {
+        "case_id": "e8--wt2-s23-r16-g046",
+        "path": "results/raw/remote/e8/reachable_tail_v1/shard_000_of_002/cases/e8--wt2-s23-r16-g046.json",
+        "sha256": "e9348aacdeca3f939d7968123a8177d66a5b9162a7107b0aadf6c69d91c83461"
+      },
+      {
+        "case_id": "e8--wt2-s23-r17-g047",
+        "path": "results/raw/remote/e8/reachable_tail_v1/shard_001_of_002/cases/e8--wt2-s23-r17-g047.json",
+        "sha256": "e09e0dc06ebdf87e30e712d1679d8bce8e45cbcebfafafe58e2d0b934ad77365"
+      },
+      {
+        "case_id": "e8--wt2-s23-r18-g048",
+        "path": "results/raw/remote/e8/reachable_tail_v1/shard_000_of_002/cases/e8--wt2-s23-r18-g048.json",
+        "sha256": "1db2ec5363ffa6f567e0b21de99d051773c5be311e8102a4c7c41c9c8c2c2601"
+      },
+      {
+        "case_id": "e8--wt2-s23-r19-g049",
+        "path": "results/raw/remote/e8/reachable_tail_v1/shard_001_of_002/cases/e8--wt2-s23-r19-g049.json",
+        "sha256": "9ecd25721b3ef96363c26cbe6db4a0cd3e7d195b7bca896a5a4edca71dedd019"
+      },
+      {
+        "case_id": "e8--wt2-s23-r20-g050",
+        "path": "results/raw/remote/e8/reachable_tail_v1/shard_000_of_002/cases/e8--wt2-s23-r20-g050.json",
+        "sha256": "aadd61764440f7c14deec9d6b627d9d8bfbd13ff7abfc9f41ee643c942a3f140"
+      },
+      {
+        "case_id": "e8--wt2-s23-r21-g051",
+        "path": "results/raw/remote/e8/reachable_tail_v1/shard_001_of_002/cases/e8--wt2-s23-r21-g051.json",
+        "sha256": "ba46360015263815067386a4990aaa2c6d3bc1966cfbe9fe11355d6b3e9be124"
+      },
+      {
+        "case_id": "e8--wt2-s23-r22-g052",
+        "path": "results/raw/remote/e8/reachable_tail_v1/shard_000_of_002/cases/e8--wt2-s23-r22-g052.json",
+        "sha256": "a3b01d2ba635ffe11bbc8828b12ccd337357c0e9e595efc9d4f9da600fddd2a5"
+      },
+      {
+        "case_id": "e8--wt2-s23-r23-g053",
+        "path": "results/raw/remote/e8/reachable_tail_v1/shard_001_of_002/cases/e8--wt2-s23-r23-g053.json",
+        "sha256": "47730bdb1de19351c2dac0458a4f6531bdbaad40d5f755804642a80ef378865b"
+      },
+      {
+        "case_id": "e8--wt2-s23-r24-g054",
+        "path": "results/raw/remote/e8/reachable_tail_v1/shard_000_of_002/cases/e8--wt2-s23-r24-g054.json",
+        "sha256": "4f0b31c63dc06f58c112d006b85016f9abeca5dee55adb97df628da75183fa31"
+      },
+      {
+        "case_id": "e8--wt2-s23-r25-g055",
+        "path": "results/raw/remote/e8/reachable_tail_v1/shard_001_of_002/cases/e8--wt2-s23-r25-g055.json",
+        "sha256": "08c95a2fd49fb0f1a900f91d5a085f5d1eed7dc3f8fb308e5f0d738af8299479"
+      },
+      {
+        "case_id": "e8--wt2-s23-r26-g056",
+        "path": "results/raw/remote/e8/reachable_tail_v1/shard_000_of_002/cases/e8--wt2-s23-r26-g056.json",
+        "sha256": "7746931d48cb0bdaedcbe06180010b9d021f69e6f4fd0a94ed9e1a43d0769232"
+      },
+      {
+        "case_id": "e8--wt2-s23-r27-g057",
+        "path": "results/raw/remote/e8/reachable_tail_v1/shard_001_of_002/cases/e8--wt2-s23-r27-g057.json",
+        "sha256": "957e33d827075c7314e250859c36790034237fd269333bfbac91e7670a90e56e"
+      },
+      {
+        "case_id": "e8--wt2-s23-r28-g058",
+        "path": "results/raw/remote/e8/reachable_tail_v1/shard_000_of_002/cases/e8--wt2-s23-r28-g058.json",
+        "sha256": "66eaf6bb51e1167a6e0adb66be56c0d6d5ee337da5a99340d376ba1382f93b57"
+      },
+      {
+        "case_id": "e8--wt2-s23-r29-g059",
+        "path": "results/raw/remote/e8/reachable_tail_v1/shard_001_of_002/cases/e8--wt2-s23-r29-g059.json",
+        "sha256": "db7db926b559a1780db75b5b1fa8074d27bbc13cc6526b396b72da220eb5f67f"
+      },
+      {
+        "case_id": "e8--wt2-s47-r00-g060",
+        "path": "results/raw/remote/e8/reachable_tail_v1/shard_000_of_002/cases/e8--wt2-s47-r00-g060.json",
+        "sha256": "c651a0099b0e691e109a242230e6ca218b3e7be0c16d4df1c808d8db65a0f406"
+      },
+      {
+        "case_id": "e8--wt2-s47-r01-g061",
+        "path": "results/raw/remote/e8/reachable_tail_v1/shard_001_of_002/cases/e8--wt2-s47-r01-g061.json",
+        "sha256": "471e9bfa4e7c8bdf336999854bd133a28df7da8983f79bbb843e9ae6c47924f5"
+      },
+      {
+        "case_id": "e8--wt2-s47-r02-g062",
+        "path": "results/raw/remote/e8/reachable_tail_v1/shard_000_of_002/cases/e8--wt2-s47-r02-g062.json",
+        "sha256": "4875b2e27c25f096a601c16b4b1b9ff74538dd3a6344367ce60696c9e0783a7a"
+      },
+      {
+        "case_id": "e8--wt2-s47-r03-g063",
+        "path": "results/raw/remote/e8/reachable_tail_v1/shard_001_of_002/cases/e8--wt2-s47-r03-g063.json",
+        "sha256": "3c8b164445b0c4fef2cd8734fd3af5b9f07314c0fe82b51e328195623df17268"
+      },
+      {
+        "case_id": "e8--wt2-s47-r04-g064",
+        "path": "results/raw/remote/e8/reachable_tail_v1/shard_000_of_002/cases/e8--wt2-s47-r04-g064.json",
+        "sha256": "dbd09de5fd0d85d8ada8c3ea8d5ce920a94cb554f6b1ee9087a5444712fa8545"
+      },
+      {
+        "case_id": "e8--wt2-s47-r05-g065",
+        "path": "results/raw/remote/e8/reachable_tail_v1/shard_001_of_002/cases/e8--wt2-s47-r05-g065.json",
+        "sha256": "79e26d00d93bab02f98e0c3eb5c2ff166595312bd761e836c2e3fcc982450aa4"
+      },
+      {
+        "case_id": "e8--wt2-s47-r06-g066",
+        "path": "results/raw/remote/e8/reachable_tail_v1/shard_000_of_002/cases/e8--wt2-s47-r06-g066.json",
+        "sha256": "285fba19a3085be7c7b8bd1cc376590fb9523ac4f6df01002cc3ab3baae20afc"
+      },
+      {
+        "case_id": "e8--wt2-s47-r07-g067",
+        "path": "results/raw/remote/e8/reachable_tail_v1/shard_001_of_002/cases/e8--wt2-s47-r07-g067.json",
+        "sha256": "b172bab7c778b6c71e82c8e15890ed5d10c2a0280f482fa24c486681c07269d3"
+      },
+      {
+        "case_id": "e8--wt2-s47-r08-g068",
+        "path": "results/raw/remote/e8/reachable_tail_v1/shard_000_of_002/cases/e8--wt2-s47-r08-g068.json",
+        "sha256": "361f23a3097a602f6b2cdb81b3e86906b0d9e7a91c35a4177e49004b3a1b8eec"
+      },
+      {
+        "case_id": "e8--wt2-s47-r09-g069",
+        "path": "results/raw/remote/e8/reachable_tail_v1/shard_001_of_002/cases/e8--wt2-s47-r09-g069.json",
+        "sha256": "62c54e92fc704fae8c262c5eef40787638e77d687e7dcfbc0141005fac09a67d"
+      },
+      {
+        "case_id": "e8--wt2-s47-r10-g070",
+        "path": "results/raw/remote/e8/reachable_tail_v1/shard_000_of_002/cases/e8--wt2-s47-r10-g070.json",
+        "sha256": "d4ace1bc24ad4b2b563bf449cfa2899d1c98a38489a0bbde0a55027dc1536055"
+      },
+      {
+        "case_id": "e8--wt2-s47-r11-g071",
+        "path": "results/raw/remote/e8/reachable_tail_v1/shard_001_of_002/cases/e8--wt2-s47-r11-g071.json",
+        "sha256": "49f6769d8e96fa0bcd555953ef9ac0c16e3221922e8123be1e25b02c1cf28dc9"
+      },
+      {
+        "case_id": "e8--wt2-s47-r12-g072",
+        "path": "results/raw/remote/e8/reachable_tail_v1/shard_000_of_002/cases/e8--wt2-s47-r12-g072.json",
+        "sha256": "4f8a05d2381ab3b3b577d4e835d41401a98e68d67f573f539f50154794eac064"
+      },
+      {
+        "case_id": "e8--wt2-s47-r13-g073",
+        "path": "results/raw/remote/e8/reachable_tail_v1/shard_001_of_002/cases/e8--wt2-s47-r13-g073.json",
+        "sha256": "120c87fc434c355ef66edb735138cf696a932b2e8655c776317af5c1887e81f8"
+      },
+      {
+        "case_id": "e8--wt2-s47-r14-g074",
+        "path": "results/raw/remote/e8/reachable_tail_v1/shard_000_of_002/cases/e8--wt2-s47-r14-g074.json",
+        "sha256": "a84247a069e0559c44bd3425c363f4cd4d40ea0d40edd12f5becd4405302e9f6"
+      },
+      {
+        "case_id": "e8--wt2-s47-r15-g075",
+        "path": "results/raw/remote/e8/reachable_tail_v1/shard_001_of_002/cases/e8--wt2-s47-r15-g075.json",
+        "sha256": "2ff20efb8bf4e931ede867b6e98507c89ecaa17fcea4d68a314fe87f5a3eabd6"
+      },
+      {
+        "case_id": "e8--wt2-s47-r16-g076",
+        "path": "results/raw/remote/e8/reachable_tail_v1/shard_000_of_002/cases/e8--wt2-s47-r16-g076.json",
+        "sha256": "0e54b34d395a90d66ce34498aa5dba6b20f19eb5df32580add8075022764a6b2"
+      },
+      {
+        "case_id": "e8--wt2-s47-r17-g077",
+        "path": "results/raw/remote/e8/reachable_tail_v1/shard_001_of_002/cases/e8--wt2-s47-r17-g077.json",
+        "sha256": "5d536890ec52ca43571357650bcdfae330e18c46a94f2ca4d15c6159b73024ad"
+      },
+      {
+        "case_id": "e8--wt2-s47-r18-g078",
+        "path": "results/raw/remote/e8/reachable_tail_v1/shard_000_of_002/cases/e8--wt2-s47-r18-g078.json",
+        "sha256": "a9bb3baa527d2f08b675760f57486da495af1ecca72dc95752c48363a2ddd97a"
+      },
+      {
+        "case_id": "e8--wt2-s47-r19-g079",
+        "path": "results/raw/remote/e8/reachable_tail_v1/shard_001_of_002/cases/e8--wt2-s47-r19-g079.json",
+        "sha256": "98c087bf469854da38ec6c1e2038d9614b34520a716bc0e9e45a16d93518365e"
+      },
+      {
+        "case_id": "e8--wt2-s47-r20-g080",
+        "path": "results/raw/remote/e8/reachable_tail_v1/shard_000_of_002/cases/e8--wt2-s47-r20-g080.json",
+        "sha256": "e82b9943a3f31fcc75b66ec87867a2be7d357562d9f6c32e90e6367337711d48"
+      },
+      {
+        "case_id": "e8--wt2-s47-r21-g081",
+        "path": "results/raw/remote/e8/reachable_tail_v1/shard_001_of_002/cases/e8--wt2-s47-r21-g081.json",
+        "sha256": "ebc08fd22f8b3cb4fb8bda3e58bef110918999bf82ce8aa3badb9fd383dab49f"
+      },
+      {
+        "case_id": "e8--wt2-s47-r22-g082",
+        "path": "results/raw/remote/e8/reachable_tail_v1/shard_000_of_002/cases/e8--wt2-s47-r22-g082.json",
+        "sha256": "425aeb7421cd3166e37da44412e42e413fa1d32dd9765d78588ee7244f930d2b"
+      },
+      {
+        "case_id": "e8--wt2-s47-r23-g083",
+        "path": "results/raw/remote/e8/reachable_tail_v1/shard_001_of_002/cases/e8--wt2-s47-r23-g083.json",
+        "sha256": "627589e57561e77112edabc5822a5d7094d124cc35f66fddfdf902fb9094d2df"
+      },
+      {
+        "case_id": "e8--wt2-s47-r24-g084",
+        "path": "results/raw/remote/e8/reachable_tail_v1/shard_000_of_002/cases/e8--wt2-s47-r24-g084.json",
+        "sha256": "1b1f4477aaefd9ae43b47205396b170b4196b9038f58d8bc903c3f87b20e70ce"
+      },
+      {
+        "case_id": "e8--wt2-s47-r25-g085",
+        "path": "results/raw/remote/e8/reachable_tail_v1/shard_001_of_002/cases/e8--wt2-s47-r25-g085.json",
+        "sha256": "dbe8aea11176bf0a936e4a1385ace1306e0ad3662b7c6af2d63a199036b9ea99"
+      },
+      {
+        "case_id": "e8--wt2-s47-r26-g086",
+        "path": "results/raw/remote/e8/reachable_tail_v1/shard_000_of_002/cases/e8--wt2-s47-r26-g086.json",
+        "sha256": "7e9b733d44c300c6743a7c3882eaf69b5fd0cab6c6c1af0bdd5a3c690a3c7076"
+      },
+      {
+        "case_id": "e8--wt2-s47-r27-g087",
+        "path": "results/raw/remote/e8/reachable_tail_v1/shard_001_of_002/cases/e8--wt2-s47-r27-g087.json",
+        "sha256": "42f7fabfe380f7cf0ef86f9589d968f7db74e628aa3cf63c2806eb068dae3d36"
+      },
+      {
+        "case_id": "e8--wt2-s47-r28-g088",
+        "path": "results/raw/remote/e8/reachable_tail_v1/shard_000_of_002/cases/e8--wt2-s47-r28-g088.json",
+        "sha256": "94ec76cb5c5756d197620906ee08e11ceab4f9236e459a84bfba698e2d0f56a6"
+      },
+      {
+        "case_id": "e8--wt2-s47-r29-g089",
+        "path": "results/raw/remote/e8/reachable_tail_v1/shard_001_of_002/cases/e8--wt2-s47-r29-g089.json",
+        "sha256": "bb6a199cb7dae2a1213555c8922f426ca2ca4e2dc2cb4264b0e5e50c6b99998f"
+      }
+    ],
+    "completion": {
+      "path": "results/raw/remote/e8/reachable_tail_v1/completion.json",
+      "sha256": "7fb4d3dbe8414e12234f6a8ab7480d002c2b5922a99cde078b8429781c6b250c"
+    },
+    "manifest": {
+      "path": "results/raw/remote/e8/reachable_tail_v1/manifest.json",
+      "sha256": "20642bf3cd2fb849a06ed801df37ce8a09e3670a4fa80b845f286ef07563750d"
+    }
+  },
+  "status": "complete"
+}

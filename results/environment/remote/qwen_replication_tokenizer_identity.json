@@ -1,0 +1,120 @@
+{
+  "add_special_tokens": false,
+  "builder": {
+    "e4_sampling_dependency_path": "scripts/prepare_e4_wikitext.py",
+    "e4_sampling_dependency_sha256": "e352a2e0fca87c4c83b0c8d50a9810642aea5e292700ae0b532058ccf81de40d",
+    "path": "scripts/prepare_qwen_replication_wikitext.py",
+    "sha256": "fbab7464e39e794a12e60b933b6f84e61bd462aa1cd6de9fcfc637f9220fa747"
+  },
+  "canonical_payload_sha256_without_this_field": "e204058e3e9058e03492695de6f55fffe069e6a9f7a174bfbd13879076926fe6",
+  "comparison": {
+    "compared_elements": 298939,
+    "elementwise_equal": true,
+    "first_mismatch_index": null,
+    "labels_in_comparison_order": [
+      "e5b_1p5b",
+      "e4c_e5c_7b"
+    ],
+    "token_stream_length_T": 298939,
+    "token_stream_sha256": "48dc20cda25a41d7702f68078a11d736f32954178d7f078ac9901bdaa5f89296"
+  },
+  "contains_decoded_text": false,
+  "contains_token_id_arrays": false,
+  "core_files_byte_identical": true,
+  "dataset": {
+    "bytes": 732610,
+    "card_license_tags": [
+      "cc-by-sa-3.0",
+      "gfdl"
+    ],
+    "configuration": "wikitext-2-raw-v1",
+    "file": "wikitext-2-raw-v1/test-00000-of-00001.parquet",
+    "hf_last_modified": "2024-01-04 16:49:18+00:00",
+    "joined_utf8_sha256": "aca2f46735043bcfd0a44eca981d04627b9cdf74c4c9a04bf0856d04066f58fc",
+    "pyarrow_version": "25.0.0",
+    "raw_parquet_committed_to_repository": false,
+    "readme_file": "README.md",
+    "readme_license_prose": "CC BY-SA 4.0",
+    "readme_sha256": "d5aabf145d341366745ac703b5844c442c143943b6c77929481395c822b1c28c",
+    "repo_id": "Salesforce/wikitext",
+    "revision": "b08601e04326c79dfdd32d625aee71d232d685c3",
+    "row_join": "newline between stored parquet rows",
+    "rows": 4358,
+    "sha256": "5f1bea067869d04849c0f975a2b29c4ff47d867f484f5010ea5e861eab246d91",
+    "split": "test"
+  },
+  "model_forward_executed": false,
+  "protocol": {
+    "path": "experiments/E5B_E4C_E5C_PROTOCOL.md",
+    "sha256": "62cce47ac8e1f23d97f3033771bc4de5bc930818a3ab7883964cd584e11eb7f7",
+    "version": "qwen-kv-relocation-replication-v1.0"
+  },
+  "schema_version": "qwen-replication-tokenizer-identity-v1",
+  "status": "verified",
+  "tokenizer_config_files_byte_identical": false,
+  "tokenizer_only_execution": true,
+  "tokenizers": [
+    {
+      "add_special_tokens": false,
+      "class": "Qwen2Tokenizer",
+      "files": [
+        {
+          "bytes": 7031645,
+          "path": "tokenizer.json",
+          "sha256": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539"
+        },
+        {
+          "bytes": 2776833,
+          "path": "vocab.json",
+          "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+        },
+        {
+          "bytes": 1671839,
+          "path": "merges.txt",
+          "sha256": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3"
+        },
+        {
+          "bytes": 7228,
+          "path": "tokenizer_config.json",
+          "sha256": "c91efca15ceff6e9ee9424db58a6f59cd41294e550a86cbd07e3c1fb500b34f9"
+        }
+      ],
+      "id": "Qwen/Qwen2.5-1.5B",
+      "model_role": "e5b_1p5b",
+      "revision": "8faed761d45a263340a0528343f099c05c9a4323",
+      "token_stream_length_T": 298939,
+      "token_stream_sha256": "48dc20cda25a41d7702f68078a11d736f32954178d7f078ac9901bdaa5f89296"
+    },
+    {
+      "add_special_tokens": false,
+      "class": "Qwen2Tokenizer",
+      "files": [
+        {
+          "bytes": 7031645,
+          "path": "tokenizer.json",
+          "sha256": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539"
+        },
+        {
+          "bytes": 2776833,
+          "path": "vocab.json",
+          "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+        },
+        {
+          "bytes": 1671839,
+          "path": "merges.txt",
+          "sha256": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3"
+        },
+        {
+          "bytes": 7305,
+          "path": "tokenizer_config.json",
+          "sha256": "5b5d4f65d0acd3b2d56a35b56d374a36cbc1c8fa5cf3b3febbbfabf22f359583"
+        }
+      ],
+      "id": "Qwen/Qwen2.5-7B-Instruct",
+      "model_role": "e4c_e5c_7b",
+      "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+      "token_stream_length_T": 298939,
+      "token_stream_sha256": "48dc20cda25a41d7702f68078a11d736f32954178d7f078ac9901bdaa5f89296"
+    }
+  ]
+}

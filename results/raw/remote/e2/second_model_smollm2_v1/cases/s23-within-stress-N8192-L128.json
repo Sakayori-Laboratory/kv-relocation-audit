@@ -1,0 +1,36 @@
+{
+  "case_id": "s23-within-stress-N8192-L128",
+  "completed_at": "2026-07-19T19:21:19.262107Z",
+  "context_requirement": {
+    "maximum_position_id_N_plus_L_plus_H_minus_1": 8383,
+    "required_total_positions_N_plus_L_plus_H": 8384,
+    "span_tokens_L": 128,
+    "target_prefix_tokens_N": 8192,
+    "teacher_forced_continuation_tokens_H": 64
+  },
+  "matched_context_stress": {
+    "assembly": "source_prefix + canonical_span + deterministic_natural_filler + original_request_bridge + identical_canonical_span",
+    "extended_bridge_token_ids_sha256": "c03bbf94d216f4d0c56f1f3e42dcfc6c71b631ac16d17b2cdd68edbe48208db4",
+    "extended_bridge_tokens": 7987,
+    "filler_token_ids_sha256": "9fd7a62034c87027e5f8d01aae9a5f8f91e4e25488240521f36863e45c5dbd08",
+    "filler_tokens": 7949,
+    "natural_filler_encoded_as_independent_numbered_paragraphs": true,
+    "original_bridge_tokens": 38,
+    "source_span_start": 77,
+    "source_target_distance": 8115,
+    "span_token_ids_sha256": "7b8d522d6b64bd476d6039045a74093f257ace497ca851b16bb191e952f605e1",
+    "target_prefix_length_exact_N": 8192,
+    "target_span_start": 8192,
+    "version": "natural-paragraph-token-stream-v1"
+  },
+  "max_position_embeddings": 8192,
+  "position_extrapolation_attempted": false,
+  "quality_failure": false,
+  "reason": "nominal_context_window_infeasible",
+  "run_fingerprint": "ee573767a2a477231cb0871370ca4b95f85aa9dcc34b07c934db5d72f81d5c15",
+  "schema_version": "e2-second-model-matched-v1",
+  "seed": 23,
+  "span_length": 128,
+  "status": "skipped",
+  "target_prefix_length_N": 8192
+}

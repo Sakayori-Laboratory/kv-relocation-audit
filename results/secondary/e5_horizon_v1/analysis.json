@@ -1,0 +1,1407 @@
+{
+  "analysis_date": "2026-07-20",
+  "answer": {
+    "descriptive_answer": "Yes for this frozen SmolLM2/WikiText-2 cell: recovery is largest near the boundary and is lower over steps 17-64, especially at the 5.1% oracle tail budget. This pattern is post-hoc and does not separate workload recency from propagation dynamics.",
+    "limits": [
+      "post-hoc exploratory result, not a preregistered E5 endpoint",
+      "does not test a tail-by-workload causal interaction",
+      "does not show that any oracle patch is an executable repair",
+      "does not translate overwritten-state fractions into FLOPs, traffic, or latency",
+      "E4e PF/TX context does not establish anatomy transfer to code editing"
+    ],
+    "question": "Is tail-patch recovery mainly concentrated early in the E5 teacher-forced continuation, and does it decay with horizon?",
+    "tail_q05_early_1_4_recovery_pct": 95.20547945205479,
+    "tail_q05_late_17_64_recovery_pct": 60.50724637681163,
+    "tail_q05_late_minus_early_recovery_pp": -34.69823307524316,
+    "tail_q15_early_1_4_recovery_pct": 97.94520547945206,
+    "tail_q15_late_17_64_recovery_pct": 88.94927536231887,
+    "tail_q15_late_minus_early_recovery_pp": -8.995930117133188,
+    "tail_q30_early_1_4_recovery_pct": 100.0,
+    "tail_q30_late_17_64_recovery_pct": 96.37681159420288,
+    "tail_q30_late_minus_early_recovery_pp": -3.6231884057971175
+  },
+  "block_summaries": {
+    "step_1": {
+      "continuation_steps_one_indexed_inclusive": [
+        1,
+        1
+      ],
+      "gold_minus_raw_gap_pp": 46.666666666666664,
+      "gold_minus_raw_gap_pp_ci95": [
+        36.66666666666667,
+        56.666666666666664
+      ],
+      "paths": {
+        "pf_split_gold": {
+          "accuracy": 1.0,
+          "accuracy_ci95": [
+            1.0,
+            1.0
+          ],
+          "gold_minus_path_gap_pp": 0.0,
+          "gold_minus_path_gap_pp_ci95": [
+            0.0,
+            0.0
+          ],
+          "normalized_recovery": 1.0,
+          "normalized_recovery_ci95": [
+            1.0,
+            1.0
+          ],
+          "path_minus_raw_gain_pp": 46.666666666666664,
+          "path_minus_raw_gain_pp_ci95": [
+            36.66666666666667,
+            56.666666666666664
+          ]
+        },
+        "token_tail_q05": {
+          "accuracy": 0.9888888888888889,
+          "accuracy_ci95": [
+            0.9666666666666667,
+            1.0
+          ],
+          "gold_minus_path_gap_pp": 1.1111111111111072,
+          "gold_minus_path_gap_pp_ci95": [
+            0.0,
+            3.3333333333333326
+          ],
+          "normalized_recovery": 0.9761904761904763,
+          "normalized_recovery_ci95": [
+            0.9215686274509804,
+            1.0
+          ],
+          "path_minus_raw_gain_pp": 45.55555555555556,
+          "path_minus_raw_gain_pp_ci95": [
+            35.55555555555555,
+            55.55555555555556
+          ]
+        },
+        "token_tail_q15": {
+          "accuracy": 1.0,
+          "accuracy_ci95": [
+            1.0,
+            1.0
+          ],
+          "gold_minus_path_gap_pp": 0.0,
+          "gold_minus_path_gap_pp_ci95": [
+            0.0,
+            0.0
+          ],
+          "normalized_recovery": 1.0,
+          "normalized_recovery_ci95": [
+            1.0,
+            1.0
+          ],
+          "path_minus_raw_gain_pp": 46.666666666666664,
+          "path_minus_raw_gain_pp_ci95": [
+            36.66666666666667,
+            56.666666666666664
+          ]
+        },
+        "token_tail_q30": {
+          "accuracy": 1.0,
+          "accuracy_ci95": [
+            1.0,
+            1.0
+          ],
+          "gold_minus_path_gap_pp": 0.0,
+          "gold_minus_path_gap_pp_ci95": [
+            0.0,
+            0.0
+          ],
+          "normalized_recovery": 1.0,
+          "normalized_recovery_ci95": [
+            1.0,
+            1.0
+          ],
+          "path_minus_raw_gain_pp": 46.666666666666664,
+          "path_minus_raw_gain_pp_ci95": [
+            36.66666666666667,
+            56.666666666666664
+          ]
+        },
+        "tx_raw": {
+          "accuracy": 0.5333333333333333,
+          "accuracy_ci95": [
+            0.43333333333333335,
+            0.6333333333333333
+          ],
+          "gold_minus_path_gap_pp": 46.666666666666664,
+          "gold_minus_path_gap_pp_ci95": [
+            36.66666666666667,
+            56.666666666666664
+          ],
+          "normalized_recovery": 0.0,
+          "normalized_recovery_ci95": [
+            0.0,
+            0.0
+          ],
+          "path_minus_raw_gain_pp": 0.0,
+          "path_minus_raw_gain_pp_ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "tokens_per_case": 1
+    },
+    "steps_17_64": {
+      "continuation_steps_one_indexed_inclusive": [
+        17,
+        64
+      ],
+      "gold_minus_raw_gap_pp": 25.555555555555564,
+      "gold_minus_raw_gap_pp_ci95": [
+        23.33333333333335,
+        27.73148148148148
+      ],
+      "paths": {
+        "pf_split_gold": {
+          "accuracy": 0.9990740740740741,
+          "accuracy_ci95": [
+            0.9981481481481481,
+            0.9997685185185186
+          ],
+          "gold_minus_path_gap_pp": 0.0,
+          "gold_minus_path_gap_pp_ci95": [
+            0.0,
+            0.0
+          ],
+          "normalized_recovery": 1.0,
+          "normalized_recovery_ci95": [
+            1.0,
+            1.0
+          ],
+          "path_minus_raw_gain_pp": 25.555555555555564,
+          "path_minus_raw_gain_pp_ci95": [
+            23.33333333333335,
+            27.73148148148148
+          ]
+        },
+        "token_tail_q05": {
+          "accuracy": 0.8981481481481483,
+          "accuracy_ci95": [
+            0.8793981481481482,
+            0.9159722222222222
+          ],
+          "gold_minus_path_gap_pp": 10.092592592592586,
+          "gold_minus_path_gap_pp_ci95": [
+            8.287037037037049,
+            11.967592592592602
+          ],
+          "normalized_recovery": 0.6050724637681163,
+          "normalized_recovery_ci95": [
+            0.5456941429928369,
+            0.6646960497555077
+          ],
+          "path_minus_raw_gain_pp": 15.462962962962978,
+          "path_minus_raw_gain_pp_ci95": [
+            13.587962962962974,
+            17.43055555555556
+          ]
+        },
+        "token_tail_q15": {
+          "accuracy": 0.9708333333333334,
+          "accuracy_ci95": [
+            0.9625,
+            0.9784722222222222
+          ],
+          "gold_minus_path_gap_pp": 2.8240740740740677,
+          "gold_minus_path_gap_pp_ci95": [
+            2.0601851851851927,
+            3.657407407407409
+          ],
+          "normalized_recovery": 0.8894927536231887,
+          "normalized_recovery_ci95": [
+            0.8586843203641762,
+            0.9180327868852453
+          ],
+          "path_minus_raw_gain_pp": 22.731481481481495,
+          "path_minus_raw_gain_pp_ci95": [
+            20.624999999999993,
+            24.86111111111111
+          ]
+        },
+        "token_tail_q30": {
+          "accuracy": 0.9898148148148148,
+          "accuracy_ci95": [
+            0.985185185185185,
+            0.99375
+          ],
+          "gold_minus_path_gap_pp": 0.92592592592593,
+          "gold_minus_path_gap_pp_ci95": [
+            0.5555555555555536,
+            1.388888888888884
+          ],
+          "normalized_recovery": 0.9637681159420288,
+          "normalized_recovery_ci95": [
+            0.946117490170545,
+            0.9784296807592751
+          ],
+          "path_minus_raw_gain_pp": 24.629629629629633,
+          "path_minus_raw_gain_pp_ci95": [
+            22.453703703703674,
+            26.80555555555555
+          ]
+        },
+        "tx_raw": {
+          "accuracy": 0.7435185185185185,
+          "accuracy_ci95": [
+            0.7219907407407407,
+            0.7655092592592592
+          ],
+          "gold_minus_path_gap_pp": 25.555555555555564,
+          "gold_minus_path_gap_pp_ci95": [
+            23.33333333333335,
+            27.73148148148148
+          ],
+          "normalized_recovery": 0.0,
+          "normalized_recovery_ci95": [
+            0.0,
+            0.0
+          ],
+          "path_minus_raw_gain_pp": 0.0,
+          "path_minus_raw_gain_pp_ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "tokens_per_case": 48
+    },
+    "steps_1_16": {
+      "continuation_steps_one_indexed_inclusive": [
+        1,
+        16
+      ],
+      "gold_minus_raw_gap_pp": 38.47222222222222,
+      "gold_minus_raw_gap_pp_ci95": [
+        35.763888888888886,
+        41.18055555555556
+      ],
+      "paths": {
+        "pf_split_gold": {
+          "accuracy": 0.9993055555555556,
+          "accuracy_ci95": [
+            0.9979166666666667,
+            1.0
+          ],
+          "gold_minus_path_gap_pp": 0.0,
+          "gold_minus_path_gap_pp_ci95": [
+            0.0,
+            0.0
+          ],
+          "normalized_recovery": 1.0,
+          "normalized_recovery_ci95": [
+            1.0,
+            1.0
+          ],
+          "path_minus_raw_gain_pp": 38.47222222222222,
+          "path_minus_raw_gain_pp_ci95": [
+            35.763888888888886,
+            41.18055555555556
+          ]
+        },
+        "token_tail_q05": {
+          "accuracy": 0.9305555555555556,
+          "accuracy_ci95": [
+            0.9069444444444444,
+            0.9506944444444444
+          ],
+          "gold_minus_path_gap_pp": 6.874999999999998,
+          "gold_minus_path_gap_pp_ci95": [
+            4.861111111111116,
+            9.166666666666668
+          ],
+          "normalized_recovery": 0.8212996389891697,
+          "normalized_recovery_ci95": [
+            0.7637362637362637,
+            0.8728652751423148
+          ],
+          "path_minus_raw_gain_pp": 31.59722222222222,
+          "path_minus_raw_gain_pp_ci95": [
+            28.47222222222222,
+            34.65277777777778
+          ]
+        },
+        "token_tail_q15": {
+          "accuracy": 0.9854166666666667,
+          "accuracy_ci95": [
+            0.9756944444444444,
+            0.9930555555555556
+          ],
+          "gold_minus_path_gap_pp": 1.388888888888884,
+          "gold_minus_path_gap_pp_ci95": [
+            0.6249999999999978,
+            2.2916666666666696
+          ],
+          "normalized_recovery": 0.9638989169675092,
+          "normalized_recovery_ci95": [
+            0.9394450560973052,
+            0.9836065573770493
+          ],
+          "path_minus_raw_gain_pp": 37.083333333333336,
+          "path_minus_raw_gain_pp_ci95": [
+            34.236111111111114,
+            39.861111111111114
+          ]
+        },
+        "token_tail_q30": {
+          "accuracy": 0.9965277777777778,
+          "accuracy_ci95": [
+            0.9923611111111111,
+            0.9993055555555556
+          ],
+          "gold_minus_path_gap_pp": 0.2777777777777768,
+          "gold_minus_path_gap_pp_ci95": [
+            0.0,
+            0.6249999999999978
+          ],
+          "normalized_recovery": 0.9927797833935018,
+          "normalized_recovery_ci95": [
+            0.9829867674858224,
+            1.0
+          ],
+          "path_minus_raw_gain_pp": 38.19444444444444,
+          "path_minus_raw_gain_pp_ci95": [
+            35.416666666666664,
+            40.90277777777778
+          ]
+        },
+        "tx_raw": {
+          "accuracy": 0.6145833333333334,
+          "accuracy_ci95": [
+            0.5881944444444445,
+            0.6416666666666667
+          ],
+          "gold_minus_path_gap_pp": 38.47222222222222,
+          "gold_minus_path_gap_pp_ci95": [
+            35.763888888888886,
+            41.18055555555556
+          ],
+          "normalized_recovery": 0.0,
+          "normalized_recovery_ci95": [
+            0.0,
+            0.0
+          ],
+          "path_minus_raw_gain_pp": 0.0,
+          "path_minus_raw_gain_pp_ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "tokens_per_case": 16
+    },
+    "steps_1_4": {
+      "continuation_steps_one_indexed_inclusive": [
+        1,
+        4
+      ],
+      "gold_minus_raw_gap_pp": 40.55555555555556,
+      "gold_minus_raw_gap_pp_ci95": [
+        35.0,
+        46.38888888888889
+      ],
+      "paths": {
+        "pf_split_gold": {
+          "accuracy": 1.0,
+          "accuracy_ci95": [
+            1.0,
+            1.0
+          ],
+          "gold_minus_path_gap_pp": 0.0,
+          "gold_minus_path_gap_pp_ci95": [
+            0.0,
+            0.0
+          ],
+          "normalized_recovery": 1.0,
+          "normalized_recovery_ci95": [
+            1.0,
+            1.0
+          ],
+          "path_minus_raw_gain_pp": 40.55555555555556,
+          "path_minus_raw_gain_pp_ci95": [
+            35.0,
+            46.38888888888889
+          ]
+        },
+        "token_tail_q05": {
+          "accuracy": 0.9805555555555555,
+          "accuracy_ci95": [
+            0.9583333333333334,
+            0.9972222222222222
+          ],
+          "gold_minus_path_gap_pp": 1.9444444444444486,
+          "gold_minus_path_gap_pp_ci95": [
+            0.2777777777777768,
+            4.1666666666666625
+          ],
+          "normalized_recovery": 0.9520547945205479,
+          "normalized_recovery_ci95": [
+            0.9006055900621119,
+            0.9924242424242424
+          ],
+          "path_minus_raw_gain_pp": 38.61111111111111,
+          "path_minus_raw_gain_pp_ci95": [
+            32.777777777777786,
+            44.44444444444444
+          ]
+        },
+        "token_tail_q15": {
+          "accuracy": 0.9916666666666667,
+          "accuracy_ci95": [
+            0.9805555555555555,
+            1.0
+          ],
+          "gold_minus_path_gap_pp": 0.8333333333333304,
+          "gold_minus_path_gap_pp_ci95": [
+            0.0,
+            1.9444444444444486
+          ],
+          "normalized_recovery": 0.9794520547945206,
+          "normalized_recovery_ci95": [
+            0.9531249999999999,
+            1.0
+          ],
+          "path_minus_raw_gain_pp": 39.72222222222223,
+          "path_minus_raw_gain_pp_ci95": [
+            34.166666666666664,
+            45.55555555555556
+          ]
+        },
+        "token_tail_q30": {
+          "accuracy": 1.0,
+          "accuracy_ci95": [
+            1.0,
+            1.0
+          ],
+          "gold_minus_path_gap_pp": 0.0,
+          "gold_minus_path_gap_pp_ci95": [
+            0.0,
+            0.0
+          ],
+          "normalized_recovery": 1.0,
+          "normalized_recovery_ci95": [
+            1.0,
+            1.0
+          ],
+          "path_minus_raw_gain_pp": 40.55555555555556,
+          "path_minus_raw_gain_pp_ci95": [
+            35.0,
+            46.38888888888889
+          ]
+        },
+        "tx_raw": {
+          "accuracy": 0.5944444444444444,
+          "accuracy_ci95": [
+            0.5361111111111111,
+            0.65
+          ],
+          "gold_minus_path_gap_pp": 40.55555555555556,
+          "gold_minus_path_gap_pp_ci95": [
+            35.0,
+            46.38888888888889
+          ],
+          "normalized_recovery": 0.0,
+          "normalized_recovery_ci95": [
+            0.0,
+            0.0
+          ],
+          "path_minus_raw_gain_pp": 0.0,
+          "path_minus_raw_gain_pp_ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "tokens_per_case": 4
+    }
+  },
+  "e4e_workload_context_blocks": {
+    "step_1": {
+      "continuation_steps_one_indexed_inclusive": [
+        1,
+        1
+      ],
+      "interpretation": "workload context only; E4e has no tail-patch intervention and cannot establish transfer of the E5 failure anatomy",
+      "pf_accuracy": 0.03333333333333333,
+      "pf_accuracy_ci95": [
+        0.0,
+        0.1
+      ],
+      "pf_minus_tx_b1_gap_pp": -16.666666666666668,
+      "pf_minus_tx_b1_gap_pp_ci95": [
+        -30.0,
+        -3.3333333333333335
+      ],
+      "pf_tx_teacher_top1_agreement": 0.6,
+      "pf_tx_teacher_top1_agreement_ci95": [
+        0.43333333333333335,
+        0.7666666666666667
+      ],
+      "tokens_per_case": 1,
+      "tx_b1_accuracy": 0.2,
+      "tx_b1_accuracy_ci95": [
+        0.06666666666666667,
+        0.3333333333333333
+      ]
+    },
+    "steps_17_64": {
+      "continuation_steps_one_indexed_inclusive": [
+        17,
+        64
+      ],
+      "interpretation": "workload context only; E4e has no tail-patch intervention and cannot establish transfer of the E5 failure anatomy",
+      "pf_accuracy": 0.95625,
+      "pf_accuracy_ci95": [
+        0.9347222222222222,
+        0.9756944444444445
+      ],
+      "pf_minus_tx_b1_gap_pp": 7.22222222222223,
+      "pf_minus_tx_b1_gap_pp_ci95": [
+        4.999999999999993,
+        9.791666666666677
+      ],
+      "pf_tx_teacher_top1_agreement": 0.9125000000000001,
+      "pf_tx_teacher_top1_agreement_ci95": [
+        0.8868055555555557,
+        0.9340277777777779
+      ],
+      "tokens_per_case": 48,
+      "tx_b1_accuracy": 0.8840277777777777,
+      "tx_b1_accuracy_ci95": [
+        0.8527777777777779,
+        0.9118055555555556
+      ]
+    },
+    "steps_1_16": {
+      "continuation_steps_one_indexed_inclusive": [
+        1,
+        16
+      ],
+      "interpretation": "workload context only; E4e has no tail-patch intervention and cannot establish transfer of the E5 failure anatomy",
+      "pf_accuracy": 0.75625,
+      "pf_accuracy_ci95": [
+        0.68125,
+        0.8229166666666666
+      ],
+      "pf_minus_tx_b1_gap_pp": 8.124999999999993,
+      "pf_minus_tx_b1_gap_pp_ci95": [
+        4.1666666666666625,
+        12.708333333333332
+      ],
+      "pf_tx_teacher_top1_agreement": 0.8020833333333334,
+      "pf_tx_teacher_top1_agreement_ci95": [
+        0.7479166666666667,
+        0.8458333333333333
+      ],
+      "tokens_per_case": 16,
+      "tx_b1_accuracy": 0.675,
+      "tx_b1_accuracy_ci95": [
+        0.6,
+        0.7416666666666667
+      ]
+    },
+    "steps_1_4": {
+      "continuation_steps_one_indexed_inclusive": [
+        1,
+        4
+      ],
+      "interpretation": "workload context only; E4e has no tail-patch intervention and cannot establish transfer of the E5 failure anatomy",
+      "pf_accuracy": 0.5083333333333333,
+      "pf_accuracy_ci95": [
+        0.4166666666666667,
+        0.6
+      ],
+      "pf_minus_tx_b1_gap_pp": -2.500000000000002,
+      "pf_minus_tx_b1_gap_pp_ci95": [
+        -9.166666666666668,
+        4.1666666666666625
+      ],
+      "pf_tx_teacher_top1_agreement": 0.7416666666666667,
+      "pf_tx_teacher_top1_agreement_ci95": [
+        0.6666666666666666,
+        0.8083333333333333
+      ],
+      "tokens_per_case": 4,
+      "tx_b1_accuracy": 0.5333333333333333,
+      "tx_b1_accuracy_ci95": [
+        0.4166666666666667,
+        0.6416666666666667
+      ]
+    }
+  },
+  "figure": {
+    "pdf": "figure.pdf",
+    "png": "figure.png"
+  },
+  "horizon_change_summaries": {
+    "token_tail_q05": {
+      "early_steps_1_16_recovery": 0.8212996389891697,
+      "early_steps_1_16_recovery_ci95": [
+        0.7637362637362637,
+        0.8728652751423148
+      ],
+      "early_steps_1_4_recovery": 0.9520547945205479,
+      "early_steps_1_4_recovery_ci95": [
+        0.9006055900621119,
+        0.9924242424242424
+      ],
+      "late_minus_early_1_16_recovery_pp": -21.62271752210534,
+      "late_minus_early_1_16_recovery_pp_ci95": [
+        -27.133863927992763,
+        -15.944598074915039
+      ],
+      "late_minus_early_1_4_recovery_pp": -34.69823307524316,
+      "late_minus_early_1_4_recovery_pp_ci95": [
+        -41.80156079083786,
+        -27.564555339599167
+      ],
+      "late_steps_17_64_recovery": 0.6050724637681163,
+      "late_steps_17_64_recovery_ci95": [
+        0.5456941429928369,
+        0.6646960497555077
+      ]
+    },
+    "token_tail_q15": {
+      "early_steps_1_16_recovery": 0.9638989169675092,
+      "early_steps_1_16_recovery_ci95": [
+        0.9394450560973052,
+        0.9836065573770493
+      ],
+      "early_steps_1_4_recovery": 0.9794520547945206,
+      "early_steps_1_4_recovery_ci95": [
+        0.9531249999999999,
+        1.0
+      ],
+      "late_minus_early_1_16_recovery_pp": -7.440616334432049,
+      "late_minus_early_1_16_recovery_pp_ci95": [
+        -10.608731641969873,
+        -4.331778708092906
+      ],
+      "late_minus_early_1_4_recovery_pp": -8.995930117133188,
+      "late_minus_early_1_4_recovery_pp_ci95": [
+        -12.461312824415957,
+        -5.379630459445955
+      ],
+      "late_steps_17_64_recovery": 0.8894927536231887,
+      "late_steps_17_64_recovery_ci95": [
+        0.8586843203641762,
+        0.9180327868852453
+      ]
+    },
+    "token_tail_q30": {
+      "early_steps_1_16_recovery": 0.9927797833935018,
+      "early_steps_1_16_recovery_ci95": [
+        0.9829867674858224,
+        1.0
+      ],
+      "early_steps_1_4_recovery": 1.0,
+      "early_steps_1_4_recovery_ci95": [
+        1.0,
+        1.0
+      ],
+      "late_minus_early_1_16_recovery_pp": -2.901166745147299,
+      "late_minus_early_1_16_recovery_pp_ci95": [
+        -4.718700660469229,
+        -1.3271289682074292
+      ],
+      "late_minus_early_1_4_recovery_pp": -3.6231884057971175,
+      "late_minus_early_1_4_recovery_pp_ci95": [
+        -5.388250982945491,
+        -2.1570319240724944
+      ],
+      "late_steps_17_64_recovery": 0.9637681159420288,
+      "late_steps_17_64_recovery_ci95": [
+        0.946117490170545,
+        0.9784296807592751
+      ]
+    }
+  },
+  "machine_readable_curve": "per_step.csv",
+  "nonoverlapping_horizon_blocks": {
+    "steps_17_32": {
+      "continuation_steps_one_indexed_inclusive": [
+        17,
+        32
+      ],
+      "gold_minus_raw_gap_pp": 31.041666666666668,
+      "gold_minus_raw_gap_pp_ci95": [
+        27.916666666666668,
+        34.236111111111114
+      ],
+      "paths": {
+        "pf_split_gold": {
+          "accuracy": 0.9986111111111111,
+          "accuracy_ci95": [
+            0.9965277777777778,
+            1.0
+          ],
+          "gold_minus_path_gap_pp": 0.0,
+          "gold_minus_path_gap_pp_ci95": [
+            0.0,
+            0.0
+          ],
+          "normalized_recovery": 1.0,
+          "normalized_recovery_ci95": [
+            1.0,
+            1.0
+          ],
+          "path_minus_raw_gain_pp": 31.041666666666668,
+          "path_minus_raw_gain_pp_ci95": [
+            27.916666666666668,
+            34.236111111111114
+          ]
+        },
+        "token_tail_q05": {
+          "accuracy": 0.8895833333333333,
+          "accuracy_ci95": [
+            0.8638888888888889,
+            0.9145833333333333
+          ],
+          "gold_minus_path_gap_pp": 10.902777777777784,
+          "gold_minus_path_gap_pp_ci95": [
+            8.402777777777782,
+            13.541666666666663
+          ],
+          "normalized_recovery": 0.6487695749440714,
+          "normalized_recovery_ci95": [
+            0.5773665766024142,
+            0.7200876717281272
+          ],
+          "path_minus_raw_gain_pp": 20.138888888888886,
+          "path_minus_raw_gain_pp_ci95": [
+            17.222222222222218,
+            23.124999999999996
+          ]
+        },
+        "token_tail_q15": {
+          "accuracy": 0.9673611111111111,
+          "accuracy_ci95": [
+            0.9555555555555556,
+            0.9777777777777777
+          ],
+          "gold_minus_path_gap_pp": 3.125,
+          "gold_minus_path_gap_pp_ci95": [
+            2.083333333333337,
+            4.305555555555552
+          ],
+          "normalized_recovery": 0.8993288590604027,
+          "normalized_recovery_ci95": [
+            0.8619153674832963,
+            0.9324897151898733
+          ],
+          "path_minus_raw_gain_pp": 27.916666666666668,
+          "path_minus_raw_gain_pp_ci95": [
+            24.791666666666668,
+            31.041666666666668
+          ]
+        },
+        "token_tail_q30": {
+          "accuracy": 0.9902777777777778,
+          "accuracy_ci95": [
+            0.9840277777777777,
+            0.9958333333333333
+          ],
+          "gold_minus_path_gap_pp": 0.8333333333333304,
+          "gold_minus_path_gap_pp_ci95": [
+            0.347222222222221,
+            1.4583333333333393
+          ],
+          "normalized_recovery": 0.9731543624161075,
+          "normalized_recovery_ci95": [
+            0.9531250000000002,
+            0.9896912519621569
+          ],
+          "path_minus_raw_gain_pp": 30.208333333333336,
+          "path_minus_raw_gain_pp_ci95": [
+            27.083333333333336,
+            33.333333333333336
+          ]
+        },
+        "tx_raw": {
+          "accuracy": 0.6881944444444444,
+          "accuracy_ci95": [
+            0.6569444444444444,
+            0.7194444444444444
+          ],
+          "gold_minus_path_gap_pp": 31.041666666666668,
+          "gold_minus_path_gap_pp_ci95": [
+            27.916666666666668,
+            34.236111111111114
+          ],
+          "normalized_recovery": 0.0,
+          "normalized_recovery_ci95": [
+            0.0,
+            0.0
+          ],
+          "path_minus_raw_gain_pp": 0.0,
+          "path_minus_raw_gain_pp_ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "tokens_per_case": 16
+    },
+    "steps_1_8": {
+      "continuation_steps_one_indexed_inclusive": [
+        1,
+        8
+      ],
+      "gold_minus_raw_gap_pp": 39.861111111111114,
+      "gold_minus_raw_gap_pp_ci95": [
+        36.111111111111114,
+        43.75
+      ],
+      "paths": {
+        "pf_split_gold": {
+          "accuracy": 1.0,
+          "accuracy_ci95": [
+            1.0,
+            1.0
+          ],
+          "gold_minus_path_gap_pp": 0.0,
+          "gold_minus_path_gap_pp_ci95": [
+            0.0,
+            0.0
+          ],
+          "normalized_recovery": 1.0,
+          "normalized_recovery_ci95": [
+            1.0,
+            1.0
+          ],
+          "path_minus_raw_gain_pp": 39.861111111111114,
+          "path_minus_raw_gain_pp_ci95": [
+            36.111111111111114,
+            43.75
+          ]
+        },
+        "token_tail_q05": {
+          "accuracy": 0.9527777777777777,
+          "accuracy_ci95": [
+            0.9305555555555556,
+            0.9722222222222222
+          ],
+          "gold_minus_path_gap_pp": 4.722222222222228,
+          "gold_minus_path_gap_pp_ci95": [
+            2.777777777777779,
+            6.944444444444442
+          ],
+          "normalized_recovery": 0.881533101045296,
+          "normalized_recovery_ci95": [
+            0.8285688216892597,
+            0.9285774818401936
+          ],
+          "path_minus_raw_gain_pp": 35.138888888888886,
+          "path_minus_raw_gain_pp_ci95": [
+            31.11111111111111,
+            39.16666666666667
+          ]
+        },
+        "token_tail_q15": {
+          "accuracy": 0.9888888888888889,
+          "accuracy_ci95": [
+            0.9805555555555555,
+            0.9958333333333333
+          ],
+          "gold_minus_path_gap_pp": 1.1111111111111072,
+          "gold_minus_path_gap_pp_ci95": [
+            0.4166666666666652,
+            1.9444444444444486
+          ],
+          "normalized_recovery": 0.9721254355400698,
+          "normalized_recovery_ci95": [
+            0.9491525423728813,
+            0.990066225165563
+          ],
+          "path_minus_raw_gain_pp": 38.75000000000001,
+          "path_minus_raw_gain_pp_ci95": [
+            34.86111111111111,
+            42.77777777777777
+          ]
+        },
+        "token_tail_q30": {
+          "accuracy": 1.0,
+          "accuracy_ci95": [
+            1.0,
+            1.0
+          ],
+          "gold_minus_path_gap_pp": 0.0,
+          "gold_minus_path_gap_pp_ci95": [
+            0.0,
+            0.0
+          ],
+          "normalized_recovery": 1.0,
+          "normalized_recovery_ci95": [
+            1.0,
+            1.0
+          ],
+          "path_minus_raw_gain_pp": 39.861111111111114,
+          "path_minus_raw_gain_pp_ci95": [
+            36.111111111111114,
+            43.75
+          ]
+        },
+        "tx_raw": {
+          "accuracy": 0.6013888888888889,
+          "accuracy_ci95": [
+            0.5625,
+            0.6388888888888888
+          ],
+          "gold_minus_path_gap_pp": 39.861111111111114,
+          "gold_minus_path_gap_pp_ci95": [
+            36.111111111111114,
+            43.75
+          ],
+          "normalized_recovery": 0.0,
+          "normalized_recovery_ci95": [
+            0.0,
+            0.0
+          ],
+          "path_minus_raw_gain_pp": 0.0,
+          "path_minus_raw_gain_pp_ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "tokens_per_case": 8
+    },
+    "steps_33_48": {
+      "continuation_steps_one_indexed_inclusive": [
+        33,
+        48
+      ],
+      "gold_minus_raw_gap_pp": 23.81944444444445,
+      "gold_minus_raw_gap_pp_ci95": [
+        20.902777777777782,
+        26.66666666666667
+      ],
+      "paths": {
+        "pf_split_gold": {
+          "accuracy": 1.0,
+          "accuracy_ci95": [
+            1.0,
+            1.0
+          ],
+          "gold_minus_path_gap_pp": 0.0,
+          "gold_minus_path_gap_pp_ci95": [
+            0.0,
+            0.0
+          ],
+          "normalized_recovery": 1.0,
+          "normalized_recovery_ci95": [
+            1.0,
+            1.0
+          ],
+          "path_minus_raw_gain_pp": 23.81944444444445,
+          "path_minus_raw_gain_pp_ci95": [
+            20.902777777777782,
+            26.66666666666667
+          ]
+        },
+        "token_tail_q05": {
+          "accuracy": 0.9020833333333333,
+          "accuracy_ci95": [
+            0.8763888888888889,
+            0.9256944444444445
+          ],
+          "gold_minus_path_gap_pp": 9.791666666666664,
+          "gold_minus_path_gap_pp_ci95": [
+            7.430555555555552,
+            12.36111111111111
+          ],
+          "normalized_recovery": 0.5889212827988339,
+          "normalized_recovery_ci95": [
+            0.5085714285714286,
+            0.6700695732838592
+          ],
+          "path_minus_raw_gain_pp": 14.027777777777784,
+          "path_minus_raw_gain_pp_ci95": [
+            11.66666666666667,
+            16.45833333333333
+          ]
+        },
+        "token_tail_q15": {
+          "accuracy": 0.9763888888888889,
+          "accuracy_ci95": [
+            0.9645833333333333,
+            0.9861111111111112
+          ],
+          "gold_minus_path_gap_pp": 2.361111111111114,
+          "gold_minus_path_gap_pp_ci95": [
+            1.388888888888884,
+            3.541666666666665
+          ],
+          "normalized_recovery": 0.900874635568513,
+          "normalized_recovery_ci95": [
+            0.855072463768116,
+            0.93965694378838
+          ],
+          "path_minus_raw_gain_pp": 21.458333333333336,
+          "path_minus_raw_gain_pp_ci95": [
+            18.75,
+            24.166666666666657
+          ]
+        },
+        "token_tail_q30": {
+          "accuracy": 0.9916666666666667,
+          "accuracy_ci95": [
+            0.9861111111111112,
+            0.9965277777777778
+          ],
+          "gold_minus_path_gap_pp": 0.8333333333333304,
+          "gold_minus_path_gap_pp_ci95": [
+            0.347222222222221,
+            1.388888888888884
+          ],
+          "normalized_recovery": 0.9650145772594754,
+          "normalized_recovery_ci95": [
+            0.9405919557961464,
+            0.9849397590361446
+          ],
+          "path_minus_raw_gain_pp": 22.986111111111118,
+          "path_minus_raw_gain_pp_ci95": [
+            20.000000000000007,
+            25.833333333333343
+          ]
+        },
+        "tx_raw": {
+          "accuracy": 0.7618055555555555,
+          "accuracy_ci95": [
+            0.7333333333333333,
+            0.7909722222222222
+          ],
+          "gold_minus_path_gap_pp": 23.81944444444445,
+          "gold_minus_path_gap_pp_ci95": [
+            20.902777777777782,
+            26.66666666666667
+          ],
+          "normalized_recovery": 0.0,
+          "normalized_recovery_ci95": [
+            0.0,
+            0.0
+          ],
+          "path_minus_raw_gain_pp": 0.0,
+          "path_minus_raw_gain_pp_ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "tokens_per_case": 16
+    },
+    "steps_49_64": {
+      "continuation_steps_one_indexed_inclusive": [
+        49,
+        64
+      ],
+      "gold_minus_raw_gap_pp": 21.805555555555557,
+      "gold_minus_raw_gap_pp_ci95": [
+        18.88888888888889,
+        24.72222222222222
+      ],
+      "paths": {
+        "pf_split_gold": {
+          "accuracy": 0.9986111111111111,
+          "accuracy_ci95": [
+            0.9965277777777778,
+            1.0
+          ],
+          "gold_minus_path_gap_pp": 0.0,
+          "gold_minus_path_gap_pp_ci95": [
+            0.0,
+            0.0
+          ],
+          "normalized_recovery": 1.0,
+          "normalized_recovery_ci95": [
+            1.0,
+            1.0
+          ],
+          "path_minus_raw_gain_pp": 21.805555555555557,
+          "path_minus_raw_gain_pp_ci95": [
+            18.88888888888889,
+            24.72222222222222
+          ]
+        },
+        "token_tail_q05": {
+          "accuracy": 0.9027777777777778,
+          "accuracy_ci95": [
+            0.8833333333333333,
+            0.9215277777777777
+          ],
+          "gold_minus_path_gap_pp": 9.583333333333332,
+          "gold_minus_path_gap_pp_ci95": [
+            7.708333333333339,
+            11.458333333333337
+          ],
+          "normalized_recovery": 0.5605095541401274,
+          "normalized_recovery_ci95": [
+            0.491521025159815,
+            0.6287636998675181
+          ],
+          "path_minus_raw_gain_pp": 12.222222222222223,
+          "path_minus_raw_gain_pp_ci95": [
+            9.999999999999998,
+            14.583333333333337
+          ]
+        },
+        "token_tail_q15": {
+          "accuracy": 0.96875,
+          "accuracy_ci95": [
+            0.9576388888888889,
+            0.9791666666666666
+          ],
+          "gold_minus_path_gap_pp": 2.9861111111111116,
+          "gold_minus_path_gap_pp_ci95": [
+            1.9444444444444486,
+            4.097222222222219
+          ],
+          "normalized_recovery": 0.8630573248407644,
+          "normalized_recovery_ci95": [
+            0.8134545430229762,
+            0.9080127221255839
+          ],
+          "path_minus_raw_gain_pp": 18.819444444444443,
+          "path_minus_raw_gain_pp_ci95": [
+            15.972222222222221,
+            21.73611111111111
+          ]
+        },
+        "token_tail_q30": {
+          "accuracy": 0.9875,
+          "accuracy_ci95": [
+            0.98125,
+            0.9930555555555556
+          ],
+          "gold_minus_path_gap_pp": 1.1111111111111072,
+          "gold_minus_path_gap_pp_ci95": [
+            0.6249999999999978,
+            1.6666666666666718
+          ],
+          "normalized_recovery": 0.9490445859872614,
+          "normalized_recovery_ci95": [
+            0.9227759009009011,
+            0.9721257052243235
+          ],
+          "path_minus_raw_gain_pp": 20.69444444444445,
+          "path_minus_raw_gain_pp_ci95": [
+            17.847222222222214,
+            23.54166666666667
+          ]
+        },
+        "tx_raw": {
+          "accuracy": 0.7805555555555556,
+          "accuracy_ci95": [
+            0.7513888888888889,
+            0.8097222222222222
+          ],
+          "gold_minus_path_gap_pp": 21.805555555555557,
+          "gold_minus_path_gap_pp_ci95": [
+            18.88888888888889,
+            24.72222222222222
+          ],
+          "normalized_recovery": 0.0,
+          "normalized_recovery_ci95": [
+            0.0,
+            0.0
+          ],
+          "path_minus_raw_gain_pp": 0.0,
+          "path_minus_raw_gain_pp_ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "tokens_per_case": 16
+    },
+    "steps_9_16": {
+      "continuation_steps_one_indexed_inclusive": [
+        9,
+        16
+      ],
+      "gold_minus_raw_gap_pp": 37.083333333333336,
+      "gold_minus_raw_gap_pp_ci95": [
+        33.05555555555556,
+        41.11111111111111
+      ],
+      "paths": {
+        "pf_split_gold": {
+          "accuracy": 0.9986111111111111,
+          "accuracy_ci95": [
+            0.9958333333333333,
+            1.0
+          ],
+          "gold_minus_path_gap_pp": 0.0,
+          "gold_minus_path_gap_pp_ci95": [
+            0.0,
+            0.0
+          ],
+          "normalized_recovery": 1.0,
+          "normalized_recovery_ci95": [
+            1.0,
+            1.0
+          ],
+          "path_minus_raw_gain_pp": 37.083333333333336,
+          "path_minus_raw_gain_pp_ci95": [
+            33.05555555555556,
+            41.11111111111111
+          ]
+        },
+        "token_tail_q05": {
+          "accuracy": 0.9083333333333333,
+          "accuracy_ci95": [
+            0.8777777777777778,
+            0.9361111111111111
+          ],
+          "gold_minus_path_gap_pp": 9.027777777777779,
+          "gold_minus_path_gap_pp_ci95": [
+            6.38541666666667,
+            12.083333333333336
+          ],
+          "normalized_recovery": 0.7565543071161048,
+          "normalized_recovery_ci95": [
+            0.6784279525763792,
+            0.828245238646002
+          ],
+          "path_minus_raw_gain_pp": 28.055555555555557,
+          "path_minus_raw_gain_pp_ci95": [
+            23.749999999999993,
+            32.36111111111112
+          ]
+        },
+        "token_tail_q15": {
+          "accuracy": 0.9819444444444444,
+          "accuracy_ci95": [
+            0.9680555555555556,
+            0.9930555555555556
+          ],
+          "gold_minus_path_gap_pp": 1.6666666666666718,
+          "gold_minus_path_gap_pp_ci95": [
+            0.5555555555555536,
+            3.055555555555556
+          ],
+          "normalized_recovery": 0.9550561797752808,
+          "normalized_recovery_ci95": [
+            0.9182156133828996,
+            0.984251968503937
+          ],
+          "path_minus_raw_gain_pp": 35.416666666666664,
+          "path_minus_raw_gain_pp_ci95": [
+            31.25,
+            39.583333333333336
+          ]
+        },
+        "token_tail_q30": {
+          "accuracy": 0.9930555555555556,
+          "accuracy_ci95": [
+            0.9847222222222223,
+            0.9986111111111111
+          ],
+          "gold_minus_path_gap_pp": 0.5555555555555536,
+          "gold_minus_path_gap_pp_ci95": [
+            0.0,
+            1.2499999999999956
+          ],
+          "normalized_recovery": 0.9850187265917604,
+          "normalized_recovery_ci95": [
+            0.9647048430679693,
+            1.0
+          ],
+          "path_minus_raw_gain_pp": 36.52777777777778,
+          "path_minus_raw_gain_pp_ci95": [
+            32.36111111111112,
+            40.69444444444444
+          ]
+        },
+        "tx_raw": {
+          "accuracy": 0.6277777777777778,
+          "accuracy_ci95": [
+            0.5875,
+            0.6680555555555555
+          ],
+          "gold_minus_path_gap_pp": 37.083333333333336,
+          "gold_minus_path_gap_pp_ci95": [
+            33.05555555555556,
+            41.11111111111111
+          ],
+          "normalized_recovery": 0.0,
+          "normalized_recovery_ci95": [
+            0.0,
+            0.0
+          ],
+          "path_minus_raw_gain_pp": 0.0,
+          "path_minus_raw_gain_pp_ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "tokens_per_case": 8
+    }
+  },
+  "schema_version": "e5-horizon-secondary-analysis-v1",
+  "scope": {
+    "analysis_class": "post-hoc exploratory descriptive secondary analysis",
+    "causal_interaction_test": false,
+    "deployable_repair_evaluation": false,
+    "e4e_context": "PF/TX-B1 curves are workload context only; E4e contains no tail intervention, so E5 anatomy transfer is neither tested nor claimed",
+    "latency_or_recomputation_claim": false,
+    "new_gpu_work": false,
+    "new_model_forwards": 0,
+    "per_step_inference": "none; all 64 stepwise values are descriptive curves and no uncorrected stepwise hypothesis tests are run"
+  },
+  "sources": {
+    "e4e_context_only": {
+      "aggregate_analysis_sha256": "f4fedd99669a0b6e340b3d22a3deb012b04050b34aa2066a5969d2378dfead82",
+      "case_count": 30,
+      "case_set_sha256": "c19a39d179e24e720cef7f2526078aa245c370a419a1efaa3109e89854c84404",
+      "completion_sha256": "4e9a81b64c45dbf675828be1700fc5e7bedd6662456cd2a12441f0093d3faeaa",
+      "manifest_sha256": "022d5d134c001a7a490f29df7bcf83da6dab8b3b48f9366bd4d5e808f9001d7a",
+      "protocol_sha256": "097d871b728d1c47148284f68976377452d57ae93604423da4227ca4d167f8f7",
+      "root": "results/raw/remote/e4e/code_diff_replay_v1",
+      "run_fingerprint": "6d226a25cfc6d0ef6ac5140f7d8638bf5c595ddebbad2995f72df0698c034113"
+    },
+    "e5": {
+      "aggregate_analysis_sha256": "5dd9e5111cd17dbd305021f49e4b7d199f40ffa4b93ce96d1a1b3a3a8eac0583",
+      "case_count": 90,
+      "case_set_sha256": "5b2f2335f653e34795988d3adde8265e30450f3832b5e5b092396fcfa62b4fd0",
+      "completion_sha256": "613efdea76c311e485ac27235131893e4529593ed81c907da26b7ce927fc1ff9",
+      "manifest_sha256": "09c7c5fca56d6d4f0c85acb0880e646f4a27bee9ede3e6c338db96b22aa61206",
+      "paths": [
+        "pf_split_gold",
+        "tx_raw",
+        "token_tail_q05",
+        "token_tail_q15",
+        "token_tail_q30"
+      ],
+      "protocol_sha256": "7132dc95374e4f7d61d5038058b6ecc501f3f4e5afdacd8c7ef3c65d2ef335a4",
+      "root": "results/raw/remote/e5/causal_patching_v1",
+      "run_fingerprint": "60a1c48d849e9404dafd29296a4c6966bf46989d9b3e8b8788a268b7fe8f249b"
+    }
+  },
+  "statistics_contract": {
+    "bootstrap_resamples": 10000,
+    "bootstrap_seed_e4e_context": 20260721,
+    "bootstrap_seed_e5": 20260720,
+    "e4e_context_strata": {
+      "flask": 10,
+      "httpx": 10,
+      "requests": 10
+    },
+    "e5_strata": {
+      "11": 30,
+      "23": 30,
+      "47": 30
+    },
+    "independent_unit": "complete case",
+    "interval": "paired stratified case-bootstrap percentile 95% CI",
+    "multiple_testing": "none performed; per-step curves are descriptive, and block CIs are not simultaneous inferential claims",
+    "normalized_recovery": "(A_path - A_raw) / (A_gold - A_raw), unclipped",
+    "normalized_recovery_denominator_floor": 1e-12,
+    "pairing": "all paths and all continuation steps remain in one case cluster"
+  },
+  "status": "complete"
+}

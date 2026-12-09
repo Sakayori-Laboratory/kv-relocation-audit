@@ -1,0 +1,114 @@
+{
+  "artifacts": {
+    "README.md": {
+      "bytes": 2958,
+      "sha256": "350f984b67cba21786da6e9c2d83ddcfa85b64ffa193e17ad670c3f698614e05"
+    },
+    "analysis.json": {
+      "bytes": 37079,
+      "sha256": "6af3f9618d14561c61e40fd87708693d2d1e8661ce09e8e840aaaf438fdc7a69"
+    },
+    "factorial_cells.csv": {
+      "bytes": 4555,
+      "sha256": "a7342fb8f25a73ba5769ee94f815e904bc284bb7b54e811ef616302102cebfb3"
+    },
+    "factorial_heatmap.pdf": {
+      "bytes": 32311,
+      "sha256": "311204cdd0867ef958278bbb386d204b3eaa749f97c1f611f4bb3102a31f4f99"
+    },
+    "factorial_heatmap.png": {
+      "bytes": 310876,
+      "sha256": "d1df5123f6f711fc5076a373f696c093afdd384d5e44aad3cf2c0a534156740a"
+    },
+    "factorial_heatmap_compact.pdf": {
+      "bytes": 26660,
+      "sha256": "a7f5713d6414e4e56095c83015ac009d4204d94992c6d9d03a4b4e5a5fa85001"
+    },
+    "factorial_heatmap_compact.png": {
+      "bytes": 71139,
+      "sha256": "e4f019a8e7f7b46a5f11da7e448b3ec4cade0197ecdb9859023129e4303ff260"
+    },
+    "factorial_interactions.csv": {
+      "bytes": 9330,
+      "sha256": "fbb1069ed74baf5932af842709071cdff8547e52fb5796c40b7d8142a54e265e"
+    },
+    "figure_contract.md": {
+      "bytes": 4043,
+      "sha256": "d206fda2cfc4cada86e2e8247069114f19e1d3be82b57d48d13e8279e21258b8"
+    }
+  },
+  "generator": {
+    "matplotlib_version": "3.8.4",
+    "numpy_version": "1.26.0",
+    "path": "scripts/analyze_e6_factorial_secondary.py",
+    "sha256": "9a6a2276633ded7fb5d463b28020589ef37adb0581587acb368ad39baf37f967"
+  },
+  "manifest_self_hash": "intentionally omitted to avoid a circular digest",
+  "paper_copy_contract": {
+    "copies_are_byte_identical": true,
+    "destination": "paper/figures",
+    "main_tex_modified_by_this_analysis": false
+  },
+  "schema_version": "e6-factorial-secondary-manifest-v1",
+  "scope": "append-only post-hoc CPU-only secondary analysis; zero model forwards; canonical E6 inputs remain immutable",
+  "source_bindings": {
+    "aggregate": {
+      "analysis_sha256": "b22a6ce83ac572bc685ce24d4b523d16c11f7c3b217948a48d39b068548b2c34",
+      "contrast_rows_sha256": "8bc7e705384ba79e0c1b15328e91189c0ddd0d6cd5c57ae6da91c4193f737537",
+      "path_rows_sha256": "59d324fabc61ce3b11a5367a1abcbe6f9d1614d407e05bb81adcc1d2785afb60",
+      "root": "results/e6/factorial_anatomy_v1"
+    },
+    "frozen_analyzer": {
+      "path": "experiments/e6_analyze.py",
+      "sha256": "5ce221be82cf0b1df22897567ca4d2c790a42d5cea4cdae1dd23d466154053e3"
+    },
+    "protocol": {
+      "path": "experiments/E6_PROTOCOL.md",
+      "sha256": "49921ed0c9d9fa3c4160c60db2216dbf222fc6b12210db6eea495e404fe4a8d5"
+    },
+    "raw": {
+      "case_count": 90,
+      "case_set_digest_definition": "SHA-256 of canonical JSON list of sorted (repo-relative path, physical file SHA-256) pairs",
+      "completion_sha256": "4e7faf41b1c8c09f7635d9e15be133b2b5d15890b8f566fc4388a9a5d017a740",
+      "manifest_sha256": "0ae91a1d029f4eaf5763c41d94c9113c11801ceb0a7c37588b6d67842dcbe9f7",
+      "physical_case_set_sha256": "e4b88513bb76910e453430afa8199dab4ec7168868a0632450689e8e976a6465",
+      "root": "results/raw/remote/e6/factorial_anatomy_v1",
+      "run_fingerprint": "f4cfbf7a82a3a84ea6da78407c02471d5bd5cebb6d79eccefd53a347041bf9c0"
+    }
+  },
+  "statistics_contract": {
+    "axis_selection_note": "axes were selected after E5 on the same 90 cases; not selection-adjusted",
+    "bootstrap_resamples": 10000,
+    "bootstrap_seed": 20260726,
+    "case_count": 90,
+    "independent_unit": "complete case",
+    "interaction_multiple_testing": "none; all DiD intervals are post-hoc descriptive and unadjusted",
+    "interaction_scale": "absolute top-1 accuracy percentage points",
+    "interval": "paired seed-stratified case-bootstrap percentile 95% CI",
+    "max_t_recovery_critical": 2.658435029324179,
+    "max_t_recovery_family": [
+      "tokens_all__layers_all__component_both",
+      "tokens_all__layers_all__component_value",
+      "tokens_all__layers_mid08_11__component_both",
+      "tokens_all__layers_mid08_11__component_value",
+      "tokens_tail05__layers_all__component_both",
+      "tokens_tail05__layers_all__component_value",
+      "tokens_tail05__layers_mid08_11__component_both",
+      "tokens_tail05__layers_mid08_11__component_value",
+      "tokens_tail15__layers_all__component_both",
+      "tokens_tail15__layers_all__component_value",
+      "tokens_tail15__layers_mid08_11__component_both",
+      "tokens_tail15__layers_mid08_11__component_value"
+    ],
+    "max_t_recovery_interval": "12-cell oracle-family max-T simultaneous 95% CI, reproduced from the same paired seed-stratified bootstrap",
+    "normalized_recovery": "(A_path - A_raw) / (A_gold - A_raw), unclipped",
+    "pairing": "all 13 paths remain paired within each complete case",
+    "strata": {
+      "11": 30,
+      "23": 30,
+      "47": 30
+    },
+    "token_factor_note": "three levels; every reported interaction specifies its token contrast"
+  },
+  "status": "complete"
+}

@@ -1,0 +1,15 @@
+model_id: HuggingFaceTB/SmolLM2-1.7B
+local_slug: smollm2-1.7b-base
+model_revision: effd688a12921b4cc83e3312b6feb579f70f9c71
+tokenizer_id: HuggingFaceTB/SmolLM2-1.7B
+tokenizer_revision: effd688a12921b4cc83e3312b6feb579f70f9c71
+license: Apache-2.0
+trust_remote_code: false
+torch_dtype: bfloat16
+attention_implementation: eager
+physical_gpu_index: 0
+runtime_device_with_cuda_visible_devices: cuda:0
+role: secondary_dense_rope_architecture_replication
+architecture: LlamaForCausalLM
+max_position_embeddings: 8192
+source_url: https://huggingface.co/HuggingFaceTB/SmolLM2-1.7B/tree/effd688a12921b4cc83e3312b6feb579f70f9c71

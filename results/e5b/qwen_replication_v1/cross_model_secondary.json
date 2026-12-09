@@ -1,0 +1,48 @@
+{
+  "bootstrap_indices_sha256": "bed0461503816c6a6ab732785ec306e5405ca7546715a007b166600fbc52019b",
+  "interpretation_limit": "Scale, instruction tuning, and KV-head count change together; no single causal explanation is assigned.",
+  "metrics": {
+    "raw_task_loss": {
+      "direction": "Qwen2.5-7B-Instruct minus Qwen2.5-1.5B",
+      "paired_difference": {
+        "percentile_ci95_high": 0.021527777777777778,
+        "percentile_ci95_low": 0.008333333333333333,
+        "point_estimate": 0.014756944444444444
+      },
+      "qwen1p5b_point": 0.0453125,
+      "qwen7b_point": 0.060069444444444446,
+      "seed_stratum_paired_differences": {
+        "11": 0.020833333333333332,
+        "23": 0.0026041666666666665,
+        "47": 0.020833333333333332
+      }
+    },
+    "value_patch_minus_key_patch_accuracy": {
+      "direction": "Qwen2.5-7B-Instruct minus Qwen2.5-1.5B",
+      "paired_difference": {
+        "percentile_ci95_high": 0.019270833333333334,
+        "percentile_ci95_low": 0.006423611111111111,
+        "point_estimate": 0.012847222222222222
+      },
+      "qwen1p5b_point": 0.04791666666666667,
+      "qwen7b_point": 0.06076388888888889,
+      "seed_stratum_paired_differences": {
+        "11": 0.017708333333333333,
+        "23": 0.0078125,
+        "47": 0.013020833333333334
+      }
+    }
+  },
+  "paired_same_qwen_token_cases": true,
+  "schema_version": "qwen-kv-relocation-cross-model-secondary-v1",
+  "secondary_descriptive_only": true,
+  "source_evidence": {
+    "qwen1p5b_analysis_sha256": "e8495df6d8cbf15789310f653b185d06b4f3b289e3c01deb3f942c26da07731f",
+    "qwen1p5b_raw_quality_passed": false,
+    "qwen1p5b_run_fingerprint": "afd90f2c5b07ca3c113a2a6a9c320ad4aaac2817680d5722c309464cd3b2af89",
+    "qwen7b_analysis_sha256": "494858581a6e2b6240195117499e97382d0055a32831b673bae7a81f86b844bd",
+    "qwen7b_raw_quality_passed": false,
+    "qwen7b_run_fingerprint": "4a0d2941a9e0d70fa5cd2c2029cd8bd4ae2c6de493639fb0778d1e4dba65f2b9"
+  },
+  "status": "complete"
+}

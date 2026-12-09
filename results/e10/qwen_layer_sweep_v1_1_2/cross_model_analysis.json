@@ -1,0 +1,406 @@
+{
+  "bootstrap": {
+    "paired_models_and_paths_within_case": true,
+    "resamples": 10000,
+    "seed": 20260730
+  },
+  "claim_boundary": "E10 identifies sufficiency only for its frozen partition; it does not identify a deployable repair or exclude other depth masks.",
+  "interpretation_labels": {
+    "qwen2p5_1p5b_base": {
+      "blocks_meeting_frozen_recovery_rule": [
+        "layers_norm_12_15_of_24__qwen_14_18"
+      ],
+      "holm_confirmed_shifted_blocks": [
+        "layers_norm_12_15_of_24__qwen_14_18"
+      ],
+      "inference_defined": true,
+      "label": "confirmed_shifted_block_meets_frozen_recovery_rule",
+      "scope": "six exhaustive normalized-depth blocks; the rule is an oracle recovery criterion, not quality equivalence or deployable sufficiency"
+    },
+    "qwen2p5_7b_instruct": {
+      "blocks_meeting_frozen_recovery_rule": [
+        "layers_norm_12_15_of_24__qwen_14_18",
+        "layers_norm_16_19_of_24__qwen_19_22"
+      ],
+      "holm_confirmed_shifted_blocks": [
+        "layers_norm_12_15_of_24__qwen_14_18",
+        "layers_norm_16_19_of_24__qwen_19_22"
+      ],
+      "inference_defined": true,
+      "label": "confirmed_shifted_block_meets_frozen_recovery_rule",
+      "scope": "six exhaustive normalized-depth blocks; the rule is an oracle recovery criterion, not quality equivalence or deployable sufficiency"
+    }
+  },
+  "planned_nonmiddle_minus_middle_contrasts": [
+    {
+      "estimate_accuracy": -0.014236111111111116,
+      "holm_adjusted_p_value": 0.000999900009999,
+      "holm_reject_alpha_0_05": true,
+      "path": "layers_norm_00_03_of_24__qwen_00_04",
+      "percentile_ci95": {
+        "percentile_ci95_high": -0.009895833333333326,
+        "percentile_ci95_low": -0.018576388888888906,
+        "point_estimate": -0.014236111111111116
+      },
+      "raw_p_value": 9.999000099990002e-05,
+      "reference": "layers_norm_08_11_of_24__qwen_09_13",
+      "variant": "qwen2p5_1p5b_base"
+    },
+    {
+      "estimate_accuracy": -0.0067708333333333925,
+      "holm_adjusted_p_value": 0.000999900009999,
+      "holm_reject_alpha_0_05": true,
+      "path": "layers_norm_04_07_of_24__qwen_05_08",
+      "percentile_ci95": {
+        "percentile_ci95_high": -0.0031250000000000444,
+        "percentile_ci95_low": -0.01041666666666663,
+        "point_estimate": -0.0067708333333333925
+      },
+      "raw_p_value": 0.00029997000299970003,
+      "reference": "layers_norm_08_11_of_24__qwen_09_13",
+      "variant": "qwen2p5_1p5b_base"
+    },
+    {
+      "estimate_accuracy": 0.03125,
+      "holm_adjusted_p_value": 0.000999900009999,
+      "holm_reject_alpha_0_05": true,
+      "path": "layers_norm_12_15_of_24__qwen_14_18",
+      "percentile_ci95": {
+        "percentile_ci95_high": 0.036111111111111094,
+        "percentile_ci95_low": 0.026562500000000044,
+        "point_estimate": 0.03125
+      },
+      "raw_p_value": 9.999000099990002e-05,
+      "reference": "layers_norm_08_11_of_24__qwen_09_13",
+      "variant": "qwen2p5_1p5b_base"
+    },
+    {
+      "estimate_accuracy": 0.005381944444444398,
+      "holm_adjusted_p_value": 0.012598740125987402,
+      "holm_reject_alpha_0_05": true,
+      "path": "layers_norm_16_19_of_24__qwen_19_22",
+      "percentile_ci95": {
+        "percentile_ci95_high": 0.00954861111111116,
+        "percentile_ci95_low": 0.0012152777777778567,
+        "point_estimate": 0.005381944444444398
+      },
+      "raw_p_value": 0.012598740125987402,
+      "reference": "layers_norm_08_11_of_24__qwen_09_13",
+      "variant": "qwen2p5_1p5b_base"
+    },
+    {
+      "estimate_accuracy": -0.011458333333333348,
+      "holm_adjusted_p_value": 0.000999900009999,
+      "holm_reject_alpha_0_05": true,
+      "path": "layers_norm_20_23_of_24__qwen_23_27",
+      "percentile_ci95": {
+        "percentile_ci95_high": -0.0074652777777778345,
+        "percentile_ci95_low": -0.015451388888888862,
+        "point_estimate": -0.011458333333333348
+      },
+      "raw_p_value": 9.999000099990002e-05,
+      "reference": "layers_norm_08_11_of_24__qwen_09_13",
+      "variant": "qwen2p5_1p5b_base"
+    },
+    {
+      "estimate_accuracy": -0.016145833333333304,
+      "holm_adjusted_p_value": 0.000999900009999,
+      "holm_reject_alpha_0_05": true,
+      "path": "layers_norm_00_03_of_24__qwen_00_04",
+      "percentile_ci95": {
+        "percentile_ci95_high": -0.012326388888888817,
+        "percentile_ci95_low": -0.02013888888888893,
+        "point_estimate": -0.016145833333333304
+      },
+      "raw_p_value": 9.999000099990002e-05,
+      "reference": "layers_norm_08_11_of_24__qwen_09_13",
+      "variant": "qwen2p5_7b_instruct"
+    },
+    {
+      "estimate_accuracy": -0.013541666666666674,
+      "holm_adjusted_p_value": 0.000999900009999,
+      "holm_reject_alpha_0_05": true,
+      "path": "layers_norm_04_07_of_24__qwen_05_08",
+      "percentile_ci95": {
+        "percentile_ci95_high": -0.009895833333333326,
+        "percentile_ci95_low": -0.017187500000000022,
+        "point_estimate": -0.013541666666666674
+      },
+      "raw_p_value": 9.999000099990002e-05,
+      "reference": "layers_norm_08_11_of_24__qwen_09_13",
+      "variant": "qwen2p5_7b_instruct"
+    },
+    {
+      "estimate_accuracy": 0.038541666666666696,
+      "holm_adjusted_p_value": 0.000999900009999,
+      "holm_reject_alpha_0_05": true,
+      "path": "layers_norm_12_15_of_24__qwen_14_18",
+      "percentile_ci95": {
+        "percentile_ci95_high": 0.044618055555555536,
+        "percentile_ci95_low": 0.03298611111111116,
+        "point_estimate": 0.038541666666666696
+      },
+      "raw_p_value": 9.999000099990002e-05,
+      "reference": "layers_norm_08_11_of_24__qwen_09_13",
+      "variant": "qwen2p5_7b_instruct"
+    },
+    {
+      "estimate_accuracy": 0.020659722222222232,
+      "holm_adjusted_p_value": 0.000999900009999,
+      "holm_reject_alpha_0_05": true,
+      "path": "layers_norm_16_19_of_24__qwen_19_22",
+      "percentile_ci95": {
+        "percentile_ci95_high": 0.0253472222222223,
+        "percentile_ci95_low": 0.016319444444444442,
+        "point_estimate": 0.020659722222222232
+      },
+      "raw_p_value": 9.999000099990002e-05,
+      "reference": "layers_norm_08_11_of_24__qwen_09_13",
+      "variant": "qwen2p5_7b_instruct"
+    },
+    {
+      "estimate_accuracy": -0.012326388888888928,
+      "holm_adjusted_p_value": 0.000999900009999,
+      "holm_reject_alpha_0_05": true,
+      "path": "layers_norm_20_23_of_24__qwen_23_27",
+      "percentile_ci95": {
+        "percentile_ci95_high": -0.008506944444444442,
+        "percentile_ci95_low": -0.016145833333333304,
+        "point_estimate": -0.012326388888888928
+      },
+      "raw_p_value": 9.999000099990002e-05,
+      "reference": "layers_norm_08_11_of_24__qwen_09_13",
+      "variant": "qwen2p5_7b_instruct"
+    }
+  ],
+  "protocol_sha256": "c15a71a49a70ee6a4980c8894765736eeb19c73b15e79a23e45ca5c6eb86b1be",
+  "protocol_version": "e10-qwen-layer-sweep-v1.1",
+  "schema_version": "e10-qwen-layer-sweep-cross-model-v1.1",
+  "simultaneous_accuracy_improvement": {
+    "active_conditions": 12,
+    "bootstrap_resamples": 10000,
+    "bootstrap_standard_error": [
+      0.0007429661169045151,
+      0.0013099539154589367,
+      0.0022482639655803847,
+      0.0026007929578447733,
+      0.0019278071402306662,
+      0.0012952681425539118,
+      0.0010775638287597255,
+      0.0013579521677675127,
+      0.0017910054374115694,
+      0.0031460338912080573,
+      0.002427997032589104,
+      0.0014317797593807174
+    ],
+    "ci95_high": [
+      0.002256944444444464,
+      0.011312099005894567,
+      0.020714024874866305,
+      0.052952542902593804,
+      0.0251973840797485,
+      0.006583418984999078,
+      0.004236848468784126,
+      0.007627245300786763,
+      0.02238322617537094,
+      0.06472449538269043,
+      0.04482912113561196,
+      0.009049541244033926
+    ],
+    "ci95_low": [
+      -0.0019097222222221877,
+      0.003965678771883157,
+      0.008105419569578203,
+      0.038366901541850705,
+      0.014385949253584805,
+      -0.0006806412072212654,
+      -0.0018062929132284123,
+      1.1643588102210143e-05,
+      0.012338996046851382,
+      0.04708106017286528,
+      0.031212545531054826,
+      0.0010199032004105388
+    ],
+    "conditions": [
+      {
+        "path": "layers_norm_00_03_of_24__qwen_00_04",
+        "variant": "qwen2p5_1p5b_base"
+      },
+      {
+        "path": "layers_norm_04_07_of_24__qwen_05_08",
+        "variant": "qwen2p5_1p5b_base"
+      },
+      {
+        "path": "layers_norm_08_11_of_24__qwen_09_13",
+        "variant": "qwen2p5_1p5b_base"
+      },
+      {
+        "path": "layers_norm_12_15_of_24__qwen_14_18",
+        "variant": "qwen2p5_1p5b_base"
+      },
+      {
+        "path": "layers_norm_16_19_of_24__qwen_19_22",
+        "variant": "qwen2p5_1p5b_base"
+      },
+      {
+        "path": "layers_norm_20_23_of_24__qwen_23_27",
+        "variant": "qwen2p5_1p5b_base"
+      },
+      {
+        "path": "layers_norm_00_03_of_24__qwen_00_04",
+        "variant": "qwen2p5_7b_instruct"
+      },
+      {
+        "path": "layers_norm_04_07_of_24__qwen_05_08",
+        "variant": "qwen2p5_7b_instruct"
+      },
+      {
+        "path": "layers_norm_08_11_of_24__qwen_09_13",
+        "variant": "qwen2p5_7b_instruct"
+      },
+      {
+        "path": "layers_norm_12_15_of_24__qwen_14_18",
+        "variant": "qwen2p5_7b_instruct"
+      },
+      {
+        "path": "layers_norm_16_19_of_24__qwen_19_22",
+        "variant": "qwen2p5_7b_instruct"
+      },
+      {
+        "path": "layers_norm_20_23_of_24__qwen_23_27",
+        "variant": "qwen2p5_7b_instruct"
+      }
+    ],
+    "critical_value": 2.8040758332470133,
+    "degenerate": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ]
+  },
+  "simultaneous_normalized_recovery": {
+    "active_conditions": 12,
+    "bootstrap_resamples": 10000,
+    "bootstrap_standard_error": [
+      0.01645669526854302,
+      0.025987226321903575,
+      0.04236545740201283,
+      0.023816690319823235,
+      0.036373587878942626,
+      0.02787426836359959,
+      0.018183361120844094,
+      0.022702375990359236,
+      0.026797779475478265,
+      0.020735611027407806,
+      0.027922424609161063,
+      0.023444218412109974
+    ],
+    "ci95_high": [
+      0.05068465780630901,
+      0.24319475672214547,
+      0.43980993849393296,
+      1.0793247409620828,
+      0.5419868460711094,
+      0.14471943977250518,
+      0.07222071968680306,
+      0.12894224006673707,
+      0.36866861799471456,
+      1.0005374808741037,
+      0.7198227623006358,
+      0.1515214837872083
+    ],
+    "ci95_low": [
+      -0.04299235011400011,
+      0.09526678173939217,
+      0.19865159996760767,
+      0.9437521821148437,
+      0.3349362308519679,
+      -0.013950209003273525,
+      -0.03128504717218057,
+      -0.0002872693065018861,
+      0.2161267036427133,
+      0.8825034547984114,
+      0.5608789920853298,
+      0.018069159487645606
+    ],
+    "conditions": [
+      {
+        "path": "layers_norm_00_03_of_24__qwen_00_04",
+        "variant": "qwen2p5_1p5b_base"
+      },
+      {
+        "path": "layers_norm_04_07_of_24__qwen_05_08",
+        "variant": "qwen2p5_1p5b_base"
+      },
+      {
+        "path": "layers_norm_08_11_of_24__qwen_09_13",
+        "variant": "qwen2p5_1p5b_base"
+      },
+      {
+        "path": "layers_norm_12_15_of_24__qwen_14_18",
+        "variant": "qwen2p5_1p5b_base"
+      },
+      {
+        "path": "layers_norm_16_19_of_24__qwen_19_22",
+        "variant": "qwen2p5_1p5b_base"
+      },
+      {
+        "path": "layers_norm_20_23_of_24__qwen_23_27",
+        "variant": "qwen2p5_1p5b_base"
+      },
+      {
+        "path": "layers_norm_00_03_of_24__qwen_00_04",
+        "variant": "qwen2p5_7b_instruct"
+      },
+      {
+        "path": "layers_norm_04_07_of_24__qwen_05_08",
+        "variant": "qwen2p5_7b_instruct"
+      },
+      {
+        "path": "layers_norm_08_11_of_24__qwen_09_13",
+        "variant": "qwen2p5_7b_instruct"
+      },
+      {
+        "path": "layers_norm_12_15_of_24__qwen_14_18",
+        "variant": "qwen2p5_7b_instruct"
+      },
+      {
+        "path": "layers_norm_16_19_of_24__qwen_19_22",
+        "variant": "qwen2p5_7b_instruct"
+      },
+      {
+        "path": "layers_norm_20_23_of_24__qwen_23_27",
+        "variant": "qwen2p5_7b_instruct"
+      }
+    ],
+    "critical_value": 2.84616705819949,
+    "degenerate": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ]
+  },
+  "status": "complete",
+  "variants": [
+    "qwen2p5_1p5b_base",
+    "qwen2p5_7b_instruct"
+  ]
+}

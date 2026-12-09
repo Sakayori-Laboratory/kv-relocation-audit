@@ -1,0 +1,12 @@
+# Completed-result scripts are retained byte-for-byte because their source
+# hashes are part of the frozen experiment provenance.  These narrow ignores
+# document pre-existing lint findings without changing executable evidence.
+
+[lint.per-file-ignores]
+"experiments/e0_long_coordinate_control.py" = ["F401"]
+"experiments/e1_second_model_matched_benchmark.py" = ["F821"]
+"experiments/e2_analyze.py" = ["F401"]
+"experiments/e2_analyze_v2.py" = ["F401"]
+"experiments/e2_matched_context_stress.py" = ["F401"]
+"experiments/e2_teacher_forced_diagnostic.py" = ["F401"]
+"experiments/e4_wikitext_replay.py" = ["E731"]

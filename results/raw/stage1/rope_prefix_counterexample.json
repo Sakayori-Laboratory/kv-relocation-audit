@@ -1,0 +1,59 @@
+{
+  "claim_tested": "For an arbitrary repeated token under a different causal prefix, RoPE position correction alone makes source KV equal to target KV.",
+  "gold_full_vs_incremental_max_abs": 0.0,
+  "immediate_next_logits_if_source_hidden_is_reused": {
+    "max_abs": 1.3759871331709588,
+    "relative_l2": 1.8293252705100576
+  },
+  "mapping": "K_mapped = R(target) R(source)^-1 K_source; V_mapped = V_source",
+  "model": {
+    "class": "two-layer attention-only causal Transformer",
+    "dimension": 4,
+    "dtype": "float64",
+    "normalization": "RMSNorm",
+    "position_encoding": "RoPE with frequencies [1.0, 0.1]",
+    "weight_seed": 17
+  },
+  "per_layer_errors": [
+    {
+      "layer": 1,
+      "mapped_key_relative_l2": 1.7569817653463527e-16,
+      "unmodified_value_relative_l2": 0.0
+    },
+    {
+      "layer": 2,
+      "mapped_key_relative_l2": 0.7349470548857973,
+      "unmodified_value_relative_l2": 0.3763266743564016
+    }
+  ],
+  "sequence": [
+    "A",
+    "X",
+    "B",
+    "X",
+    "Y"
+  ],
+  "source": {
+    "causal_prefix": [
+      "A"
+    ],
+    "position": 1,
+    "token": "X"
+  },
+  "target": {
+    "causal_prefix": [
+      "A",
+      "X",
+      "B"
+    ],
+    "position": 3,
+    "token": "X"
+  },
+  "teacher_forced_continuation_after_transplant": {
+    "logits_max_abs": 0.05556303790162209,
+    "logits_relative_l2": 0.03180846746700805,
+    "position": 4,
+    "token": "Y"
+  },
+  "verdict": "COUNTEREXAMPLE_FOUND"
+}
