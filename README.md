@@ -172,9 +172,17 @@ Not included:
 - the per-case records of A4, A6 and A8, which are large (their manifests and
   aggregate analyses are included), and receipts that identify the machines
   the experiments ran on;
-- the original internal protocol files.  The protocol files under
-  `experiments/` are public versions of them: the scientific content is kept,
-  and machine paths and process notes are removed.
+- the original protocol files, except those of A7
+  (`experiments/E8_PROTOCOL.md`) and of the formal A10 run
+  (`experiments/optimized_backend_robustness/FORMAL_PROTOCOL.md`), which are
+  included as they were.  The other protocol files under `experiments/` are
+  shorter public versions that leave out machine details and run
+  administration.  Where a protocol and its amendments share
+  one public version, each of their file names holds a copy of it, and a
+  `.sha256` file next to a protocol keeps the digest of the original.  For A11
+  and A12, whose originals name the machines they ran on, only the digest is
+  kept, and the design is described in `experiments/pie_dual_contract/` and
+  `experiments/pie_repair_frontier/`.
   `experiments/public/PROTOCOL_BINDINGS.json` records, for each protocol, the
   SHA-256 of the original file that the evidence was bound to and the SHA-256
   of the file released here.  `SOURCE_CROSSWALK.csv` does the same for code
